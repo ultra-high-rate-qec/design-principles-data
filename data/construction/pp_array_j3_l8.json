@@ -1,0 +1,18 @@
+{
+  "schema": "cpm_pp_pair_partition_array",
+  "schema_version": 1,
+  "_comment": "The J x J pair-partition array M of Sec. III, one entry per cell in the <03,12,46,57> shorthand: M[i][j] is a pair partition of Z_L into L/2 unordered pairs. The array is chosen before the lift size and the CPM exponents, so it alone determines the pairing graphs and their girths.",
+  "J": 3,
+  "L": 8,
+  "array": [
+    ["03,12,46,57", "02,16,37,45", "06,15,23,47"],
+    ["05,13,24,67", "03,15,27,46", "07,14,26,35"],
+    ["01,26,35,47", "05,17,24,36", "02,16,37,45"]
+  ],
+  "source": "Okada and Kasai, arXiv:2607.14091, Example 1 (the original CPM-PP study). The manuscript prints this same array in Sec. III.",
+  "reference_girths": {
+    "_comment": "Girths of the six pairing graphs as published in Fig. 3 of arXiv:2607.14091, indexed by j for X and by i for Z. The generator recomputes these from the array and asserts agreement, so editing the array above without updating these will fail rather than silently produce a figure that disagrees with the reference.",
+    "X": [3, 4, 3],
+    "Z": [3, 3, 4]
+  }
+}

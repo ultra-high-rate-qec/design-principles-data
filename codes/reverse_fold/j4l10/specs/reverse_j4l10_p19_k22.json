@@ -1,0 +1,111 @@
+{
+ "schema": "reversing-fold-spec-v1",
+ "id": "reverse_j4l10_p19_k22",
+ "family": "j4l10",
+ "J": 4,
+ "L": 10,
+ "P": 19,
+ "n": 95,
+ "k": 22,
+ "spec": {
+  "P": 19,
+  "E": [
+   [
+    5,
+    13,
+    3,
+    13,
+    14,
+    18,
+    4,
+    8,
+    11,
+    18
+   ],
+   [
+    12,
+    12,
+    17,
+    2,
+    13,
+    10,
+    4,
+    7,
+    7,
+    6
+   ],
+   [
+    14,
+    13,
+    5,
+    0,
+    12,
+    4,
+    0,
+    18,
+    0,
+    0
+   ],
+   [
+    18,
+    16,
+    18,
+    13,
+    10,
+    18,
+    13,
+    5,
+    14,
+    5
+   ]
+  ],
+  "rho": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "sigma": [
+   1,
+   0,
+   3,
+   2,
+   5,
+   4,
+   7,
+   6,
+   9,
+   8
+  ],
+  "A": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "B": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "distance": {
+  "status": "exact",
+  "lower_bound": 11,
+  "upper_bound": 11
+ },
+ "lower_bound_summary": {
+  "excluded_through_weight": 10,
+  "method": "complete search over all 95 root qubits and all three Pauli labels, no parent-lift pruning, with a non-CSS exhaustive search whose source is not in this repository",
+  "evidence_sha256": "1066de89f374f36394d97fc881a6bcf11b9e89f3e3a357e02902c0d0db9f1663",
+  "solver_source_sha256": "ff201806fdaa3c97de50c18d20a212d9b3af59823ed9fbd4e507a8846e1f8c76"
+ },
+ "evidence": "The certificate search output is not in this repository; lower_bound_summary records its result. witnesses.json gives a fold logical at the upper bound."
+}

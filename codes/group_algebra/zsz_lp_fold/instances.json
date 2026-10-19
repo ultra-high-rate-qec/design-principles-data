@@ -1,0 +1,318 @@
+{
+ "schema": "zsz-lp-fold-instances-v1",
+ "conventions": {
+  "group": "G = Z_l1 semidirect_q Z_l2 = <x, y | x^l1 = y^l2 = 1, y x y^-1 = x^q>. The pair [i, j] is x^i y^j, with index i + l1*j.",
+  "product": "[i, j] * [u, v] = [(i + q^j u) mod l1, (j + v) mod l2]",
+  "regular_matrices": "L[p] e_h = e_(p h) and R[p] e_h = e_(h p), summed over the terms of p.",
+  "parent": "HX = [[A, 0, B, 0, C^T], [0, A, 0, B, D^T]], HZ = [[C, D, 0, 0, A^T], [0, 0, C, D, B^T]], A = L[a1], B = L[a2], C = R[b1], D = R[b2]. Qubit (block, g) has index block*l + g.",
+  "involution": "pi(block, g) = (s(block), theta_z(g)), theta_z(g) = z phi(g^-1), s = [0, 2, 1, 3, 4].",
+  "fold": "Folded site i pairs the i-th smallest q with q < pi(q) with its partner pi(q). The folded checks are the rows of HX, with the representative column as X and the partner column as Z.",
+  "logicals": "Parent logicals are supports on the 5l parent qubits. Fold logicals give the X and Z supports on the folded sites; a site in both is a Y."
+ },
+ "instances": [
+  {
+   "id": "zsz_fold_160_32",
+   "table_column": "I",
+   "group": {
+    "l1": 4,
+    "l2": 16,
+    "q": 3
+   },
+   "center_order": 16,
+   "a1": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "a2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "b1": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     10
+    ]
+   ],
+   "b2": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "phi": {
+    "x": [
+     3,
+     8
+    ],
+    "y": [
+     3,
+     11
+    ]
+   },
+   "admissible_twists": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     8
+    ]
+   ],
+   "twist": [
+    2,
+    0
+   ],
+   "parent": {
+    "n": 320,
+    "k": 64,
+    "check_weight": 9,
+    "girth": 6,
+    "upper_bound": 12,
+    "logical": {
+     "side": "X",
+     "support": [
+      136,
+      138,
+      165,
+      167,
+      169,
+      171,
+      193,
+      195,
+      205,
+      207,
+      229,
+      231
+     ]
+    }
+   },
+   "fold": {
+    "n": 160,
+    "k": 32,
+    "check_weight": [
+     9,
+     9
+    ],
+    "qubit_degree": [
+     6,
+     12
+    ],
+    "y_positions": 0,
+    "nonidentity_positions": 1152,
+    "upper_bound": 11,
+    "logical": {
+     "x": [
+      127
+     ],
+     "z": [
+      44,
+      45,
+      46,
+      47,
+      89,
+      91,
+      97,
+      98,
+      99,
+      101,
+      127
+     ]
+    }
+   }
+  },
+  {
+   "id": "zsz_fold_275_55",
+   "table_column": "II",
+   "group": {
+    "l1": 22,
+    "l2": 5,
+    "q": 9
+   },
+   "center_order": 2,
+   "a1": [
+    [
+     0,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "a2": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "b1": [
+    [
+     0,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     18,
+     1
+    ]
+   ],
+   "b2": [
+    [
+     0,
+     0
+    ],
+    [
+     17,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "phi": {
+    "x": [
+     21,
+     0
+    ],
+    "y": [
+     8,
+     1
+    ]
+   },
+   "admissible_twists": [
+    [
+     11,
+     0
+    ]
+   ],
+   "twist": [
+    11,
+    0
+   ],
+   "parent": {
+    "n": 550,
+    "k": 110,
+    "check_weight": 9,
+    "girth": 4,
+    "upper_bound": 18,
+    "logical": {
+     "side": "Z",
+     "support": [
+      5,
+      16,
+      20,
+      37,
+      38,
+      51,
+      76,
+      80,
+      102,
+      224,
+      236,
+      258,
+      270,
+      276,
+      295,
+      307,
+      317,
+      322
+     ]
+    }
+   },
+   "fold": {
+    "n": 275,
+    "k": 55,
+    "check_weight": [
+     7,
+     9
+    ],
+    "qubit_degree": [
+     5,
+     12
+    ],
+    "y_positions": 12,
+    "nonidentity_positions": 1968,
+    "upper_bound": 14,
+    "logical": {
+     "x": [
+      170,
+      172,
+      179,
+      183,
+      190,
+      194,
+      198,
+      201,
+      209,
+      212
+     ],
+     "z": [
+      170,
+      172,
+      183,
+      185,
+      194,
+      196,
+      201,
+      203,
+      212,
+      214
+     ]
+    }
+   }
+  }
+ ]
+}

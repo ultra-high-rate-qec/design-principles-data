@@ -1,0 +1,2372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pair-Partition Constructions for CPM- and GPM-Based Quantum LDPC Codes</title>
+  <script>
+    window.MathJax = {
+      svg: {
+        fontCache: "global"
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js"></script>
+  <style>
+    :root {
+      --ink: #202124;
+      --muted: #5f6368;
+      --rule: #d7dce2;
+      --paper: #ffffff;
+      --band: #f6f8fa;
+      --accent: #315f96;
+    }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 40px 22px 64px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: 650;
+    }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 21px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .note {
+      color: var(--muted);
+      max-width: 860px;
+    }
+    .meta {
+      color: var(--muted);
+      max-width: 900px;
+    }
+    .research-tip {
+      margin: 26px 0 30px;
+      padding: 18px 20px;
+      border: 1px solid #b9cbe0;
+      border-left: 5px solid var(--accent);
+      background: #f7faff;
+    }
+    .research-tip h2 {
+      margin: 2px 0 12px;
+      border: 0;
+      padding: 0;
+    }
+    .tip-kicker {
+      margin: 0 0 2px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .math-display {
+      margin: 16px 0;
+      padding: 12px 14px;
+      background: #fff;
+      border: 1px solid #cbd8e6;
+      overflow-x: auto;
+    }
+    .math-display mjx-container[display="true"] {
+      margin: 0;
+    }
+    .tip-scope {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin: 10px 0 18px;
+    }
+    .file-links a {
+      display: inline-block;
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 12px 0 18px;
+      font-size: 14px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--rule);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--band);
+      font-weight: 650;
+    }
+    tr.group-divider td {
+      border-top: 2px solid var(--rule);
+    }
+    tr.girth-eight td {
+      background: #eef5ff;
+    }
+    tr.small-lift td {
+      background: #f3faf5;
+    }
+    tr.gpm-frontier td {
+      background: #fff8e8;
+    }
+    tr.apm-code td {
+      background: #f5f0ff;
+    }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+    }
+    pre {
+      overflow-x: auto;
+      background: var(--band);
+      border: 1px solid var(--rule);
+      padding: 12px;
+      margin: 8px 0 12px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    details {
+      border: 1px solid var(--rule);
+      margin: 10px 0;
+      background: #fff;
+    }
+    summary {
+      cursor: pointer;
+      padding: 10px 12px;
+      font-weight: 650;
+      background: var(--band);
+    }
+    details > div {
+      padding: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .file-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .result-figure {
+      margin: 18px 0 22px;
+    }
+    .result-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+      background: #fff;
+    }
+    .result-figure figcaption {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .plot-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .plot-filter {
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      padding: 6px 12px;
+      color: var(--ink);
+      background: var(--paper);
+      font: inherit;
+      cursor: pointer;
+    }
+    .plot-filter:hover,
+    .plot-filter:focus-visible {
+      border-color: var(--accent);
+    }
+    .plot-filter[aria-pressed="true"] {
+      color: #fff;
+      border-color: var(--accent);
+      background: var(--accent);
+    }
+    .distance-explorer {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(270px, 1fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+    .plot-panel,
+    .plot-details {
+      border: 1px solid var(--rule);
+      background: var(--paper);
+    }
+    .plot-panel {
+      min-height: 410px;
+      padding: 10px;
+    }
+    #distance-plot,
+    #efficiency-plot {
+      display: block;
+      width: 100%;
+      height: 390px;
+    }
+    .plot-details {
+      border-top: 3px solid var(--accent);
+      padding: 16px 18px;
+    }
+    .plot-details h3 {
+      margin-top: 0;
+      font: 650 20px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .plot-details dl {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 5px 12px;
+      margin: 12px 0;
+    }
+    .plot-details dt {
+      color: var(--muted);
+    }
+    .plot-details dd {
+      margin: 0;
+    }
+    .plot-grid-line {
+      stroke: #e6e9ed;
+      stroke-width: 1;
+    }
+    .plot-axis {
+      stroke: #6f757b;
+      stroke-width: 1.2;
+    }
+    .plot-label {
+      fill: var(--muted);
+      font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .plot-axis-title {
+      fill: var(--ink);
+      font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .plot-line {
+      fill: none;
+      stroke-width: 1.7;
+      opacity: 0.5;
+      transition: opacity 120ms ease, stroke-width 120ms ease;
+    }
+    .plot-typical-line {
+      fill: none;
+      stroke-width: 2;
+      stroke-dasharray: 8 6;
+      stroke-linecap: round;
+      opacity: 0.8;
+      pointer-events: none;
+      transition: opacity 120ms ease, stroke-width 120ms ease;
+    }
+    .plot-typical-line.is-highlighted {
+      stroke-width: 4;
+      opacity: 1;
+    }
+    .plot-typical-line.is-dimmed {
+      opacity: 0.12;
+    }
+    .plot-point {
+      stroke: #fff;
+      stroke-width: 2;
+      cursor: pointer;
+      transition: r 120ms ease, opacity 120ms ease;
+    }
+    .plot-point.is-girth-four {
+      opacity: .55;
+    }
+    .plot-point.is-lower-bound {
+      stroke: #202124;
+      stroke-width: 3;
+      stroke-dasharray: 3 2;
+    }
+    .plot-point.is-provisional {
+      fill: #fff;
+      stroke: #c17b17;
+      stroke-width: 3;
+      stroke-dasharray: 2 2;
+    }
+    .plot-point:hover,
+    .plot-point:focus,
+    .plot-point.is-selected {
+      r: 8;
+      stroke: var(--ink);
+      outline: none;
+      opacity: 1;
+    }
+    .plot-line.is-family-highlighted {
+      stroke-width: 3.5;
+      opacity: 1;
+    }
+    .plot-interval.is-family-highlighted {
+      stroke-width: 4.5;
+      opacity: 1;
+    }
+    .plot-point.is-family-highlighted {
+      stroke-width: 3;
+      opacity: 1;
+    }
+    .plot-line.is-family-dimmed,
+    .plot-interval.is-family-dimmed {
+      opacity: 0.08;
+    }
+    .plot-point.is-family-dimmed {
+      r: 5;
+      stroke-width: 1;
+      opacity: 0.1;
+    }
+    .plot-interval {
+      stroke-width: 3;
+      stroke-dasharray: 5 4;
+      transition: opacity 120ms ease, stroke-width 120ms ease;
+    }
+    .plot-lower-bound-swatch {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin-right: 5px;
+      border: 3px dashed #202124;
+      border-radius: 50%;
+      vertical-align: -2px;
+    }
+    .plot-provisional-swatch {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin-right: 5px;
+      border: 3px dashed #c17b17;
+      border-radius: 50%;
+      background: #fff;
+      vertical-align: -2px;
+    }
+    .plot-benchmark {
+      stroke: #3f454b;
+      stroke-width: 1.7;
+      stroke-dasharray: 7 5;
+    }
+    .plot-benchmark-label {
+      fill: #3f454b;
+      font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .plot-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      margin: 8px 4px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .plot-swatch {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin-right: 5px;
+      border-radius: 50%;
+    }
+    .plot-line-swatch {
+      display: inline-block;
+      width: 28px;
+      margin-right: 6px;
+      border-top: 2px dashed var(--ink);
+      vertical-align: middle;
+    }
+    .plot-girth-four-swatch {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin-right: 6px;
+      border-radius: 50%;
+      background: #6f7782;
+      opacity: .55;
+      vertical-align: middle;
+    }
+    @media (max-width: 760px) {
+      .distance-explorer {
+        grid-template-columns: 1fr;
+      }
+      .plot-panel {
+        min-height: 350px;
+      }
+      #distance-plot,
+      #efficiency-plot {
+        height: 330px;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Pair-Partition Constructions for CPM- and GPM-Based Quantum LDPC Codes</h1>
+  <p class="meta">Koki Okada and Kenta Kasai.</p>
+  <p class="meta">
+    This page lists 44 exact-distance PP-based CSS quantum LDPC codes of
+    girth at least 6.  It provides their construction and
+    distance-verification data.
+  </p>
+  <p class="links">
+    <a href="https://arxiv.org/abs/2607.14091">arXiv:2607.14091</a>
+    <a href="https://github.com/kasaikenta/pair-partition-cpm-css-codes">Software on GitHub</a>
+    <a href="pair_partition_cpm_css_codes_data/manifest-sha256.txt">SHA-256 manifest</a>
+    <a href="#girth8-seed-randomization">Girth-8 seed randomization</a>
+    <a href="#rank-deficient-permanent-tip">Rank-bound tip</a>
+    <a href="#girth-eight-eventual-lift-tip">Girth-8 tip</a>
+    <a href="#citation">Citation</a>
+  </p>
+
+  <p class="note">
+    This webpage is the authoritative catalogue for the reported code
+    parameters, fixed instances, and verification records.  The GitHub
+    repository is maintained separately for construction, search, and
+    verification software; any instance files kept there serve only as program
+    inputs and regression fixtures.
+  </p>
+
+  <section id="girth8-seed-randomization">
+    <h2>Girth-Preserving Randomization from the [[472,122,16]] Seed</h2>
+    <p>
+      We randomized the exponent labels of the published girth-8
+      \(\lbrack\!\lbrack472,122,16\rbrack\!\rbrack\) CPM-PP code while fixing
+      \((J,L,P)=(3,8,59)\), the pair-partition array, CSS orthogonality,
+      both Tanner girths, and the binary ranks.  All five accepted codes have
+      \(n=472\), \(k=122\), \(\operatorname{rank}H_X=
+      \operatorname{rank}H_Z=175\), and actual rate
+      \(122/472\simeq0.2585\).  Minimum distance was not imposed during the
+      walk and therefore changes among the samples.
+    </p>
+
+    <h3>Construction method</h3>
+    <ol>
+      <li>
+        Keep the seed's pair-partition array \(M\).  With
+        \(x=(\operatorname{vec}E,\operatorname{vec}D)\in\mathbb F_{59}^{48}\),
+        every pair \(\{u,v\}\in M_{ir}\) imposes
+        <div class="math-display">\[
+          d_{r,u}-e_{i,u}=d_{r,v}-e_{i,v}\pmod{59}.
+        \]</div>
+        These equations are exactly the CPM pair-overlap conditions that
+        imply \(H_XH_Z^{\mathsf T}=0\).
+      </li>
+      <li>
+        Compute a basis \(B\) of \(\ker A_M\) and write every admissible
+        exponent assignment as \(x=Bc\).  For this seed the equation rank is
+        29 and the solution-space dimension is 19.
+      </li>
+      <li>
+        Project the nonzero-exponent, mixed-distinctness, lifted 4-cycle, and
+        lifted 6-cycle voltage tests into coefficient space.  After duplicate
+        forms are merged, the valid region is
+        <div class="math-display">\[
+          \mathcal V=\{c\in\mathbb F_{59}^{19}:\ell_s(c)\ne0
+          \text{ for all }s=1,\ldots,192\}.
+        \]</div>
+        The raw tests comprise 168 same-side 4-cycle forms, 672 same-side
+        6-cycle forms, and 54 mixed-distinctness forms.
+      </li>
+      <li>
+        Start from the certified seed coefficient vector.  At each zero-walk
+        step, choose one coefficient and a new value uniformly at random;
+        accept the proposal only if every projected form remains nonzero.
+        Each reported sample used 400 accepted steps and an independent
+        random seed.
+      </li>
+      <li>
+        Expand \(E\) and \(D\) into 59-by-59 circulant permutation matrices,
+        then directly recheck regularity, CSS orthogonality, ranks, and exact
+        Tanner girth 8 on both sides.  Finally, certify \(d_X\) and \(d_Z\)
+        with complete connected-support quotient searches and explicit
+        non-stabilizer zero-syndrome witnesses.
+      </li>
+    </ol>
+    <p class="note">
+      This is a structured walk inside the fixed pair-partition CPM solution
+      space, not an unrestricted edge-swap randomization of arbitrary CSS
+      matrices.  Preserving \((J,L)\), girth, length, dimension, and CSS
+      orthogonality does not preserve distance or finite-length decoder
+      behavior; distance screening must be rerun after randomization.
+    </p>
+
+    <h3>Exact distances</h3>
+    <table>
+      <thead>
+        <tr><th>code</th><th>\(d_X\)</th><th>\(d_Z\)</th><th>\(d\)</th><th>files</th></tr>
+      </thead>
+      <tbody>
+        <tr class="girth-eight"><td>original seed</td><td>16</td><td>16</td><td>16</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_472_122_16_g8.cpm">CPM</a></td></tr>
+        <tr class="girth-eight"><td>rand101</td><td>14</td><td>14</td><td>14</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand101.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand101_metadata.json">metadata</a></td></tr>
+        <tr class="girth-eight"><td>rand202</td><td>12</td><td>12</td><td>12</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand202.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand202_metadata.json">metadata</a></td></tr>
+        <tr class="girth-eight"><td>rand303</td><td>14</td><td>14</td><td>14</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand303.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand303_metadata.json">metadata</a></td></tr>
+        <tr class="girth-eight"><td>rand404</td><td>8</td><td>8</td><td>8</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand404.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand404_metadata.json">metadata</a></td></tr>
+        <tr class="girth-eight"><td>rand505</td><td>14</td><td>14</td><td>14</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand505.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/rand505_metadata.json">metadata</a></td></tr>
+      </tbody>
+    </table>
+    <p>
+      Exact distance is invariant under stabilizer-code isomorphism.  Because
+      every randomized sample has \(d\lt16\), none is permutation-equivalent to
+      the original seed code.
+    </p>
+    <p class="file-links">
+      <a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/README.txt">reproducibility note</a>
+      <a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/exact_distance_summary.json">exact-distance summary and witnesses</a>
+      <a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/search_inequivalent_pair_partition_cpm_css_codes.py.txt">construction and randomization script</a>
+      <a href="pair_partition_cpm_css_codes_data/randomization/qc_472_122_16_g8_zero_walk/SHA256SUMS">SHA-256</a>
+    </p>
+  </section>
+
+  <details id="jong-yeon-lee-codes">
+    <summary>Jong Yeon Lee: 19 contributed CPM-PP codes</summary>
+    <div>
+    <p class="note">
+      The 19 instances below were supplied by Jong Yeon Lee.
+      The construction parameters, CSS commutation, dimensions, regularities,
+      pair-partition structure, and both Tanner girths of all downloadable
+      instances were independently checked for this webpage.  Unless an
+      independent distance certificate is linked, the minimum-distance values
+      below are reported as supplied by the contributor.  They are therefore
+      kept separate from the independently certified exact-distance catalogue.
+    </p>
+    <table>
+      <thead>
+        <tr><th>instance</th><th>parameters</th><th>girth</th><th><code>(J,L,P)</code></th><th>distance status</th><th>file</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>PPS104</code></td><td>[[104,30,8]]</td><td>(6,6)</td><td>(3,8,13)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS104_n104_k30_d8.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS110A</code></td><td>[[110,8,12]]</td><td>(6,6)</td><td>(5,10,11)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS110A_n110_k8_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS110B</code></td><td>[[110,8,12]]</td><td>(6,6)</td><td>(5,10,11)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS110B_n110_k8_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS110C</code></td><td>[[110,8,12]]</td><td>(6,6)</td><td>(5,10,11)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS110C_n110_k8_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS136</code></td><td>[[136,38,8]]</td><td>(6,6)</td><td>(3,8,17)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS136_n136_k38_d8.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS152</code></td><td>[[152,42,8]]</td><td>(6,6)</td><td>(3,8,19)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS152_n152_k42_d8.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS170</code></td><td>[[170,8,20]]</td><td>(6,6)</td><td>(5,10,17)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS170_n170_k8_d20.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS184</code></td><td>[[184,50,10]]</td><td>(6,6)</td><td>(3,8,23)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS184_n184_k50_d10.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS190</code></td><td>[[190,8,18]]</td><td>(6,6)</td><td>(5,10,19)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS190_n190_k8_d18.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS228</code></td><td>[[228,82,12]]</td><td>(6,6)</td><td>(4,12,19)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS228_n228_k82_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS232</code></td><td>[[232,62,12]]</td><td>(6,6)</td><td>(3,8,29)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS232_n232_k62_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS248</code></td><td>[[248,66,12]]</td><td>(8,8)</td><td>(3,8,31)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS248_n248_k66_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS276</code></td><td>[[276,98,14]]</td><td>(6,6)</td><td>(4,12,23)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS276_n276_k98_d14.cpm">CPM</a></td></tr>
+        <tr><td><code>PPS296</code></td><td>[[296,78,12]]</td><td>(8,8)</td><td>(3,8,37)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PPS296_n296_k78_d12.cpm">CPM</a></td></tr>
+        <tr><td><code>PP59</code></td><td>[[472,122,16]]</td><td>(8,8)</td><td>(3,8,59)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PP59_n472_k122_d16.cpm">CPM</a></td></tr>
+        <tr><td><code>PP61</code></td><td>[[488,126,16]]</td><td>(8,8)</td><td>(3,8,61)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PP61_n488_k126_d16.cpm">CPM</a></td></tr>
+        <tr><td><code>PP37J5L20</code></td><td>[[740,378,d]]</td><td>(6,6)</td><td>(5,20,37)</td><td>16 &le; d &le; 20; lower bound reported, upper bound independently verified</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PP37J5L20_n740_k378_d16to20.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/PP37J5L20_weight20_audit.json">weight-20 audit</a></td></tr>
+        <tr><td><code>PP113</code></td><td>[[904,230,20]]</td><td>(8,8)</td><td>(3,8,113)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PP113_n904_k230_d20.cpm">CPM</a></td></tr>
+        <tr><td><code>PP53J4L18</code></td><td>[[954,536,14]]</td><td>(6,6)</td><td>(4,18,53)</td><td>reported exact</td><td><a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/codes/PP53J4L18_n954_k536_d14.cpm">CPM</a></td></tr>
+      </tbody>
+    </table>
+    <p class="file-links">
+      <a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/catalog.json">machine-readable catalogue</a>
+      <a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/CODE_LIST.md">code list and comparison notes</a>
+      <a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/verify_codes.py.txt">construction verifier (Python source)</a>
+      <a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/WEBSITE_README.txt">provenance and verification note</a>
+      <a href="pair_partition_cpm_css_codes_data/contributed_codes/jong_yeon_lee/SHA256SUMS">contributor SHA-256 list</a>
+    </p>
+    </div>
+  </details>
+
+  <details id="nishad-maskara-codes">
+    <summary>Nishad Maskara: three contributed check-weight-eight codes</summary>
+    <div>
+      <p class="note">
+        The three instances below were supplied by Nishad Maskara, and their
+        construction parameters and exact distances were independently verified.
+      </p>
+      <ul class="file-list">
+        <li><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_232_62_12_cw8_P29.npz">[[232,62,12]] source NPZ</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_248_66_12_cw8_P31.npz">[[248,66,12]] source NPZ</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_296_78_12_cw8_P37.npz">[[296,78,12]] source NPZ</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/README.txt">provenance and verification summary</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/verification/nishad_additions_audit.json">independent verification audit</a></li>
+      </ul>
+    </div>
+  </details>
+
+  <section id="small-blocklength-j3-l8-update">
+    <h2>Small-Blocklength \((J,L)=(3,8)\) Update</h2>
+    <div class="grid">
+      <div class="code-card">
+        <span class="parameters">[[232,62,12]]</span>
+        <p><code>(J,L,P)=(3,8,29)</code>, girth 6, rate 0.267.</p>
+        <p>
+          The exact-distance certificate completely excludes nontrivial
+          logical supports through weight 10 on both CSS sides.  All kernel
+          vectors have even weight, and verified non-stabilizer logical
+          representatives of weight 12 occur on both sides; hence
+          \(d_X=d_Z=12\).
+        </p>
+        <p>
+          Relative to the small GPM-PP reference \([[200,54,10]]\), this CPM-PP
+          code is 16% longer, encodes 14.8% more qubits, keeps essentially the
+          same rate (0.267 versus 0.270), and improves the distance by 20%.
+          It is a CPM-PP comparison point, not a new GPM-PP construction.
+        </p>
+        <p class="file-links">
+          <a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_232_62_12_cw8_P29.npz">source NPZ</a>
+          <a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_232_62_12/verification_index.json">certificate index</a>
+          <a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_232_62_12/certificate_bundle.tar.gz">certificate bundle</a>
+          <a href="pair_partition_cpm_css_codes_data/distance_records/qc_232_62_12/verification.md">verification note</a>
+        </p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">Follow-up search for \(d\ge 14\)</span>
+        <p>
+          Three independently seeded constrained CPM-PP heat-bath runs sampled
+          500,000 exponent assignments at \(P=29\).  Of these, 50,562 passed
+          the no-4-cycle and dimension filters, but none passed the complete
+          connected-support exclusion through weight 12.  Most survivors
+          (48,464) were rejected by a weight-12 logical.
+        </p>
+        <p class="note">
+          This is an empirical null result within the sampled constrained
+          CPM-PP family.  It is neither an impossibility theorem nor a search
+          of the broader GPM-PP ensemble.
+        </p>
+        <p class="file-links">
+          <a href="pair_partition_cpm_css_codes_data/distance_records/qc_232_62_12/j3_l8_p29_d14_search_summary.json">machine-readable search summary</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gpm-pp-frontier-additions">
+    <h2>Exact \((J,L)=(3,8)\) Frontier Additions</h2>
+    <p>
+      Six exact-distance points extend the discrete \((n,k,d)\) tradeoff
+      catalogue.  Four use genuinely noncyclic regular permutation groups;
+      the two coprime cyclic products are permutation-equivalent to composite
+      CPM lifts.  All six remain in the complete table below.  The figures
+      display only points that are nondominated for their plotted axes within
+      each \((J,L)\) family.
+    </p>
+    <table>
+      <thead><tr><th>code</th><th>regular group</th><th>classification</th><th>files</th></tr></thead>
+      <tbody>
+        <tr><td>[[264,70,12]]</td><td>\(C_3\times C_{11}\cong C_{33}\)</td><td>cyclic-equivalent</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c3c11_d12/gpm_pp_c3c11_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c3c11_d12/final_certificate.json">exact certificate</a></td></tr>
+        <tr><td>[[280,74,12]]</td><td>\(C_5\times C_7\cong C_{35}\)</td><td>cyclic-equivalent</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c5c7_d12/gpm_pp_c5c7_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c5c7_d12/final_certificate.json">exact certificate</a></td></tr>
+        <tr><td>[[288,76,12]]</td><td>\(S_3\times C_3\times C_2\)</td><td>noncyclic GPM-PP</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c2_d12/gpm_pp_s3c3c2_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c2_d12/final_certificate.json">exact certificate</a></td></tr>
+        <tr><td>[[336,88,12]]</td><td>\(S_3\times C_7\)</td><td>noncyclic GPM-PP</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c7_d12/gpm_pp_s3c7_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c7_d12/final_certificate.json">exact certificate</a></td></tr>
+        <tr><td>[[392,102,14]]</td><td>\(C_7\times C_7\)</td><td>noncyclic GPM-PP</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c7c7_d14/gpm_pp_c7c7_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c7c7_d14/final_certificate.json">exact certificate</a></td></tr>
+        <tr><td>[[432,112,14]]</td><td>\(S_3\times C_3\times C_3\)</td><td>noncyclic GPM-PP</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c3_d14/gpm_pp_s3c3c3_frontier.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c3_d14/final_certificate.json">exact certificate</a></td></tr>
+      </tbody>
+    </table>
+    <p class="file-links">
+      <a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/frontier_extension.json">machine-readable index</a>
+      <a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/FRONTIER_EXTENSION.md">verification summary</a>
+      <a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a>
+    </p>
+  </section>
+
+  <section id="apm-pp-additions">
+    <h2>Exact APM-PP Additions</h2>
+    <p>
+      Two audited affine-permutation-matrix pair-partition codes are now part
+      of the complete catalogue.  The figures recompute Pareto membership
+      from every catalogue row: only nondominated points appear, while both
+      APM-PP codes remain in the table.
+    </p>
+    <div class="grid">
+      <div class="code-card">
+        <span class="parameters">[[576,294,12]]</span>
+        <p><code>(J,L,P)=(4,16,36)</code>, APM-PP, girth 6, rate 0.510.</p>
+        <p>
+          Complete APM orbit-root searches exclude logicals through weight 10
+          on both CSS sides.  The all-one row-space certificate excludes odd
+          weights, and verified weight-12 logicals give
+          \(d_X=d_Z=d=12\).  This point is on the \((4,16)\)
+          \((n,d)\) Pareto frontier and replaces the longer
+          \([[752,382,12]]\) graph-only point in that plot.
+        </p>
+        <p class="file-links">
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/j4_l16_p36_apm_cand060.apm.json">APM-PP input</a>
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/exact_distance_audit.json">exact-distance audit</a>
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/construction_metadata.json">construction metadata</a>
+        </p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[1024,260,18]]</span>
+        <p><code>(J,L,P)=(3,8,128)</code>, APM-PP, girth 6, rate 0.254.</p>
+        <p>
+          Exhaustive search gives \(18\le d_X\le20\) and
+          \(d_Z=18\), hence the quantum distance is exactly \(d=18\).
+          It stays in the complete table but is not plotted: the shorter
+          \([[584,150,18]]\) code dominates it in the \((3,8)\)
+          \((n,d)\) plot.
+        </p>
+        <p class="file-links">
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/apm_pp_css.npz">APM-PP NPZ</a>
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/Z_lower_through_16.json">Z lower certificate</a>
+          <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/Z_weight_18_witness.json">weight-18 logical</a>
+        </p>
+      </div>
+    </div>
+    <p class="file-links">
+      <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/index.json">machine-readable APM-PP index</a>
+      <a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/SHA256SUMS">SHA-256</a>
+    </p>
+  </section>
+
+  <section id="recent-apm-pp-additions">
+    <h2>Recent Certified PP Additions</h2>
+    <p>
+      This release adds completed PP artifacts produced after the previous
+      APM-PP update.  Exact-distance codes enter the catalogue; alternative
+      AOD and computation-oriented presentations are linked without being
+      counted as new binary equivalence classes.  The already published
+      [[576,294,12]] package is not duplicated, and unfinished searches are
+      excluded.
+    </p>
+    <figure class="result-figure">
+      <img src="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/figures/recent_exact_pp_additions.svg" alt="Two-panel comparison of recent exact pair-partition codes and the updated length-distance frontier at distance 12">
+      <figcaption>
+        Recent exact PP additions and presentations (left).  The new
+        [[560,286,12]] CPM/APM point shortens the previous (4,16) APM frontier
+        point by 16 qubits at the same exact distance (right).  The hollow
+        [[472,122,16]] marker denotes a new strict-APM presentation of an
+        existing binary code.
+      </figcaption>
+    </figure>
+    <div class="grid">
+      <div class="code-card">
+        <span class="parameters">[[560,286,12]]</span>
+        <p><code>(J,L,P)=(4,16,35)</code>, CPM-PP/APM-PP, exact <code>dX=dZ=12</code>.</p>
+        <p>This is the updated (4,16) length-distance frontier: it replaces [[576,294,12]] at exact distance 12, using 16 fewer qubits.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/j4_l16_p35_pp_exact_560_286_12.apm">APM</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/j4_l16_p35_pp_exact_560_286_12.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/exact_distance_and_frontier_certificate.json">exact/frontier certificate</a></p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[512,132,14]]</span>
+        <p><code>(J,L,P)=(3,8,64)</code>, APM-PP, girth 8, exact <code>dX=dZ=14</code>.</p>
+        <p>The absolute AOD schedule reduces distinct cyclic shifts from (24,27) to (17,17).  A separate relative-schedule realization is provided under its own objective.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_absolute_512_132_14/APM-PP_512_132_14_AOD_optimized.npz">absolute-AOD NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_absolute_512_132_14/exact_distance_and_aod_certificate.json">absolute certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_relative_512_132_14/APM-PP_512_132_14_AOD_optimized.npz">relative-AOD NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_relative_512_132_14/exact_distance_and_aod_certificate.json">relative certificate</a></p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[2048,516,24]]</span>
+        <p><code>(J,L,P)=(3,8,256)</code>, genuine APM-PP, girth 8, exact <code>d=24</code>.</p>
+        <p>The construction audit excludes CPM gauge reduction.  A weight-24 X logical and independent lower certificates establish the quantum distance.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/lifted_apm_pp_j3_l8_p256_s0000.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/exact_distance_audit.json">exact-distance audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/independent_audit.json">independent lower audit</a></p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[3840,1540,18]]</span>
+        <p><code>(J,L,P)=(3,10,384)</code>, genuine APM-PP, girth 6, exact <code>dX=dZ=18</code>.</p>
+        <p>Construction and distance audits, complete lower searches through weight 16, and explicit weight-18 logicals are included.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/lifted_apm_pp_j3_l10_p384_s0003.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/independent_audit.json">independent audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/summary.json">distance summary</a></p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[472,122,16]] strict APM</span>
+        <p><code>(J,L,P)=(3,8,59)</code>, strict all-nonzero APM-PP, girth 8.</p>
+        <p>An explicit qubit permutation transfers the existing exact-distance certificate.  This is a computation-oriented presentation, not a new binary equivalence class.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/strict_compute_472_122_16/strict_compute_apm_pp_472_122_16.npz">strict-APM NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/strict_compute_472_122_16/certificate.json">certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/strict_compute_472_122_16/ftqc_architecture_candidate.json">FTQC architecture data</a></p>
+      </div>
+      <div class="code-card">
+        <span class="parameters">[[1122,148,d]] compute presentation</span>
+        <p>Sparse APM-PP representation with computation artifacts; the current source record supplies only <code>d&lt;=20</code>.</p>
+        <p>It is therefore published as a distance-pending representation and is deliberately omitted from the exact-distance catalogue.</p>
+        <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/canonical_compute_1122_148_pending/certificate.json">certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/canonical_compute_1122_148_pending/block_maps.json">block maps</a></p>
+      </div>
+    </div>
+    <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/index.json">machine-readable index</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/SHA256SUMS">SHA-256</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/figures/recent_exact_pp_additions.png">figure (PNG)</a></p>
+  </section>
+
+  <h2>Promising Lower-Bound and Distance-Pending Candidates</h2>
+  <p class="note">
+    These fixed PP instances include certified lower-bound improvements for
+    the \((J,L)=(4,12)\) family and two minimal-twist \((3,8)\) APM-PP codes.
+    Their exact distances are still being determined, so every graph places
+    each such point at its proved lower bound.  The \((4,16)\) GPM-PP entry
+    below is different: its distance is still pending, and its open plot
+    marker at \(d_{\rm target}=18\) is a search target, not a certified lower
+    bound.
+  </p>
+  <div class="grid">
+    <div class="code-card">
+      <span class="parameters">[[1536,388,d&ge;26]]</span>
+      <p><code>(J,L,P)=(3,8,192)</code>, minimal-twist Twisted APM-PP, girth 8, rate 0.253.</p>
+      <p class="note">Complete exclusion through weight 24 on both CSS sides, together with the all-one row-space parity certificate, gives <code>d&ge;26</code>.  The 48 affine blocks use only slopes 1 and 97; 32 blocks are twisted and the remaining 16 are ordinary CPM shifts.  This Okada construction is a Z<sub>2</sub>-twisted double cover of a valid <code>[[768,196]]</code> CPM-PP code and improves the certified \((3,8)\) length-distance frontier.  No matching upper-bound logical is included.</p>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/PACKAGE_README.txt">README</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/APM_PP_INPUT_1536_388.json">APM-PP input</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/HX_ROWS_1536_388.json">X checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/HZ_ROWS_1536_388.json">Z checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/verify.py.txt">verifier</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/detail/certificate_W24_X.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/detail/certificate_W24_Z.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/apm_pp_1536_388.zip">source bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/SHA256SUMS">SHA-256</a></p>
+    </div>
+    <div class="code-card">
+      <span class="parameters">[[2304,580,d&ge;26]]</span>
+      <p><code>(J,L,P)=(3,8,288)</code>, minimal-twist APM-PP, girth 8, rate 0.252.</p>
+      <p class="note">Complete exclusion through weight 24 on both CSS sides, together with the all-one row-space parity certificate, gives <code>d&ge;26</code>.  The 48 affine blocks use only slopes 1 and 145; 20 blocks are twisted and the remaining 28 are ordinary CPM shifts.  No matching upper-bound logical is included.</p>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/PACKAGE_README.txt">README</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/APM_PP_INPUT_2304_580.json">APM-PP input</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/HX_ROWS_2304_580.json">X checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/HZ_ROWS_2304_580.json">Z checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/verify_apm_pp_2304_580.py.txt">verifier</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/detail/certificate_W24_X.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/detail/certificate_W24_Z.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/apm_pp_2304_580.tar.gz">source bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/SHA256SUMS">SHA-256</a></p>
+    </div>
+    <div class="code-card">
+      <span class="parameters">[[876,298,d&ge;20]]</span>
+      <p><code>(J,L,P)=(4,12,73)</code>, girth 6, rate 0.340.</p>
+      <p class="note">Complete exclusion through weight 18; the weight-20 search is continuing.</p>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/lower_bound_audit.json">lower-bound audit</a></p>
+    </div>
+    <div class="code-card">
+      <span class="parameters">[[948,322,d&ge;22]]</span>
+      <p><code>(J,L,P)=(4,12,79)</code>, girth 6, rate 0.340.</p>
+      <p class="note">Complete exclusion through weight 20; the weight-22 search is continuing.</p>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/lower_bound_chain_audit.json">lower-bound audit</a></p>
+    </div>
+    <div class="code-card">
+      <span class="parameters">[[1068,362,d&ge;26]]</span>
+      <p><code>(J,L,P)=(4,12,89)</code>, girth 6, rate 0.339.</p>
+      <p class="note">Complete exclusion through weight 24 on both CSS sides; the even-weight certificate gives d&ge;26, while verified weight-84 logicals give d&le;84.</p>
+      <figure class="result-figure">
+        <img src="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/figures/p89_ge26_frontier.svg" alt="The certified (4,12) length-distance frontier showing the P=89 lower-bound improvement from 24 to 26 and the corresponding efficiency increase">
+        <figcaption>
+          The complete TSUBAME exclusion through weight 24 moves the P=89
+          point from <code>d&ge;24</code> to <code>d&ge;26</code>.  It remains on
+          both the length–distance and <code>k d²/n</code> frontiers; the latter
+          certified efficiency increases by 17.4%.
+        </figcaption>
+      </figure>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/distance_lower_bound_summary.json">lower-bound audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/certificate_bundle_ge26.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/SHA256SUMS">SHA-256</a></p>
+    </div>
+    <div class="code-card">
+      <span class="parameters">[[784,398,d pending]]</span>
+      <p><code>(J,L,P)=(4,16,49)</code>, \(C_7\times C_7\) GPM-PP, girth 6, rate 0.508.</p>
+      <p class="note">Exact exclusion through weight 17 is complete for 9 of 16 symmetry-representative roots on each CSS side.  No weight-at-most-17 witness was found in the completed shards, but the unfinished roots prevent a global lower-bound claim.  A verified X-type logical gives \(d\le78\).</p>
+      <p class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/candidate.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/construction_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/distance_screen_status.json">partial distance status</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/logical_upper_bound.jsonl">weight-78 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/SHA256SUMS">SHA-256</a></p>
+    </div>
+  </div>
+
+  <h2 id="distance-by-regularity">Distance versus Block Length by \((J,L)\)</h2>
+  <p class="note">
+    The plot contains only the \((n,d)\)-nondominated points within each
+    \((J,L)\) family.  It derives those points from the complete catalogue and
+    the girth-4 graph-only set; non-frontier codes remain available in the
+    complete table below.  Choose a
+    \((J,L)\) family, then point to or select a code to display its
+    construction parameters and data files.  Pointing to a code highlights
+    only its \((J,L)\) family and the corresponding \(d=\delta_{J,L}n\) line.
+    Exact-distance points have both a complete lower-bound search and a
+    matching logical vector.  Promising lower-bound candidates are plotted at
+    their certified lower bounds, not at their known upper bounds.  The open
+    \((784,18)\) marker is explicitly provisional: 18 is the current search
+    target and is not a distance claim.  Starting at the
+    origin \((0,0)\), the dashed line for each family is
+    \(d=\delta_{J,L}n\), where \(\delta_{J,L}\) is the typical relative-distance baseline
+    of the corresponding regular one-edge LDPC configuration ensemble.
+  </p>
+  <div id="plot-controls" class="plot-controls" aria-label="Filter codes by J and L"></div>
+  <div class="distance-explorer">
+    <div class="plot-panel">
+      <svg id="distance-plot" role="img" aria-labelledby="distance-plot-title distance-plot-desc">
+        <title id="distance-plot-title">PP-code minimum distance versus block length</title>
+        <desc id="distance-plot-desc">The graph shows distance-versus-length Pareto-frontier points within each regularity family, plus one open provisional target marker for the distance-pending length-784 GPM-PP code. Lower-bound candidates use certified bounds; the provisional target is not a bound. The complete table retains every code.</desc>
+      </svg>
+      <div id="plot-legend" class="plot-legend"></div>
+    </div>
+    <aside id="plot-details" class="plot-details" aria-live="polite">
+      <h3>Select a code</h3>
+      <p class="note">Hover over a point, or select it with a mouse, keyboard, or touch.</p>
+    </aside>
+  </div>
+
+  <h2>Catalogue of Verified Codes and Promising Candidates</h2>
+  <p class="note">
+    The yellow rows are the six new GPM-PP search additions; two are
+    cyclic-equivalent composite lifts and four use genuinely noncyclic groups.
+    The purple rows are exact-distance APM-PP additions.  Only their
+    nondominated members appear in the automatically generated figures; every certified point remains in this table.
+    The green row gives a girth-6 small-lift frontier point found by searching
+    prime lift sizes in increasing order.  All girth-4 instances are omitted
+    For every displayed point, both CSS matrices and the positive encoded
+    dimension were independently checked.  Exact-distance rows additionally
+    have a matching verified logical vector; rows marked with \(d\geq d_0\)
+    state only the independently certified lower bound \(d_0\).  The girth is
+    shown separately for each row.
+    The displayed \(P\) for
+    \(\lbrack\!\lbrack 1414,812,12\rbrack\!\rbrack\) is the smallest found in the sampled
+    search, not a proof of global optimality over every PP array.  The remaining rows agree with
+    Table I of the current paper.  Among those paper codes, the highlighted
+    \(\lbrack\!\lbrack 472,122,16\rbrack\!\rbrack\),
+    \(\lbrack\!\lbrack 584,150,18\rbrack\!\rbrack\),
+    \(\lbrack\!\lbrack 1112,282,20\rbrack\!\rbrack\),
+    \(\lbrack\!\lbrack 1336,338,22\rbrack\!\rbrack\),
+    \(\lbrack\!\lbrack 1630,656,20\rbrack\!\rbrack\),
+    \(\lbrack\!\lbrack 1784,450,24\rbrack\!\rbrack\), and
+    \(\lbrack\!\lbrack 2230,896,24\rbrack\!\rbrack\) codes have
+    girth 8 on both sides.  The first three codes were provided by Nishad
+    Maskara and independently verified for this work.
+  </p>
+    <p class="note">
+    Every catalogue row now links a fixed-input certificate bundle, a verification index, and SHA-256 checksums.  The exact-distance label is used only when the lower-bound payload and an explicit logical vector have both passed independent verification.
+  </p>
+  <p class="links certificate-audit-links">
+    <a href="pair_partition_cpm_css_codes_data/certificate_bundles/definitive_audit.json">complete row-by-row audit (JSON)</a>
+    <a href="pair_partition_cpm_css_codes_data/certificate_bundles/definitive_audit.md">audit table (Markdown)</a>
+    <a href="pair_partition_cpm_css_codes_data/certificate_bundles/master_manifest.json">master manifest</a>
+  </p>
+<table id="verified-code-catalogue">
+    <thead>
+      <tr>
+        <th>\(\lbrack\!\lbrack n,k,d\rbrack\!\rbrack\) or lower bound</th>
+        <th>girth</th>
+        <th>\((J,L)\)</th>
+        <th>\(P\)</th>
+        <th>rate</th>
+        <th>files</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="small-lift"><td>[[1414,812,12]]</td><td>6</td><td>(3,14)</td><td>101</td><td>0.574</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/small_p_frontier/j3_l14_d12_p101/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/small_p_frontier/j3_l14_d12_p101/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/small_p_frontier/j3_l14_d12_p101/bundle.zip">bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1414_812_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1414_812_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1414_812_12/SHA256SUMS">SHA-256</a></td></tr>
+      <tr>
+        <td>[[232,62,12]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>29</td>
+        <td>0.267</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_232_62_12_cw8_P29.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_232_62_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_232_62_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_232_62_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[248,66,12]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>31</td>
+        <td>0.266</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_248_66_12_cw8_P31.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_248_66_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_248_66_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_248_66_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="gpm-frontier"><td>[[264,70,12]]</td><td>6</td><td>(3,8)</td><td>33</td><td>0.265</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c3c11_d12/gpm_pp_c3c11_frontier.npz">NPZ (cyclic-equivalent)</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c3c11_d12/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c3c11_d12/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr class="gpm-frontier"><td>[[280,74,12]]</td><td>6</td><td>(3,8)</td><td>35</td><td>0.264</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c5c7_d12/gpm_pp_c5c7_frontier.npz">NPZ (cyclic-equivalent)</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c5c7_d12/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c5c7_d12/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr class="gpm-frontier"><td>[[288,76,12]]</td><td>6</td><td>(3,8)</td><td>36</td><td>0.264</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c2_d12/gpm_pp_s3c3c2_frontier.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c2_d12/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c2_d12/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr>
+        <td>[[296,78,12]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>37</td>
+        <td>0.264</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/contributed_codes/nishad_maskara/pp_296_78_12_cw8_P37.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_296_78_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_296_78_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_296_78_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="gpm-frontier"><td>[[336,88,12]]</td><td>6</td><td>(3,8)</td><td>42</td><td>0.262</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c7_d12/gpm_pp_s3c7_frontier.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c7_d12/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c7_d12/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr class="gpm-frontier"><td>[[392,102,14]]</td><td>6</td><td>(3,8)</td><td>49</td><td>0.260</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c7c7_d14/gpm_pp_c7c7_frontier.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c7c7_d14/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/c7c7_d14/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr class="gpm-frontier"><td>[[432,112,14]]</td><td>6</td><td>(3,8)</td><td>54</td><td>0.259</td><td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c3_d14/gpm_pp_s3c3c3_frontier.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c3_d14/final_certificate.json">exact certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/s3c3c3_d14/search_summary.json">search summary</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_frontier/SHA256SUMS">SHA-256</a></td></tr>
+      <tr class="group-divider">
+        <td>[[472,122,14]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>59</td>
+        <td>0.258</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_472_122_14.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[472,122,16]]</td>
+        <td>8</td>
+        <td>(3,8)</td>
+        <td>59</td>
+        <td>0.258</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_472_122_16_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/bundles/qc_472_122_16_g8.zip">source bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_472_122_16/SHA256SUMS">SHA-256</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/strict_compute_472_122_16/strict_compute_apm_pp_472_122_16.npz">strict APM compute presentation</a></td>
+      </tr>
+      <tr>
+        <td>[[488,126,14]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>61</td>
+        <td>0.258</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_488_126_14.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_488_126_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_488_126_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_488_126_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[584,150,18]]</td>
+        <td>8</td>
+        <td>(3,8)</td>
+        <td>73</td>
+        <td>0.257</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_584_150_18_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_584_150_18_g8/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_584_150_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_584_150_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_584_150_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="apm-code" data-construction="APM-PP">
+        <td>[[1024,260,18]]</td>
+        <td>6</td>
+        <td>(3,8)</td>
+        <td>128</td>
+        <td>0.254</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/apm_pp_css.npz">APM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/X_lower_through_16.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/Z_lower_through_16.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/X_weight_20_witness.json">X weight-20 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p128_1024_260_18/Z_weight_18_witness.json">Z weight-18 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[1112,282,20]]</td>
+        <td>8</td>
+        <td>(3,8)</td>
+        <td>139</td>
+        <td>0.254</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1112_282_20_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1112_282_20_g8/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1112_282_20/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1112_282_20/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1112_282_20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[1336,338,22]]</td>
+        <td>8</td>
+        <td>(3,8)</td>
+        <td>167</td>
+        <td>0.253</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1336_338_22_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1336_338_22_g8/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1336_338_22/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1336_338_22/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1336_338_22/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[1784,450,24]]</td>
+        <td>8</td>
+        <td>(3,8)</td>
+        <td>223</td>
+        <td>0.252</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1784_450_24_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1784_450_24_g8/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1784_450_24/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1784_450_24/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1784_450_24/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[470,192,12]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>47</td>
+        <td>0.409</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_470_192_d12to22.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_470_192_d12to22/verification_report.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_470_192_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_470_192_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_470_192_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[530,216,12]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>53</td>
+        <td>0.408</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_530_216_12.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_530_216_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_530_216_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_530_216_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[590,240,12]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>59</td>
+        <td>0.407</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_590_240_12.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_590_240_12/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_590_240_12/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_590_240_12/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[710,288,14]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>71</td>
+        <td>0.406</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_710_288_14.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_710_288_14/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_710_288_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_710_288_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_710_288_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[970,392,16]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>97</td>
+        <td>0.404</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_970_392_16.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_970_392_16/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_970_392_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_970_392_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_970_392_16/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[1390,560,18]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>139</td>
+        <td>0.403</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1390_560_18.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1390_560_18/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1390_560_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1390_560_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1390_560_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[1490,600,18]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>149</td>
+        <td>0.403</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1490_600_18.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1490_600_18/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1490_600_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1490_600_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1490_600_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[1630,656,20]]</td>
+        <td>8</td>
+        <td>(3,10)</td>
+        <td>163</td>
+        <td>0.402</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1630_656_20_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1630_656_20_g8/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1630_656_20/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1630_656_20/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1630_656_20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[2110,848,22]]</td>
+        <td>6</td>
+        <td>(3,10)</td>
+        <td>211</td>
+        <td>0.402</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_2110_848_ge22.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2110_848_ge22/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2110_848_ge22/upper_X_w22_permanent.json">X upper witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2110_848_ge22/upper_Z_w22_permanent.json">Z upper witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2110_848_ge22/xz_swap_automorphism.json">X/Z swap</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2110_848_22/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2110_848_22/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2110_848_22/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="girth-eight">
+        <td>[[2230,896,24]]</td>
+        <td>8</td>
+        <td>(3,10)</td>
+        <td>223</td>
+        <td>0.402</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/qc_2230_896_24_g8.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/X_through22_certificates.tar.gz">lower-bound certificates</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/upper_X_w24_permanent.json">X upper witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/upper_Z_w24_permanent.json">Z upper witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2230_896_24_g8/xz_affine_isomorphism.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2230_896_24/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2230_896_24/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2230_896_24/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[1356,682,14]]</td>
+        <td>6</td>
+        <td>(3,12)</td>
+        <td>113</td>
+        <td>0.503</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1356_682_d14to24.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1356_682_d14to24/verification_report.json">verification data</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1356_682_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1356_682_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1356_682_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[1524,766,14]]</td>
+        <td>6</td>
+        <td>(3,12)</td>
+        <td>127</td>
+        <td>0.503</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_1524_766_14.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1524_766_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1524_766_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_1524_766_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[2004,1006,16]]</td>
+        <td>6</td>
+        <td>(3,12)</td>
+        <td>167</td>
+        <td>0.502</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_2004_1006_16.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2004_1006_16/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2004_1006_16/distance_X_through14.json">X lower bound</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2004_1006_16/distance_Z_through14.json">Z lower bound</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2004_1006_16/distance_X_through16.json">X witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2004_1006_16/distance_Z_through16.json">Z witness</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2004_1006_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2004_1006_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2004_1006_16/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[2676,1342,18]]</td>
+        <td>6</td>
+        <td>(3,12)</td>
+        <td>223</td>
+        <td>0.502</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_2676_1342_18.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2676_1342_18/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2676_1342_18/X_through16_summary.json">X lower bound</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2676_1342_18/Z_through16_summary.json">Z lower bound</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_2676_1342_18/X_weight18_witness.json">X witness</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2676_1342_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2676_1342_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_2676_1342_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[3122,1788,16]]</td>
+        <td>6</td>
+        <td>(3,14)</td>
+        <td>223</td>
+        <td>0.573</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_3122_1788_16.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_3122_1788_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_3122_1788_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_3122_1788_16/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="group-divider">
+        <td>[[276,98,14]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>23</td>
+        <td>0.355</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_276_98_14_randomized_equivalent.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_276_98_14/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_276_98_14/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_276_98_14/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[372,130,16]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>31</td>
+        <td>0.349</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_372_130_16.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_372_130_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_372_130_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_372_130_16/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[444,154,18]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>37</td>
+        <td>0.347</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_444_154_ge18.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_444_154_ge18/construction.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_444_154_ge18/verified_weight18_witnesses.json">weight-18 witnesses</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_444_154_ge18/xz_symmetry.json">X/Z symmetry</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_444_154_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_444_154_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_444_154_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[492,170,20]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>41</td>
+        <td>0.346</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_492_170_20.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_492_170_20/exact_distance_summary.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_492_170_20/X_through18_hybrid_certificates.tar.gz">lower-bound certificates</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_492_170_20/X_w20_witness_search.json">X witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_492_170_20/Z_w20_mapped_witness.json">Z witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_492_170_20/xz_involution_verification.json">X/Z involution</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_492_170_20/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_492_170_20/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_492_170_20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[516,178,20]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>43</td>
+        <td>0.345</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_516_178_20.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_516_178_20/index.json">verification data</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_516_178_20/distance_X_lower_certificates.tar.gz">lower-bound certificates</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_516_178_20/distance_X_witness_w20.json">X witness</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_516_178_20/xz_affine_isomorphism.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_516_178_20/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_516_178_20/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_516_178_20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[708,242,22]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>59</td>
+        <td>0.342</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/construction_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/lower_bound_chain_audit.json">lower-bound audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/xz_isomorphism.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/verified_weight22_logicals.json">weight-22 witnesses</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_708_242_ge22/proof.tar">proof archive</a></td>
+      </tr>
+      <tr data-distance-exact="false" data-distance-lower="20" data-distance-upper="76">
+        <td>[[876,298,&ge;20]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>73</td>
+        <td>0.340</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/construction_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/lower_bound_audit.json">lower-bound audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/lower_bound_certificates.tar.gz">lower-bound certificates</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/even_weight_audit.json">even-weight audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/xz_isomorphism.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/upper_bound_logicals.json">upper witnesses</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_876_298_ge20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr data-distance-exact="false" data-distance-lower="22" data-distance-upper="80">
+        <td>[[948,322,&ge;22]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>79</td>
+        <td>0.340</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/construction_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/lower_bound_chain_audit.json">lower-bound audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/xz_isomorphism.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_948_322_ge22/upper_bound_logicals.json">upper witnesses</a></td>
+      </tr>
+      <tr data-distance-exact="false" data-distance-lower="26" data-distance-upper="84">
+        <td>[[1068,362,&ge;26]]</td>
+        <td>6</td>
+        <td>(4,12)</td>
+        <td>89</td>
+        <td>0.339</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/candidate.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/verification_index.json">verification index</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/construction/matrix_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/distance_lower_bound_summary.json">lower-bound audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/css_duality_audit.json">X/Z isomorphism</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/upper_bound/permanent_logicals_w84.json">upper witnesses</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/certificate_bundle_ge26.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_1068_362_ge26/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[518,228,16]]</td>
+        <td>6</td>
+        <td>(4,14)</td>
+        <td>37</td>
+        <td>0.440</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_518_228_16.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_518_228_16/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_518_228_16/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_518_228_16/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[574,252,18]]</td>
+        <td>6</td>
+        <td>(4,14)</td>
+        <td>41</td>
+        <td>0.439</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_574_252_18_randomized_equivalent.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_574_252_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_574_252_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_574_252_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="apm-code" data-construction="APM-PP">
+        <td>[[576,294,12]]</td>
+        <td>6</td>
+        <td>(4,16)</td>
+        <td>36</td>
+        <td>0.510</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/j4_l16_p36_apm_cand060.apm.json">APM-PP input</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/exact_distance_audit.json">exact-distance audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/X_lower_through_10.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/Z_lower_through_10.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/X_weight_12_witness.json">X weight-12 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j4_l16_p36_576_294_12/Z_weight_12_witness.json">Z weight-12 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[784,398,d pending]]</td>
+        <td>6</td>
+        <td>(4,16)</td>
+        <td>49</td>
+        <td>0.508</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/candidate.npz">GPM-PP NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/construction_audit.json">construction audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/distance_screen_status.json">partial distance status</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/logical_upper_bound.jsonl">weight-78 logical</a><a href="pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[848,430,18]]</td>
+        <td>6</td>
+        <td>(4,16)</td>
+        <td>53</td>
+        <td>0.507</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_848_430_18/artifacts/fixed_input/qc_848_430_18_certified.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_848_430_18/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_848_430_18/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_848_430_18/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr>
+        <td>[[944,478,20]]</td>
+        <td>6</td>
+        <td>(4,16)</td>
+        <td>59</td>
+        <td>0.506</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/cpm/qc_944_478_ge20_randomized_equivalent.cpm">CPM</a><a href="pair_partition_cpm_css_codes_data/distance_records/qc_944_478_ge20/pp_944_478_d20_HxHz_GxGz.npz">weight-20 vectors</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_944_478_20/verification_index.json">certificate index</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_944_478_20/certificate_bundle.tar.gz">certificate bundle</a><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_944_478_20/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="apm-code girth-eight" data-construction="APM-PP / AOD-optimized">
+        <td>[[512,132,14]]</td><td>8</td><td>(3,8)</td><td>64</td><td>0.258</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_absolute_512_132_14/APM-PP_512_132_14_AOD_optimized.npz">absolute-AOD NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_relative_512_132_14/APM-PP_512_132_14_AOD_optimized.npz">relative-AOD NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/aod_absolute_512_132_14/exact_distance_and_aod_certificate.json">exact certificate</a></td>
+      </tr>
+      <tr class="apm-code" data-construction="CPM-PP / APM-PP frontier">
+        <td>[[560,286,12]]</td><td>4</td><td>(4,16)</td><td>35</td><td>0.511</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/j4_l16_p35_pp_exact_560_286_12.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/j4_l16_p35_pp_exact_560_286_12.apm">APM</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/p35_frontier_560_286_12/exact_distance_and_frontier_certificate.json">exact/frontier certificate</a></td>
+      </tr>
+      <tr class="apm-code girth-eight" data-construction="genuine APM-PP">
+        <td>[[2048,516,24]]</td><td>8</td><td>(3,8)</td><td>256</td><td>0.252</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/lifted_apm_pp_j3_l8_p256_s0000.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/exact_distance_audit.json">exact-distance audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_2048_516_24/independent_audit.json">lower audit</a></td>
+      </tr>
+      <tr class="apm-code girth-eight" data-construction="minimal-twist Twisted APM-PP" data-distance-exact="false" data-distance-lower="26">
+        <td>[[1536,388,&ge;26]]</td><td>8</td><td>(3,8)</td><td>192</td><td>0.253</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/APM_PP_INPUT_1536_388.json">APM-PP input</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/HX_ROWS_1536_388.json">X checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/HZ_ROWS_1536_388.json">Z checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/verify.py.txt">verifier</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/detail/certificate_W24_X.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/detail/certificate_W24_Z.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/apm_pp_1536_388.zip">source bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p192_1536_388_ge26/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="apm-code girth-eight" data-construction="minimal-twist APM-PP" data-distance-exact="false" data-distance-lower="26">
+        <td>[[2304,580,&ge;26]]</td><td>8</td><td>(3,8)</td><td>288</td><td>0.252</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/APM_PP_INPUT_2304_580.json">APM-PP input</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/HX_ROWS_2304_580.json">X checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/HZ_ROWS_2304_580.json">Z checks</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/verify_apm_pp_2304_580.py.txt">verifier</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/detail/certificate_W24_X.json">X lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/detail/certificate_W24_Z.json">Z lower certificate</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/apm_pp_2304_580.tar.gz">source bundle</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/j3_l8_p288_2304_580_ge26/SHA256SUMS">SHA-256</a></td>
+      </tr>
+      <tr class="apm-code" data-construction="genuine APM-PP">
+        <td>[[3840,1540,18]]</td><td>6</td><td>(3,10)</td><td>384</td><td>0.401</td>
+        <td class="file-links"><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/lifted_apm_pp_j3_l10_p384_s0003.npz">NPZ</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/independent_audit.json">independent audit</a><a href="pair_partition_cpm_css_codes_data/distance_records/apm_pp_additions/genuine_apm_3840_1540_18/summary.json">distance summary</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="worked-construction-example">Worked Construction Example</h2>
+  <p class="note">
+    The following steps trace the construction of the published
+    \(\lbrack\!\lbrack 472,122,14\rbrack\!\rbrack\) instance.  They show how a pair-partition
+    design becomes two binary CSS check matrices and how the stated code
+    parameters are then verified.
+  </p>
+  <ol>
+    <li>
+      <strong>Choose the block parameters.</strong>
+      Set \(J=3\), \(L=8\), and \(P=59\).  Thus each
+      CSS check matrix will have \(JP=177\) rows and
+      \(LP=472\) columns, with column weight 3 and row weight 8.
+    </li>
+    <li>
+      <strong>Generate and screen the pair-partition array M.</strong>
+      Each of the nine cells \(M_{ij}\) is a perfect matching of
+      \(\{0,\ldots,7\}\).  For example,
+      <div class="math-display">\[
+        M_{00}=\bigl\{\{0,5\},\{1,7\},\{2,4\},\{3,6\}\bigr\}.
+      \]</div>
+      The matchings are arranged so that no unordered pair is reused within
+      an array row or column.  The associated pairing graphs are checked
+      before any exponent search; a design that already forces a forbidden
+      short cycle is discarded here.
+    </li>
+    <li>
+      <strong>Form the linear system from M.</strong>
+      Write \(E=(e_{i,\ell})\) and \(D=(d_{j,\ell})\).  Every pair
+      \(\{u,v\}\) in \(M_{ij}\) gives
+      <div class="math-display">\[
+        d_{j,u}-e_{i,u}\equiv d_{j,v}-e_{i,v}\pmod P.
+      \]</div>
+      Here there are 48 exponent variables and 36 raw equations.  The pair
+      \(\{0,5\}\) in \(M_{00}\), for example, gives
+      <div class="math-display">\[
+        \begin{aligned}
+        d_{0,0}-e_{0,0} &\equiv d_{0,5}-e_{0,5}\pmod{59},\\
+        11-53 &\equiv 2-44 \equiv 17\pmod{59}.
+        \end{aligned}
+      \]</div>
+      Thus the published exponents satisfy this row of \(A_Mx=0\).
+    </li>
+    <li>
+      <strong>Solve over \(\mathbb F_{59}\) and screen the exponents.</strong>
+      One surviving solution is
+      <div class="math-display">\[
+        \begin{aligned}
+        E&=\begin{bmatrix}
+        53&43&36&43&56&44&49&9\\
+        56&8&52&24&2&45&29&47\\
+        5&14&44&22&23&39&33&32
+        \end{bmatrix},\\[4pt]
+        D&=\begin{bmatrix}
+        11&36&9&51&29&2&57&2\\
+        9&56&3&11&12&57&16&36\\
+        51&48&18&43&56&26&54&7
+        \end{bmatrix}.
+        \end{aligned}
+      \]</div>
+      Candidates that fail the same-side CPM cycle tests or reproduce a
+      stored low-weight logical pattern are rejected.  The stored patterns
+      accelerate construction; they are not used as a distance proof.
+    </li>
+    <li>
+      <strong>Lift the exponents to CPMs and verify the CSS code.</strong>
+      Replace every entry of \(E\) and \(D\) by the
+      corresponding 59-by-59 circulant permutation matrix.  Direct checks give
+      \(H_XH_Z^{\mathsf T}=0\), girth 6 on both sides, and
+      \(\operatorname{rank}(H_X)=\operatorname{rank}(H_Z)=175\).  Hence
+      <div class="math-display">\[
+        n=8\cdot59=472,\qquad k=472-175-175=122.
+      \]</div>
+    </li>
+    <li>
+      <strong>Certify the distance.</strong>
+      Complete searches find no non-stabilizer zero-syndrome vector through
+      weight 12 on either CSS side.  All such vectors have even weight, and
+      explicit weight-14 representatives are found on both sides.  Therefore
+      the exact distance is \(d=14\).
+    </li>
+  </ol>
+  <p class="file-links">
+    <a href="pair_partition_cpm_css_codes_data/reconstructed_instances/qc_472_122_14/reconstructed_exponents.json">M, E, and D</a>
+    <a href="pair_partition_cpm_css_codes_data/construction_audits/qc_472_122_14.json">construction audit</a>
+    <a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_14/distance_X_lower.json">X lower-bound record</a>
+    <a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_14/distance_Z_lower.json">Z lower-bound record</a>
+  </p>
+
+  <h2>Data Format</h2>
+  <div class="grid">
+    <section>
+      <h3>CPM exponent files</h3>
+      <p>
+        A <code>.cpm</code> file starts with <code>CPM_CSS_V1</code>.  The next line gives
+        the instance name, lift size <code>P</code>, row weight <code>L</code>, and the two
+        block-row counts.  The following <code>J</code> rows are the exponent array
+        <code>e</code> for <code>H_X</code>, and the next <code>J</code> rows are the exponent array
+        <code>d</code> for <code>H_Z</code>.
+      </p>
+      <pre>CPM_CSS_V1
+qc_590_240_12 59 10 3 3
+e_00 e_01 ... e_09
+e_10 e_11 ... e_19
+e_20 e_21 ... e_29
+d_00 d_01 ... d_09
+d_10 d_11 ... d_19
+d_20 d_21 ... d_29</pre>
+    </section>
+    <section>
+      <h3>Common format</h3>
+      <p>
+        The same <code>.cpm</code> format is used for both column-weight-three
+        and column-weight-four instances.
+      </p>
+      <ul class="file-list">
+        <li><code>J=3</code> files contain three <code>H_X</code> rows and three <code>H_Z</code> rows.</li>
+        <li><code>J=4</code> files contain four <code>H_X</code> rows and four <code>H_Z</code> rows.</li>
+      </ul>
+      <p>
+        The three files contributed by Nishad Maskara are distributed in
+        NumPy <code>.npz</code> format and contain the two binary check
+        matrices together with the supplied logical-vector data.
+      </p>
+    </section>
+  </div>
+
+  <h2>Distance Certification Summary</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>instance</th>
+        <th>lower-bound check</th>
+        <th>upper-bound check</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>[[232,62,12]]</td><td>complete exclusion through weight 10 on both CSS sides</td><td>non-stabilizer representatives of weight 12 on both CSS sides</td></tr>
+      <tr><td>[[248,66,12]]</td><td>complete exclusion through weight 10 on both CSS sides</td><td>non-stabilizer representatives of weight 12 on both CSS sides</td></tr>
+      <tr><td>[[264,70,12]]</td><td>full-root connected-support exclusion through weight 10 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-12 logical representatives on both CSS sides</td></tr>
+      <tr><td>[[280,74,12]]</td><td>full-root connected-support exclusion through weight 10 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-12 logical representatives on both CSS sides</td></tr>
+      <tr><td>[[288,76,12]]</td><td>full-root connected-support exclusion through weight 10 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-12 logical representatives on both CSS sides</td></tr>
+      <tr><td>[[296,78,12]]</td><td>complete exclusion through weight 10 on both CSS sides</td><td>non-stabilizer representatives of weight 12 on both CSS sides</td></tr>
+      <tr><td>[[336,88,12]]</td><td>full-root connected-support exclusion through weight 10 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-12 logical representatives on both CSS sides</td></tr>
+      <tr><td>[[392,102,14]]</td><td>full-root connected-support exclusion through weight 12 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-14 logical representatives on both CSS sides</td></tr>
+      <tr><td>[[432,112,14]]</td><td>full-root connected-support exclusion through weight 12 on both CSS sides, plus even-kernel parity</td><td>independently verified weight-14 logical representatives on both CSS sides</td></tr>
+      <tr class="girth-eight"><td>[[472,122,16]] (girth 8)</td><td>complete exclusion through weight 14 on both CSS sides</td><td>non-stabilizer representatives of weight 16 on both CSS sides</td></tr>
+      <tr><td>[[472,122,14]]</td><td>complete exclusion through weight 12, plus even-weight property</td><td>non-stabilizer representatives of weight 14</td></tr>
+      <tr><td>[[488,126,14]]</td><td>complete exclusion through weight 12, plus even-weight property</td><td>non-stabilizer representatives of weight 14</td></tr>
+      <tr class="girth-eight"><td>[[584,150,18]] (girth 8)</td><td>complete exclusion through weight 16 on both CSS sides</td><td>non-stabilizer representatives of weight 18 on both CSS sides</td></tr>
+      <tr class="girth-eight"><td>[[1112,282,20]] (girth 8)</td><td>complete exclusion through weight 18 on both CSS sides</td><td>non-stabilizer representative of weight 20</td></tr>
+      <tr class="girth-eight"><td>[[1336,338,22]] (girth 8)</td><td>complete exclusion through weight 20 on both CSS sides</td><td>non-stabilizer representative of weight 22</td></tr>
+      <tr class="girth-eight"><td>[[1784,450,24]] (girth 8)</td><td>complete X-side exclusion through weight 22, transferred by a verified X/Z coordinate involution</td><td>non-stabilizer representatives of weight 24 on both CSS sides</td></tr>
+      <tr><td>[[470,192,12]]</td><td>complete exclusion through weight 10 on both CSS sides</td><td>verified weight-12 X-logical representative; hence the minimum distance is exactly 12</td></tr>
+      <tr><td>[[530,216,12]]</td><td>complete exclusion through weight 10, plus even-weight property</td><td>non-stabilizer representatives of weight 12</td></tr>
+      <tr><td>[[590,240,12]]</td><td>complete exclusion through weight 10, plus even-weight property</td><td>non-stabilizer representatives of weight 12</td></tr>
+      <tr><td>[[710,288,14]]</td><td>complete exclusion through weight 12 on both CSS sides</td><td>verified weight-14 logical representatives on both CSS sides; hence the minimum distance is exactly 14</td></tr>
+      <tr><td>[[970,392,16]]</td><td>complete exclusion through weight 14 on both CSS sides</td><td>verified weight-16 logical representatives on both CSS sides; hence the minimum distance is exactly 16</td></tr>
+      <tr><td>[[1390,560,18]]</td><td>complete exclusion through weight 16 on both CSS sides</td><td>verified weight-18 logical representatives on both CSS sides; hence the minimum distance is exactly 18</td></tr>
+      <tr><td>[[1490,600,18]]</td><td>complete exclusion through weight 16 on both CSS sides</td><td>verified weight-18 logical representatives on both CSS sides; hence the minimum distance is exactly 18</td></tr>
+      <tr class="girth-eight"><td>[[1630,656,20]] (girth 8)</td><td>88 verified first-branch certificates on each CSS side completely exclude weights through 18</td><td>verified weight-20 logical representatives on both CSS sides; hence the minimum distance is exactly 20</td></tr>
+      <tr><td>[[2110,848,22]]</td><td>90 verified first-branch certificates exclude X-type logical vectors through weight 20; a verified involutive X/Z coordinate swap transfers the exclusion to the Z side</td><td>independently verified permanent kernel vectors of weight 22 on both CSS sides</td></tr>
+      <tr><td>[[1356,682,14]]</td><td>complete exclusion through weight 12 on both CSS sides</td><td>verified weight-14 X-logical representative; hence the minimum distance is exactly 14</td></tr>
+      <tr><td>[[1524,766,14]]</td><td>complete exclusion through weight 12, plus even-weight property</td><td>non-stabilizer representatives of weight 14</td></tr>
+      <tr><td>[[2004,1006,16]]</td><td>complete exclusion through weight 14 on both CSS sides, repeated by independent runs</td><td>independently verified weight-16 logical representatives on both CSS sides; hence the minimum distance is exactly 16</td></tr>
+      <tr><td>[[2676,1342,18]]</td><td>15,708 verified X-side and 15,828 verified Z-side certificates completely exclude logical vectors through weight 16, with no timeouts</td><td>independently verified weight-18 X-logical representative; hence the minimum distance is exactly 18</td></tr>
+      <tr><td>[[3122,1788,16]]</td><td>complete exclusion through weight 14, plus even-weight property</td><td>non-stabilizer representatives of weight 16</td></tr>
+      <tr><td>[[276,98,14]]</td><td>complete exclusion through weight 12, plus row-family parity</td><td>non-stabilizer representatives of weight 14</td></tr>
+      <tr><td>[[372,130,16]]</td><td>complete exclusion through weight 14, plus row-family parity</td><td>non-stabilizer representatives of weight 16</td></tr>
+      <tr><td>[[444,154,18]]</td><td>124 verified X-side and 128 verified Z-side first-branch certificates completely exclude weights through 16; direct row-space calculations exclude odd zero-syndrome weights</td><td>verified weight-18 logical representatives on both CSS sides; hence the minimum distance is exactly 18</td></tr>
+      <tr><td>[[492,170,20]]</td><td>1,362 independently verified hybrid second- and third-branch certificates completely exclude X-type logical vectors through weight 18; the even-weight property and a verified X/Z involution transfer the bound to both CSS sides</td><td>independently verified weight-20 logical representatives on both CSS sides; hence the minimum distance is exactly 20</td></tr>
+      <tr><td>[[516,178,20]]</td><td>14,148 independently verified X-side third-branch certificates completely exclude weights through 18; a verified CPM-affine X/Z coordinate isomorphism transfers the bound to the Z side</td><td>independently verified X-type logical representative of weight 20; hence the minimum distance is exactly 20</td></tr>
+      <tr><td>[[708,242,22]]</td><td>an independently re-audited multilevel X-side certificate chain excludes weights through 20; a verified CPM-affine X/Z isomorphism transfers the bound to the Z side</td><td>independently verified weight-22 logical representatives on both CSS sides; hence the minimum distance is exactly 22</td></tr>
+      <tr><td>[[876,298,d&ge;20]]</td><td>a complete X-side certificate audit excludes weights through 18; the even-weight property and a verified CPM-affine X/Z isomorphism transfer the bound to both CSS sides</td><td>verified logical representatives give <code>d &le; 76</code>; the weight-20 search is continuing</td></tr>
+      <tr><td>[[948,322,d&ge;22]]</td><td>a complete multilevel X-side certificate chain excludes weights through 20; a verified CPM-affine X/Z isomorphism transfers the bound to the Z side</td><td>verified logical representatives give <code>d &le; 80</code>; the weight-22 search is continuing</td></tr>
+      <tr><td>[[1068,362,d&ge;26]]</td><td>all deterministic X-side QC-root shards exclude weights through 24; the even-weight certificate and a verified CPM-affine X/Z isomorphism give the bound d&ge;26 on both CSS sides</td><td>independently verified weight-84 logical representatives on both CSS sides give <code>d &le; 84</code></td></tr>
+      <tr><td>[[518,228,16]]</td><td>complete exclusion through weight 14, plus row-family parity</td><td>non-stabilizer representatives of weight 16</td></tr>
+      <tr><td>[[574,252,18]]</td><td>complete exclusion through weight 16, plus row-family parity</td><td>X-side non-stabilizer representative of weight 18</td></tr>
+      <tr><td>[[848,430,18]]</td><td>complete exclusion through weight 16, plus row-family parity</td><td>X-side non-stabilizer representative of weight 18</td></tr>
+      <tr><td>[[944,478,20]]</td><td>complete X-side exclusion through weight 18, plus verified CSS-side isometry</td><td>non-stabilizer representatives of weight 20 on both CSS sides</td></tr>
+    </tbody>
+  </table>
+
+  <h2>CSS-Side Isometries and Fold-Transversal Clifford Gates</h2>
+  <p>
+    The public verification records for <code>[[574,252,18]]</code>,
+    <code>[[944,478,20]]</code>, <code>[[516,178,20]]</code>, <code>[[1784,450,24]]</code>, and
+    <code>[[2110,848,22]]</code> include Hamming-isometric coordinate
+    permutations \(\pi\) that exchange the two stabilizer row spaces:
+  </p>
+  <div class="math-display">\[
+    \pi\!\left(\operatorname{row}(H_X)\right)=\operatorname{row}(H_Z),
+    \qquad
+    \pi\!\left(\operatorname{row}(H_Z)\right)=\operatorname{row}(H_X).
+  \]</div>
+  <p>
+    Besides transferring distance information between the two CSS sides,
+    this implies that the physical operation \(P_\pi H^{\otimes n}\)
+    normalizes the stabilizer group.  At the code level it therefore
+    implements a logical Clifford using only single-qubit Hadamards and a
+    qubit permutation: a Hadamard-type
+    <a href="https://arxiv.org/abs/2202.06647">fold-transversal gate</a>.
+  </p>
+  <ul>
+    <li>
+      For <code>[[574,252,18]]</code>, the verified permutation is a
+      fixed-point-free involution consisting of 287 disjoint transpositions
+      (<a href="pair_partition_cpm_css_codes_data/distance_records/qc_574_252_18/css_swap_audit.json">verification record</a>).
+    </li>
+    <li>
+      For <code>[[944,478,20]]</code>, it is likewise a fixed-point-free
+      involution, consisting of 472 disjoint transpositions
+      (<a href="pair_partition_cpm_css_codes_data/distance_records/qc_944_478_ge20/css_swap_audit.json">verification record</a>).
+    </li>
+    <li>
+      For <code>[[516,178,20]]</code>, a verified CPM-affine coordinate
+      permutation exchanges the two CSS sides and transfers the complete
+      weight-18 exclusion
+      (<a href="pair_partition_cpm_css_codes_data/distance_records/qc_516_178_20/xz_affine_isomorphism.json">verification record</a>).
+    </li>
+    <li>
+      For <code>[[1784,450,24]]</code>, a verified involution exchanges the
+      two row spaces and transfers the complete weight-22 exclusion from the
+      X side to the Z side
+      (<a href="pair_partition_cpm_css_codes_data/distance_records/qc_1784_450_24_g8/xz_isomorphism/verification.json">verification record</a>).
+    </li>
+    <li>
+      For <code>[[2110,848,22]]</code>, a verified involutive CPM
+      coordinate permutation exchanges all 633 rows on the two CSS sides and
+      transfers the complete weight-20 exclusion
+      (<a href="pair_partition_cpm_css_codes_data/distance_records/qc_2110_848_ge22/xz_swap_automorphism.json">verification record</a>).
+    </li>
+  </ul>
+  <p class="note">
+    This stabilizer-level result does not by itself identify the logical gate
+    with independent Hadamards on all encoded qubits.  The induced logical
+    symplectic action may permute or mix logical degrees of freedom and must be
+    computed separately.  The physical cost and fault-tolerance implications
+    of realizing the qubit permutation depend on the hardware connectivity and
+    implementation.
+  </p>
+
+  <h2>Code Data Files</h2>
+  <details>
+    <summary>CPM exponent files</summary>
+    <div>
+      <ul class="file-list">
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_472_122_16_g8.cpm">qc_472_122_16_g8.cpm</a> (girth-8 paper instance)</li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_472_122_14.cpm">qc_472_122_14.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_488_126_14.cpm">qc_488_126_14.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_584_150_18_g8.cpm">qc_584_150_18_g8.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_1112_282_20_g8.cpm">qc_1112_282_20_g8.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_1336_338_22_g8.cpm">qc_1336_338_22_g8.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_1784_450_24_g8.cpm">qc_1784_450_24_g8.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_530_216_12.cpm">qc_530_216_12.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_590_240_12.cpm">qc_590_240_12.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_1524_766_14.cpm">qc_1524_766_14.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_3122_1788_16.cpm">qc_3122_1788_16.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_276_98_14_randomized_equivalent.cpm">qc_276_98_14_randomized_equivalent.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_372_130_16.cpm">qc_372_130_16.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_518_228_16.cpm">qc_518_228_16.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_574_252_18_randomized_equivalent.cpm">qc_574_252_18_randomized_equivalent.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/certificate_bundles/qc_848_430_18/artifacts/fixed_input/qc_848_430_18_certified.cpm">qc_848_430_18.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_944_478_ge20_randomized_equivalent.cpm">qc_944_478_ge20_randomized_equivalent.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_444_154_ge18.cpm">qc_444_154_ge18.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_516_178_20.cpm">qc_516_178_20.cpm</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/cpm/qc_2110_848_ge22.cpm">qc_2110_848_ge22.cpm</a></li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>Additional girth-8 instance: source and verification records</summary>
+    <div>
+      <ul class="file-list">
+        <li><a href="pair_partition_cpm_css_codes_data/bundles/qc_472_122_16_g8.zip">original source-data bundle</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/reconstructed_instances/qc_472_122_16_g8/reconstructed_exponents.json">reconstructed exponent and pair-partition data</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/construction_audits/qc_472_122_16_g8.json">construction audit</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/distance_summary.json">distance and girth summary</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/distance_X_lower.json">X-side complete lower-bound certificate</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/distance_Z_lower.json">Z-side complete lower-bound certificate</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/distance_X_witness.json">X-side weight-16 witness</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/distance_Z_witness.json">Z-side weight-16 witness</a></li>
+        <li><a href="pair_partition_cpm_css_codes_data/distance_records/qc_472_122_16_g8/tanner8_witnesses.json">Tanner 8-cycle witnesses</a></li>
+      </ul>
+    </div>
+  </details>
+
+  <section class="research-tip" id="rank-deficient-permanent-tip">
+    <p class="tip-kicker">Research Tip</p>
+    <h2>Rank-deficient permanent bound</h2>
+    <p>
+      Let \(P\) be odd and let
+      \(A(x)\in R_P^{J\times L}\) be a type-1 QC
+      parity-check matrix with \(L\ge J+1\) (each entry is zero or a
+      monomial), where
+      \(R_P=\mathbb F_2[x]/(x^P-1)\).
+      For every \(J\)-column set \(T\), take the maximal minor
+      \(\det A_T(x)\) (equivalently, its permanent in
+      characteristic two), and define
+    </p>
+    <div class="math-display">\[
+      g_A(x)=\gcd\!\left(x^P-1,\left\{\det A_T(x):|T|=J\right\}\right).
+    \]</div>
+    <p>
+      Let \(\mathcal M(A)\) be the binary span of all maximal-minor codewords
+      obtained from \(J+1\) columns, together with all of their cyclic
+      shifts.  Then its dimension is exactly
+    </p>
+    <div class="math-display">\[
+      \dim_{\mathbb F_2}\mathcal M(A)=(L-J)\bigl(P-\deg g_A\bigr).
+    \]</div>
+    <p>
+      Consequently, for a CSS pair with binary lifts \(H_X\)
+      and \(H_Z\), where
+      \(A_Z(x)\) has size
+      \(J_Z\times L\) and
+      \(g_Z=g(A_Z)\), the following is a
+      sufficient condition:
+    </p>
+    <div class="math-display">\[
+      (L-J_Z)\bigl(P-\deg g_Z\bigr)
+      >\operatorname{rank}_{\mathbb F_2}H_X
+      \quad\Longrightarrow\quad
+      d_X\le (J_Z+1)!.
+    \]</div>
+    <p>
+      The analogous statement with \(X\) and \(Z\) exchanged
+      gives an upper bound on \(d_Z\).  The familiar
+      maximum-rank case for a fully populated CPM matrix is recovered by
+      \(g_A(x)=x+1\).
+    </p>
+    <p>
+      <strong>Proof idea.</strong> Since \(P\) is odd,
+      \(x^P-1\) is square-free.  Chinese remaindering
+      splits \(R_P\) into field components.  On every
+      full-row-rank component, the maximal-minor vectors span the entire
+      kernel; on the remaining components they vanish.  Summing the component
+      dimensions gives the equality above.  The CSS inequality then forces one
+      of these vectors outside the opposite stabilizer row space, while its
+      type-1 permanent construction has weight at most
+      \((J+1)!\).
+    </p>
+    <p class="tip-scope">
+      Scope: this is a sufficient bound for odd-lift, type-1 QC/CPM CSS codes,
+      not a statement about arbitrary quantum LDPC codes.  It is recorded here
+      as a candidate extension for independent verification.
+    </p>
+  </section>
+
+  <section class="research-tip" id="girth-eight-eventual-lift-tip">
+    <p class="tip-kicker">Practical Research Tip</p>
+    <h2>Distance-aware girth-eight screening before exponent search</h2>
+    <p>
+      Fix a \(J\times J\) pair-partition array \(M\), and let
+      \(A_M\) be its integer paired-difference matrix.  On
+      the rational PP solution space
+      \(V_{\mathbb Q}(M)=\ker_{\mathbb Q}A_M\), every condition
+      needed for mixed distinctness and Tanner girth at least eight is the
+      nonvanishing of a homogeneous linear form: a mixed-collision form, a
+      same-side four-cycle form, or a same-side six-cycle form.  The total
+      number before deduplication is
+    </p>
+    <div class="math-display">\[
+      B_8(J,L)
+      =2\binom{J}{2}\binom{L}{2}
+      +J^2\binom{L/2}{2}
+      +12\binom{J}{3}\binom{L}{3}.
+    \]</div>
+    <p>
+      For each forbidden row vector \(f\), perform the exact rational
+      rank test
+    </p>
+    <div class="math-display">\[
+      \operatorname{rank}_{\mathbb Q}
+      \begin{bmatrix}A_M\\ f\end{bmatrix}
+      =\operatorname{rank}_{\mathbb Q}(A_M)+1.
+    \]</div>
+    <p>
+      <strong>Immediate rejection rule.</strong> If even one test fails, that
+      collision, four-cycle, or six-cycle is forced by the PP equations for
+      all but finitely many primes.  Discard \(M\) before selecting a
+      lift size, sampling exponents, expanding CPMs, or running a distance
+      search.  A larger generic lift will not repair the obstruction.
+    </p>
+    <p>
+      If every test passes, then all sufficiently large nonexceptional primes
+      admit PP labels with girth at least eight, and a uniform PP solution has
+    </p>
+    <div class="math-display">\[
+      \Pr\!\left[
+        \substack{\text{valid PP labels},\\
+        \operatorname{girth}(H_X),\operatorname{girth}(H_Z)\ge 8}
+      \right]
+      \ge 1-\frac{B_8(J,L)}{P}.
+    \]</div>
+    <p>
+      The bound \(P>B_8(J,L)\) is only a coarse existence proof,
+      not a recommended lift-size rule.  For an actual prime \(P\),
+      restrict the forbidden forms to a basis of the gauge quotient
+      \(V(\mathbb F_P;M)/G\).  Candidate screening then
+      consists only of short dot products in \(q\) coordinates.  Forms
+      whose coefficient vectors are proportional define the same hyperplane;
+      normalize them projectively and test each distinct hyperplane once.  If
+      \(N_{\mathrm{eff}}\) distinct hyperplanes remain, the same argument
+      improves the finite-field bound to \(1-N_{\mathrm{eff}}/P\).
+    </p>
+
+    <h3>Add the minimum-distance obstruction test</h3>
+    <p>
+      The girth test is only the first filter.  For a target
+      \(D\), enumerate the finitely many connected symbolic X- and
+      Z-kernel support templates of weight below \(D\).  A template is
+      harmless if it is a stabilizer; otherwise require at least one of its
+      linear closure forms to be nonzero on \(V_{\mathbb Q}(M)\).  If
+      all such templates pass, the same hyperplane argument gives
+    </p>
+    <div class="math-display">\[
+      \Pr\!\left[
+        \substack{\text{valid PP labels},\\
+        \operatorname{girth}(H_X),\operatorname{girth}(H_Z)\ge 8,\\ d\ge D}
+      \right]
+      \ge 1-\frac{N_{\mathrm{eff}}+N_{M,D}}{P}.
+    \]</div>
+    <p>
+      outside a finite exceptional-prime set.  Here
+      \(N_{M,D}\) is the number of non-stabilizer templates
+      retained in the union bound.  This turns the structural prefilter into
+      a genuine distance-and-girth existence test; the bound is conservative
+      and does not replace a fixed-matrix exact-distance certificate.
+    </p>
+
+    <h3>Joint audit of the available girth-eight arrays</h3>
+    <table>
+      <thead>
+        <tr><th>Source array</th><th><code>(J,L)</code></th><th>Fixed code</th><th>Generic joint guarantee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>qc_472_122_16_g8</code></td><td>\((3,8)\)</td><td>\(\lbrack\!\lbrack472,122,16\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge10\)</td></tr>
+        <tr><td><code>qc_584_150_18_g8</code></td><td>\((3,8)\)</td><td>\(\lbrack\!\lbrack584,150,18\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge10\)</td></tr>
+        <tr><td><code>qc_1112_282_20_g8</code></td><td>\((3,8)\)</td><td>\(\lbrack\!\lbrack1112,282,20\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge10\)</td></tr>
+        <tr><td><code>qc_1336_338_22_g8</code></td><td>\((3,8)\)</td><td>\(\lbrack\!\lbrack1336,338,22\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge10\)</td></tr>
+        <tr><td><code>qc_1784_450_24_g8</code></td><td>\((3,8)\)</td><td>\(\lbrack\!\lbrack1784,450,24\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge10\)</td></tr>
+        <tr><td><code>qc_1630_656_20_g8</code></td><td>\((3,10)\)</td><td>\(\lbrack\!\lbrack1630,656,20\rbrack\!\rbrack\)</td><td>\(g\ge8,\ d\ge12\)</td></tr>
+      </tbody>
+    </table>
+    <p>
+      These six arrays, for which <code>M</code> is available, pass both CSS
+      sides of the exact rational symbolic-support audit.  The fixed-code
+      distances in the third column remain the stronger claims at their
+      displayed lift sizes; the last column is the lift-independent generic
+      guarantee proved for the underlying pair-partition array.
+    </p>
+
+    <h3>Practical search order</h3>
+    <ol>
+      <li>Reject pair arrays with a forced mixed collision, four-cycle, or six-cycle.</li>
+      <li>Reject arrays with a generically forced non-stabilizer support below the target <code>D</code>.</li>
+      <li>Reduce the remaining forms to quotient coordinates and deduplicate proportional hyperplanes.</li>
+      <li>Expand CPMs only for survivors, then certify the exact finite-<code>P</code> distance.</li>
+    </ol>
+
+    <h3>Structural prefilter audit</h3>
+    <table>
+      <thead>
+        <tr><th>PP family</th><th>Admissible arrays</th><th>Raw forms &rarr; distinct hyperplanes</th><th>Surviving <code>q</code></th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>(3,8)</code></td><td>9 / 9</td><td>894 &rarr; 192</td><td>6</td></tr>
+        <tr><td><code>(3,10)</code></td><td>7 / 8</td><td>1,800 &rarr; 555</td><td>8</td></tr>
+        <tr><td><code>(3,12)</code></td><td>1 / 2</td><td>3,171 &rarr; 1,875</td><td>10</td></tr>
+        <tr><td><code>(3,14)</code></td><td>1 / 1</td><td>5,103 &rarr; 1,995</td><td>12</td></tr>
+        <tr><td><code>(4,12)</code></td><td>2 / 3</td><td>11,592 &rarr; 1,218</td><td>8</td></tr>
+        <tr><td><code>(4,14)</code></td><td>0 / 2</td><td>18,900 &rarr; &mdash;</td><td>&mdash;</td></tr>
+        <tr><td><code>(4,16)</code></td><td>0 / 1</td><td>28,768 &rarr; &mdash;</td><td>&mdash;</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Among the catalogue JSON records that include <code>M</code>, canonicalizing
+      pair order leaves 26 distinct arrays, of which 20 pass the exact rational
+      test.  Every audited <code>*_g8</code> array passes.  The arrays underlying
+      <code>qc_590_240_12</code>, <code>qc_1524_766_14</code>,
+      <code>qc_372_130_16</code>, <code>qc_518_228_16</code>,
+      <code>qc_574_252_18</code>, and <code>qc_848_430_18</code> fail because
+      their PP equations force at least one six-cycle form to vanish.
+    </p>
+    <p>
+      Projective deduplication is substantial: it reduces 894 raw forms to 192
+      hyperplanes for <code>(3,8)</code>, and 11,592 to 1,218 for
+      <code>(4,12)</code>.  These rational counts are uniform across the
+      surviving arrays within each displayed family; reduction modulo a
+      particular prime can merge further hyperplanes.
+    </p>
+    <p class="tip-scope">
+      Scope: the first test decides eventual structural feasibility, while the
+      template test adds a conservative generic distance target.  The result
+      guarantees girth at least eight, not exactly eight, and does not transfer
+      the fixed code's exact distance to other lifts.  Every selected
+      finite-<code>P</code> matrix must still be checked directly.
+    </p>
+  </section>
+
+  <h2 id="memory-efficiency">Memory Efficiency Relative to the Surface Code</h2>
+  <p class="note">
+    Following the comparison used in Figure 1 (left) of
+    <a href="https://arxiv.org/abs/2607.27644">arXiv:2607.27644</a>, the vertical
+    axis is \(\eta=kd^2/n\) and the horizontal axis is the
+    block length \(n\).  The rotated surface-code baseline is
+    \(\eta=1\).  Thus, a value \(\eta\) means that the PP code
+    uses \(1/\eta\) as many data qubits as \(k\) independent
+    distance-\(d\) surface-code patches under this comparison.  Both
+    axes are logarithmic.  This data-qubit metric does not include syndrome
+    ancillas and does not by itself predict circuit-level logical error rates.
+    As in the distance plot, only the per-family Pareto frontier for the
+    plotted axes is shown.  The semi-transparent girth-4 frontier points
+    appear only in the graph and are not included in the catalogue table.
+  </p>
+  <div id="efficiency-controls" class="plot-controls" aria-label="Filter memory-efficiency points by J and L"></div>
+  <div class="distance-explorer">
+    <div class="plot-panel">
+      <svg id="efficiency-plot" role="img" aria-labelledby="efficiency-plot-title efficiency-plot-desc">
+        <title id="efficiency-plot-title">PP-code memory efficiency relative to the surface code</title>
+        <desc id="efficiency-plot-desc">The horizontal axis is block length n and the vertical axis is k d squared divided by n. Only per-family Pareto-frontier points are shown; the complete table retains every catalogue code. Both axes are logarithmic.</desc>
+      </svg>
+      <div id="efficiency-legend" class="plot-legend"></div>
+    </div>
+    <aside id="efficiency-details" class="plot-details" aria-live="polite">
+      <h3>Select a code</h3>
+      <p class="note">Hover over a point, or select it with a mouse, keyboard, or touch.</p>
+    </aside>
+  </div>
+
+  <h2 id="citation">Citation</h2>
+  <pre>@misc{okadaKasaiPairPartitionCPM2026,
+  author        = {Koki Okada and Kenta Kasai},
+  title         = {Pair-Partition Constructions for CPM-Based Quantum LDPC Codes},
+  year          = {2026},
+  eprint        = {2607.14091},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  doi           = {10.48550/arXiv.2607.14091},
+  url           = {https://arxiv.org/abs/2607.14091}
+}</pre>
+</main>
+<script>
+const typesetMath = (node) => {
+  if (!window.MathJax || typeof window.MathJax.typesetPromise !== 'function') return;
+  if (typeof window.MathJax.typesetClear === 'function') {
+    window.MathJax.typesetClear([node]);
+  }
+  window.MathJax.typesetPromise([node]).catch((error) => {
+    console.warn('MathJax typesetting failed', error);
+  });
+};
+
+const girthFourGraphCodes = [
+  [16, 8, 2, 3, 8, 2],
+  [40, 14, 4, 3, 8, 5],
+  [88, 26, 6, 3, 8, 11],
+  [20, 12, 2, 3, 10, 2],
+  [50, 24, 4, 3, 10, 5],
+  [110, 48, 6, 3, 10, 11],
+  [230, 96, 8, 3, 10, 23],
+  [24, 16, 2, 3, 12, 2],
+  [84, 46, 4, 3, 12, 7],
+  [228, 118, 6, 3, 12, 19],
+  [444, 226, 8, 3, 12, 37],
+  [804, 406, 10, 3, 12, 67],
+  [28, 20, 2, 3, 14, 2],
+  [70, 44, 4, 3, 14, 5],
+  [322, 188, 6, 3, 14, 23],
+  [518, 300, 8, 3, 14, 37],
+  [938, 540, 10, 3, 14, 67],
+  [24, 14, 2, 4, 12, 2],
+  [60, 26, 4, 4, 12, 5],
+  [84, 34, 6, 4, 12, 7],
+  [132, 50, 8, 4, 12, 11],
+  [204, 74, 10, 4, 12, 17],
+  [28, 18, 2, 4, 14, 2],
+  [70, 36, 4, 4, 14, 5],
+  [98, 48, 6, 4, 14, 7],
+  [182, 84, 8, 4, 14, 13],
+  [238, 108, 10, 4, 14, 17],
+  [518, 228, 12, 4, 14, 37],
+  [32, 22, 2, 4, 16, 2],
+  [80, 46, 4, 4, 16, 5],
+  [176, 94, 6, 4, 16, 11],
+  [208, 110, 8, 4, 16, 13],
+  [368, 190, 10, 4, 16, 23],
+  [752, 382, 12, 4, 16, 47]
+].map(([n, k, d, J, L, P], index) => {
+  const certificateRoot =
+    `pair_partition_cpm_css_codes_data/certificate_bundles/qc_${n}_${k}_${d}`;
+  return {
+    id: `girth-four-graph-code-${index}`,
+    n, k, d, lower: d, upper: d, J, L, P,
+    girth: '4',
+    rate: (k / n).toFixed(3),
+    exact: true,
+    graphOnly: true,
+    construction: 'graph-only PP',
+    links: [
+      { label: 'certificate index', href: `${certificateRoot}/verification_index.json` },
+      { label: 'certificate bundle', href: `${certificateRoot}/certificate_bundle.tar.gz` },
+      { label: 'SHA-256', href: `${certificateRoot}/SHA256SUMS` }
+    ]
+  };
+});
+
+const provisionalDistanceTargets = [
+  {
+    id: 'provisional-gpm-j4-l16-c7c7-seed260824',
+    n: 784, k: 398, d: 18, lower: null, upper: 78,
+    J: 4, L: 16, P: 49, girth: '6', rate: '0.508',
+    exact: false, provisional: true, construction: 'GPM-PP',
+    links: [
+      { label: 'GPM-PP NPZ', href: 'pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/candidate.npz' },
+      { label: 'construction audit', href: 'pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/construction_audit.json' },
+      { label: 'partial distance status', href: 'pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/distance_screen_status.json' },
+      { label: 'weight-78 logical', href: 'pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/logical_upper_bound.jsonl' },
+      { label: 'SHA-256', href: 'pair_partition_cpm_css_codes_data/distance_records/gpm_pp_j4_l16_c7c7_seed260824/SHA256SUMS' }
+    ]
+  }
+];
+
+(() => {
+  const catalogue = document.querySelector('#verified-code-catalogue');
+  const svg = document.querySelector('#distance-plot');
+  const controls = document.querySelector('#plot-controls');
+  const details = document.querySelector('#plot-details');
+  const legend = document.querySelector('#plot-legend');
+  if (!catalogue || !svg || !controls || !details || !legend) return;
+
+  const parseParameters = (text) => {
+    const values = text.match(/\d+/g);
+    return values && values.length >= 3 ? values.slice(0, 3).map(Number) : null;
+  };
+  const catalogueCodes = [...catalogue.tBodies[0].rows].map((row, index) => {
+    const cells = row.cells;
+    const parameters = parseParameters(cells[0].textContent);
+    const jl = (cells[2].textContent.match(/\d+/g) || []).map(Number);
+    if (!parameters || jl.length < 2) return null;
+    const links = [...cells[5].querySelectorAll('a')].map((link) => ({
+      label: link.textContent.trim(),
+      href: link.getAttribute('href')
+    }));
+    const lower = Number(row.dataset.distanceLower || parameters[2]);
+    const upper = row.dataset.distanceUpper ? Number(row.dataset.distanceUpper) : null;
+    const exact = row.dataset.distanceExact !== 'false';
+    return {
+      id: `catalogue-code-${index}`,
+      n: parameters[0], k: parameters[1], d: lower,
+      lower, upper,
+      J: jl[0], L: jl[1], P: Number(cells[3].textContent),
+      girth: cells[1].textContent.trim(),
+      rate: cells[4].textContent.trim(),
+      links,
+      exact,
+      construction: row.dataset.construction || (row.classList.contains('gpm-frontier') ? 'GPM-PP' : 'CPM-PP')
+    };
+  }).filter(Boolean);
+  const allCodes = [...girthFourGraphCodes, ...catalogueCodes];
+  const frontierCodes = allCodes.filter((code) => !allCodes.some((other) => {
+    const sameFamily = other.J === code.J && other.L === code.L;
+    const dominates = other.n <= code.n && other.d >= code.d;
+    const strict = other.n < code.n || other.d > code.d;
+    return sameFamily && dominates && strict;
+  }));
+  const codes = [...frontierCodes, ...provisionalDistanceTargets];
+  const families = [...new Set(codes.map((code) => `${code.J},${code.L}`))]
+    .sort((a, b) => {
+      const aa = a.split(',').map(Number);
+      const bb = b.split(',').map(Number);
+      return aa[0] - bb[0] || aa[1] - bb[1];
+    });
+  const typicalRelativeDistance = {
+    '3,8': 0.00811771,
+    '3,10': 0.00378517,
+    '3,12': 0.00206334,
+    '3,14': 0.00124652,
+    '4,12': 0.02431862,
+    '4,14': 0.01720717,
+    '4,16': 0.01281199
+  };
+  const colors = ['#315f96', '#b24b3e', '#2e7d5b', '#8a5aa5', '#c17b17', '#337c8d', '#6d7041'];
+  const colorFor = Object.fromEntries(families.map((family, index) => [family, colors[index % colors.length]]));
+  let activeFamily = 'all';
+  let selectedId = codes[0].id;
+
+  const element = (name, attributes = {}) => {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+    Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
+    return node;
+  };
+  const niceTicks = (min, max, count) => {
+    const raw = Math.max(1, (max - min) / count);
+    const power = 10 ** Math.floor(Math.log10(raw));
+    const fraction = raw / power;
+    const step = (fraction <= 1 ? 1 : fraction <= 2 ? 2 : fraction <= 5 ? 5 : 10) * power;
+    const first = Math.ceil(min / step) * step;
+    const ticks = [];
+    for (let value = first; value <= max; value += step) ticks.push(value);
+    return ticks;
+  };
+  const highlightTypicalLine = (family) => {
+    svg.querySelectorAll('.plot-typical-line').forEach((line) => {
+      const matches = line.dataset.family === family;
+      line.classList.toggle('is-highlighted', matches);
+      line.classList.toggle('is-dimmed', !matches);
+    });
+    svg.querySelectorAll('.plot-point, .plot-line, .plot-interval').forEach((mark) => {
+      const matches = mark.dataset.family === family;
+      mark.classList.toggle('is-family-highlighted', matches);
+      mark.classList.toggle('is-family-dimmed', !matches);
+    });
+  };
+  const clearTypicalLineHighlight = () => {
+    svg.querySelectorAll('.plot-typical-line').forEach((line) => {
+      line.classList.remove('is-highlighted', 'is-dimmed');
+    });
+    svg.querySelectorAll('.plot-point, .plot-line, .plot-interval').forEach((mark) => {
+      mark.classList.remove('is-family-highlighted', 'is-family-dimmed');
+    });
+  };
+  const showDetails = (code) => {
+    selectedId = code.id;
+    const family = `${code.J},${code.L}`;
+    const delta = typicalRelativeDistance[family];
+    const typicalDistance = Number.isFinite(delta) ? delta * code.n : null;
+    const distance = code.provisional
+      ? 'd\\;\\mathrm{pending}'
+      : (code.exact ? `${code.d}` : `d\\ge ${code.lower}`);
+    const distanceStatement = code.provisional
+      ? `d\\text{ pending};\\; d\\le ${code.upper}\\text{ verified}`
+      : (code.exact ? `d=${code.d}` : distance);
+    const evidence = code.provisional
+      ? `The open marker is placed at y=18 only to show the current search target. It is not a lower-bound claim. Exact weight-at-most-17 exclusion is complete for 9 of 16 symmetry-representative roots on each side; unfinished roots remain. A verified logical vector gives d\\le ${code.upper}.`
+      : (code.exact
+      ? 'The lower-bound exclusion and a matching logical vector certify the displayed exact distance.'
+      : (code.upper === null
+        ? `The point is plotted at the certified lower bound ${code.lower}. No matching upper-bound logical is included in the published package.`
+        : `The point is plotted at the certified lower bound ${code.lower}. Verified logical vectors currently give the separate upper bound d\\le ${code.upper}.`));
+    details.innerHTML = `
+      <h3>\\(\\lbrack\\!\\lbrack ${code.n},${code.k},${distance}\\rbrack\\!\\rbrack\\)</h3>
+      <dl>
+        <dt>PP family</dt><dd>\\((J,L)=(${code.J},${code.L})\\)</dd>
+        <dt>Construction</dt><dd>${code.construction}</dd>
+        <dt>Lift size</dt><dd>\\(P=${code.P}\\)</dd>
+        <dt>Block length</dt><dd>\\(n=LP=${code.L}\\cdot${code.P}=${code.n}\\)</dd>
+        <dt>Dimension</dt><dd>\\(k=${code.k}\\)</dd>
+        <dt>Distance</dt><dd>\\(${distanceStatement}\\)</dd>
+        <dt>Girth</dt><dd>${code.girth}</dd>
+        <dt>Rate</dt><dd>${code.rate}</dd>
+        <dt>Typical baseline</dt><dd>${typicalDistance === null ? '&mdash;' : `\\(\\delta_{${code.J},${code.L}}=${(100 * delta).toFixed(6)}\\%\\), hence \\(\\delta_{${code.J},${code.L}}n=${typicalDistance.toFixed(2)}\\)`}</dd>
+      </dl>
+      <p>${evidence}</p>
+      <p class="file-links">${code.links.map((link) => `<a href="${link.href}">${link.label}</a>`).join('')}</p>`;
+    typesetMath(details);
+    svg.querySelectorAll('.plot-point').forEach((point) => {
+      point.classList.toggle('is-selected', point.dataset.codeId === selectedId);
+    });
+  };
+  const draw = () => {
+    const visible = activeFamily === 'all'
+      ? codes
+      : codes.filter((code) => `${code.J},${code.L}` === activeFamily);
+    const width = Math.max(560, svg.clientWidth || 700);
+    const height = Math.max(330, svg.clientHeight || 390);
+    const margin = { top: 22, right: 18, bottom: 54, left: 62 };
+    const innerWidth = width - margin.left - margin.right;
+    const innerHeight = height - margin.top - margin.bottom;
+    // Keep every family view on exactly the same axes as the "all" view.
+    const nValues = codes.map((code) => code.n);
+    const nMin = Math.min(...nValues);
+    const nMax = Math.max(...nValues);
+    const nPad = Math.max(20, (nMax - nMin) * 0.06);
+    const x0 = 0;
+    const x1 = nMax + nPad;
+    const y0 = 0;
+    const y1 = 25;
+    const x = (value) => margin.left + ((value - x0) / Math.max(1, x1 - x0)) * innerWidth;
+    const y = (value) => margin.top + innerHeight - ((value - y0) / Math.max(1, y1 - y0)) * innerHeight;
+    svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    [...svg.children].forEach((child) => {
+      if (!['title', 'desc'].includes(child.tagName.toLowerCase())) child.remove();
+    });
+    niceTicks(x0, x1, 6).forEach((tick) => {
+      svg.append(element('line', { x1: x(tick), y1: margin.top, x2: x(tick), y2: margin.top + innerHeight, class: 'plot-grid-line' }));
+      const label = element('text', { x: x(tick), y: height - 28, 'text-anchor': 'middle', class: 'plot-label' });
+      label.textContent = tick;
+      svg.append(label);
+    });
+    niceTicks(y0, y1, 6).forEach((tick) => {
+      svg.append(element('line', { x1: margin.left, y1: y(tick), x2: margin.left + innerWidth, y2: y(tick), class: 'plot-grid-line' }));
+      const label = element('text', { x: margin.left - 10, y: y(tick) + 4, 'text-anchor': 'end', class: 'plot-label' });
+      label.textContent = tick;
+      svg.append(label);
+    });
+    svg.append(element('line', { x1: margin.left, y1: margin.top + innerHeight, x2: margin.left + innerWidth, y2: margin.top + innerHeight, class: 'plot-axis' }));
+    svg.append(element('line', { x1: margin.left, y1: margin.top, x2: margin.left, y2: margin.top + innerHeight, class: 'plot-axis' }));
+    const xTitle = element('text', { x: margin.left + innerWidth / 2, y: height - 5, 'text-anchor': 'middle', class: 'plot-axis-title' });
+    xTitle.textContent = 'Block length n';
+    svg.append(xTitle);
+    const yTitle = element('text', { x: 17, y: margin.top + innerHeight / 2, transform: `rotate(-90 17 ${margin.top + innerHeight / 2})`, 'text-anchor': 'middle', class: 'plot-axis-title' });
+    yTitle.textContent = 'Distance d';
+    svg.append(yTitle);
+
+    families.filter((family) => activeFamily === 'all' || family === activeFamily).forEach((family) => {
+      const delta = typicalRelativeDistance[family];
+      const familyCodes = visible.filter((code) => `${code.J},${code.L}` === family);
+      if (!Number.isFinite(delta) || familyCodes.length === 0) return;
+      const origin = { n: 0, d: 0 };
+      const lineEndN = Math.min(x1, y1 / delta);
+      const line = element('line', {
+        x1: x(origin.n), y1: y(origin.d),
+        x2: x(lineEndN), y2: y(delta * lineEndN),
+        class: 'plot-typical-line', stroke: colorFor[family]
+      });
+      const title = element('title');
+      title.textContent = `(${family}) typical baseline: d = ${(100 * delta).toFixed(6)}% × n`;
+      line.append(title);
+      line.dataset.family = family;
+      svg.append(line);
+    });
+
+    families.filter((family) => activeFamily === 'all' || family === activeFamily).forEach((family) => {
+      const familyCodes = visible.filter((code) => `${code.J},${code.L}` === family && code.exact).sort((a, b) => a.n - b.n || a.d - b.d);
+      if (familyCodes.length > 1) {
+        svg.append(element('polyline', {
+          points: familyCodes.map((code) => `${x(code.n)},${y(code.d)}`).join(' '),
+          class: 'plot-line', stroke: colorFor[family], 'data-family': family
+        }));
+      }
+    });
+    visible.forEach((code) => {
+      const family = `${code.J},${code.L}`;
+      const point = element('circle', {
+        cx: x(code.n), cy: y(code.d), r: 6, fill: colorFor[family],
+        class: `plot-point${code.girth === '4' ? ' is-girth-four' : ''}${code.provisional ? ' is-provisional' : (!code.exact ? ' is-lower-bound' : '')}${code.id === selectedId ? ' is-selected' : ''}`,
+        'data-family': family,
+        tabindex: 0, role: 'button',
+        'aria-label': `[[${code.n},${code.k},${code.provisional ? 'distance pending; target 18 only' : (code.exact ? code.d : `distance at least ${code.lower}`)}]], ${code.construction}, girth ${code.girth}, J ${code.J}, L ${code.L}`
+      });
+      point.dataset.codeId = code.id;
+      point.addEventListener('mouseenter', () => {
+        showDetails(code);
+        highlightTypicalLine(family);
+      });
+      point.addEventListener('mouseleave', clearTypicalLineHighlight);
+      point.addEventListener('focus', () => {
+        showDetails(code);
+        highlightTypicalLine(family);
+      });
+      point.addEventListener('blur', clearTypicalLineHighlight);
+      point.addEventListener('click', () => showDetails(code));
+      svg.append(point);
+    });
+  };
+
+  ['all', ...families].forEach((family) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'plot-filter';
+    button.textContent = family === 'all' ? 'All (J,L)' : `(${family})`;
+    button.setAttribute('aria-pressed', family === activeFamily ? 'true' : 'false');
+    button.addEventListener('click', () => {
+      activeFamily = family;
+      controls.querySelectorAll('button').forEach((item) => item.setAttribute('aria-pressed', item === button ? 'true' : 'false'));
+      const visible = family === 'all' ? codes : codes.filter((code) => `${code.J},${code.L}` === family);
+      showDetails(visible[0]);
+      draw();
+    });
+    controls.append(button);
+  });
+  legend.innerHTML = families.map((family) => `<span><i class="plot-swatch" style="background:${colorFor[family]}"></i>\\((${family})\\)</span>`).join('')
+    + '<span>per-family (n,d) frontier only</span>'
+    + '<span><i class="plot-girth-four-swatch"></i>girth 4 (graph only)</span>'
+    + '<span><i class="plot-lower-bound-swatch"></i>certified lower-bound point</span>'
+    + '<span><i class="plot-provisional-swatch"></i>provisional target (not a distance claim)</span>'
+    + '<span><i class="plot-line-swatch"></i><a href="https://kasai.ict.eng.isct.ac.jp/en.html#minimum-distance-degree-benchmark">\\(d=\\delta_{J,L}n\\) typical baseline</a></span>';
+  showDetails(codes[0]);
+  draw();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(draw, 120);
+  });
+})();
+
+(() => {
+  const catalogue = document.querySelector('#verified-code-catalogue');
+  const svg = document.querySelector('#efficiency-plot');
+  const controls = document.querySelector('#efficiency-controls');
+  const details = document.querySelector('#efficiency-details');
+  const legend = document.querySelector('#efficiency-legend');
+  if (!catalogue || !svg || !controls || !details || !legend) return;
+
+  const parseParameters = (text) => {
+    const values = text.match(/\d+/g);
+    return values && values.length >= 3 ? values.slice(0, 3).map(Number) : null;
+  };
+  const catalogueCodes = [...catalogue.tBodies[0].rows].map((row, index) => {
+    const cells = row.cells;
+    const parameters = parseParameters(cells[0].textContent);
+    const jl = (cells[2].textContent.match(/\d+/g) || []).map(Number);
+    if (!parameters || jl.length < 2) return null;
+    const links = [...cells[5].querySelectorAll('a')].map((link) => ({
+      label: link.textContent.trim(),
+      href: link.getAttribute('href')
+    }));
+    const [n, k] = parameters;
+    const d = Number(row.dataset.distanceLower || parameters[2]);
+    const exact = row.dataset.distanceExact !== 'false';
+    return {
+      id: `efficiency-code-${index}`,
+      n, k, d, exact,
+      eta: k * d * d / n,
+      J: jl[0], L: jl[1], P: Number(cells[3].textContent),
+      girth: cells[1].textContent.trim(),
+      rate: cells[4].textContent.trim(),
+      links,
+      construction: row.dataset.construction || (row.classList.contains('gpm-frontier') ? 'GPM-PP' : 'CPM-PP')
+    };
+  }).filter(Boolean);
+  const allCodes = [
+    ...girthFourGraphCodes.map((code, index) => ({
+      ...code,
+      id: `efficiency-girth-four-code-${index}`,
+      eta: code.k * code.d * code.d / code.n
+    })),
+    ...catalogueCodes
+  ];
+  const codes = allCodes.filter((code) => !allCodes.some((other) => {
+    const sameFamily = other.J === code.J && other.L === code.L;
+    const dominates = other.n <= code.n && other.eta >= code.eta;
+    const strict = other.n < code.n || other.eta > code.eta;
+    return sameFamily && dominates && strict;
+  }));
+  const families = [...new Set(codes.map((code) => `${code.J},${code.L}`))]
+    .sort((a, b) => {
+      const aa = a.split(',').map(Number);
+      const bb = b.split(',').map(Number);
+      return aa[0] - bb[0] || aa[1] - bb[1];
+    });
+  const colors = ['#315f96', '#b24b3e', '#2e7d5b', '#8a5aa5', '#c17b17', '#337c8d', '#6d7041'];
+  const colorFor = Object.fromEntries(families.map((family, index) => [family, colors[index % colors.length]]));
+  let activeFamily = 'all';
+  let selectedId = codes.reduce((best, code) => code.eta > best.eta ? code : best, codes[0]).id;
+
+  const element = (name, attributes = {}) => {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+    Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
+    return node;
+  };
+  const showDetails = (code) => {
+    selectedId = code.id;
+    const relativeUse = 100 / code.eta;
+    const saving = 100 * (1 - 1 / code.eta);
+    details.innerHTML = `
+      <h3>\\(\\lbrack\\!\\lbrack ${code.n},${code.k},${code.exact === false ? `d\\ge ${code.d}` : code.d}\\rbrack\\!\\rbrack\\)</h3>
+      <dl>
+        <dt>PP family</dt><dd>\\((J,L)=(${code.J},${code.L})\\)</dd>
+        <dt>Construction</dt><dd>${code.construction}</dd>
+        <dt>Lift size</dt><dd>\\(P=${code.P}\\)</dd>
+        <dt>Block length</dt><dd>\\(n=${code.n}\\)</dd>
+        <dt>Dimension</dt><dd>\\(k=${code.k}\\)</dd>
+        <dt>Distance</dt><dd>\\(${code.exact === false ? `d\\ge ${code.d}` : `d=${code.d}`}\\)</dd>
+        <dt>Efficiency</dt><dd>\\(${code.exact === false ? 'k d_{\\mathrm{lb}}^2/n\\ge ' : 'kd^2/n='}${code.eta.toFixed(2)}\\)</dd>
+        <dt>PP data-qubit ratio</dt><dd><code>${relativeUse.toFixed(2)}%</code> of the surface-code baseline</dd>
+        <dt>Data-qubit reduction</dt><dd><code>${saving.toFixed(2)}%</code></dd>
+        <dt>Girth</dt><dd>${code.girth}</dd>
+        <dt>Rate</dt><dd>${code.rate}</dd>
+      </dl>
+      <p>The metric compares data-qubit counts at equal \\(k\\) and \\(d\\); candidate points use the certified distance lower bound and therefore give a certified efficiency lower bound. It does not include syndrome ancillas or circuit-level performance.</p>
+      <p class="file-links">${code.links.map((link) => `<a href="${link.href}">${link.label}</a>`).join('')}</p>`;
+    typesetMath(details);
+    svg.querySelectorAll('.plot-point').forEach((point) => {
+      point.classList.toggle('is-selected', point.dataset.codeId === selectedId);
+    });
+  };
+  const draw = () => {
+    const visible = activeFamily === 'all'
+      ? codes
+      : codes.filter((code) => `${code.J},${code.L}` === activeFamily);
+    const width = Math.max(560, svg.clientWidth || 700);
+    const height = Math.max(330, svg.clientHeight || 390);
+    const margin = { top: 22, right: 20, bottom: 58, left: 72 };
+    const innerWidth = width - margin.left - margin.right;
+    const innerHeight = height - margin.top - margin.bottom;
+    const x0 = 10;
+    const x1 = 10000;
+    const y0 = 1;
+    const y1 = 1000;
+    const logPosition = (value, low, high) => (Math.log10(value) - Math.log10(low)) / (Math.log10(high) - Math.log10(low));
+    const x = (value) => margin.left + logPosition(value, x0, x1) * innerWidth;
+    const y = (value) => margin.top + innerHeight - logPosition(value, y0, y1) * innerHeight;
+    svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    [...svg.children].forEach((child) => {
+      if (!['title', 'desc'].includes(child.tagName.toLowerCase())) child.remove();
+    });
+
+    [10, 100, 1000, 10000].forEach((tick, index) => {
+      svg.append(element('line', { x1: x(tick), y1: margin.top, x2: x(tick), y2: margin.top + innerHeight, class: 'plot-grid-line' }));
+      const label = element('text', { x: x(tick), y: height - 30, 'text-anchor': 'middle', class: 'plot-label' });
+      label.textContent = `10${['¹', '²', '³', '⁴'][index]}`;
+      svg.append(label);
+    });
+    [1, 10, 100, 1000].forEach((tick, index) => {
+      svg.append(element('line', { x1: margin.left, y1: y(tick), x2: margin.left + innerWidth, y2: y(tick), class: 'plot-grid-line' }));
+      const label = element('text', { x: margin.left - 10, y: y(tick) + 4, 'text-anchor': 'end', class: 'plot-label' });
+      label.textContent = `10${['⁰', '¹', '²', '³'][index]}`;
+      svg.append(label);
+    });
+    svg.append(element('line', { x1: margin.left, y1: margin.top + innerHeight, x2: margin.left + innerWidth, y2: margin.top + innerHeight, class: 'plot-axis' }));
+    svg.append(element('line', { x1: margin.left, y1: margin.top, x2: margin.left, y2: margin.top + innerHeight, class: 'plot-axis' }));
+    svg.append(element('line', { x1: x(x0), y1: y(1), x2: x(x1), y2: y(1), class: 'plot-benchmark' }));
+    const benchmarkLabel = element('text', { x: x(x1) - 4, y: y(1) - 7, 'text-anchor': 'end', class: 'plot-benchmark-label' });
+    benchmarkLabel.textContent = 'rotated surface code: 1';
+    svg.append(benchmarkLabel);
+    const xTitle = element('text', { x: margin.left + innerWidth / 2, y: height - 5, 'text-anchor': 'middle', class: 'plot-axis-title' });
+    xTitle.textContent = 'Block length n';
+    svg.append(xTitle);
+    const yTitle = element('text', { x: 18, y: margin.top + innerHeight / 2, transform: `rotate(-90 18 ${margin.top + innerHeight / 2})`, 'text-anchor': 'middle', class: 'plot-axis-title' });
+    yTitle.textContent = 'Memory efficiency kd²/n';
+    svg.append(yTitle);
+
+    visible.forEach((code) => {
+      const family = `${code.J},${code.L}`;
+      const point = element('circle', {
+        cx: x(code.n), cy: y(code.eta), r: 6,
+        fill: code.J === 3 ? colorFor[family] : '#fff',
+        style: code.J === 4 ? `stroke:${colorFor[family]}` : '',
+        class: `plot-point${code.girth === '4' ? ' is-girth-four' : ''}${code.exact === false ? ' is-lower-bound' : ''}${code.id === selectedId ? ' is-selected' : ''}`,
+        tabindex: 0, role: 'button',
+        'aria-label': `[[${code.n},${code.k},${code.exact === false ? `distance at least ${code.d}` : code.d}]], ${code.construction}, memory efficiency lower bound ${code.eta.toFixed(2)}, girth ${code.girth}, J ${code.J}, L ${code.L}`
+      });
+      point.dataset.codeId = code.id;
+      ['mouseenter', 'focus', 'click'].forEach((eventName) => point.addEventListener(eventName, () => showDetails(code)));
+      svg.append(point);
+    });
+  };
+
+  ['all', ...families].forEach((family) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'plot-filter';
+    button.textContent = family === 'all' ? 'All (J,L)' : `(${family})`;
+    button.setAttribute('aria-pressed', family === activeFamily ? 'true' : 'false');
+    button.addEventListener('click', () => {
+      activeFamily = family;
+      controls.querySelectorAll('button').forEach((item) => item.setAttribute('aria-pressed', item === button ? 'true' : 'false'));
+      const visible = family === 'all' ? codes : codes.filter((code) => `${code.J},${code.L}` === family);
+      showDetails(visible.reduce((best, code) => code.eta > best.eta ? code : best, visible[0]));
+      draw();
+    });
+    controls.append(button);
+  });
+  legend.innerHTML = families.map((family) => {
+    const [J] = family.split(',').map(Number);
+    const style = J === 3
+      ? `background:${colorFor[family]}`
+      : `background:#fff;border:2px solid ${colorFor[family]};box-sizing:border-box`;
+    return `<span><i class="plot-swatch" style="${style}"></i>(${family})</span>`;
+  }).join('')
+    + '<span>per-family (n,kd²/n) frontier only</span>'
+    + '<span><i class="plot-girth-four-swatch"></i>girth 4 (graph only)</span>'
+    + '<span><i class="plot-lower-bound-swatch"></i>certified lower-bound point</span>'
+    + '<span><i class="plot-line-swatch"></i>rotated surface code</span>';
+  showDetails(codes.find((code) => code.id === selectedId));
+  draw();
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(draw, 120);
+  });
+})();
+</script>
+</body>
+</html>

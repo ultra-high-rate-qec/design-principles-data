@@ -1,0 +1,78 @@
+{
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256. lower_summary carries the fields the validator checks; validation does not replay the searches.",
+  "exact_distance": 18,
+  "fold_upper_bound": 16,
+  "id": "reverse_j4l10_p31",
+  "lower_bound": 18,
+  "lower_evidence": {
+    "kind": "full_roots",
+    "results": [
+      {
+        "path": "evidence/reverse_j4l10_p31/search_below_018.json",
+        "sha256": "ba125c0ac5e510caf5b434fa4806d62d1ebfeda789fa6a29da3b84f3fe073a3a"
+      }
+    ],
+    "summary": {
+      "path": "evidence/reverse_j4l10_p31/parent_exact_summary.json",
+      "sha256": "f7f40c8c40ecce3deeb6306b7e90d23b36fa84db937ad32907811d5fae504eb4"
+    }
+  },
+  "lower_summary": {
+    "complete": true,
+    "covered_roots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "effective_max_weight": 16,
+    "found": false,
+    "kernel_even_weight": true,
+    "qc_root_reduction": true,
+    "search_iterations": 1,
+    "searched_max_weight": 17
+  },
+  "parent_cpm_sha256": "7365cf3334a45739c2c05433356fae3daf6548b3e7ec0fcc809a768eb3159945",
+  "provenance": {
+    "completed_source_summary": {
+      "sha256": "f7f40c8c40ecce3deeb6306b7e90d23b36fa84db937ad32907811d5fae504eb4"
+    },
+    "construction_pack": {
+      "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+    },
+    "parent_cpm_sha256": "7365cf3334a45739c2c05433356fae3daf6548b3e7ec0fcc809a768eb3159945"
+  },
+  "schema": "reverse-foldable-pp-parent-distance-v1",
+  "source_entry_id": "j4l10_p31",
+  "status": "exact",
+  "upper_bound": 18,
+  "witness": {
+    "support": [
+      24,
+      30,
+      37,
+      42,
+      43,
+      46,
+      58,
+      84,
+      88,
+      90,
+      104,
+      155,
+      213,
+      236,
+      244,
+      269,
+      275,
+      291
+    ],
+    "weight": 18
+  }
+}

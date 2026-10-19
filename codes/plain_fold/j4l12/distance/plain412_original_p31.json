@@ -1,0 +1,111 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "1867a9f512b743eabde72fcdf6449c26675edabaa5bfd4fe23d0461c2fdf094c"
+      },
+      {
+        "role": "folded_audit_report",
+        "sha256": "bfdba824fc6f7afbcb235c2f1024f974252aff65ae0af50d5068e6e8240a453e"
+      }
+    ],
+    "fold_map_sha256": "f7503431532e3744a7dd0e495272eecda207292acfd12c776907cfdcad675e53",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "bedad4da7491ebbdc87991d93ca13d899950fb30a674fe82800aa3cc2c2076d4",
+    "reported_bounds": {
+      "folded": [
+        15,
+        15
+      ],
+      "parent": [
+        16,
+        16
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": 15,
+  "folded_witness": {
+    "parent_support": [
+      21,
+      47,
+      87,
+      93,
+      94,
+      109,
+      125,
+      130,
+      151,
+      182,
+      196,
+      197,
+      223,
+      231,
+      295,
+      300,
+      302,
+      304,
+      322,
+      339
+    ],
+    "x": [
+      45,
+      55,
+      65,
+      92,
+      100,
+      101,
+      117,
+      150,
+      152,
+      154,
+      171
+    ],
+    "z": [
+      60,
+      65,
+      100,
+      101,
+      117,
+      132,
+      136,
+      137,
+      150
+    ]
+  },
+  "lower_bound": 15,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 16,
+    "k": 130,
+    "lower_bound": 16,
+    "n": 372,
+    "status": "exact",
+    "upper_bound": 16
+  },
+  "parent_cpm_sha256": "bedad4da7491ebbdc87991d93ca13d899950fb30a674fe82800aa3cc2c2076d4",
+  "parent_witness_support": [
+    8,
+    28,
+    38,
+    56,
+    75,
+    103,
+    114,
+    131,
+    154,
+    192,
+    201,
+    209,
+    249,
+    326,
+    361,
+    363
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "exact",
+  "task_id": "plain412_original_p31",
+  "upper_bound": 15
+}

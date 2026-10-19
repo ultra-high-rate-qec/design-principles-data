@@ -1,0 +1,93 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "f7a021c506f0b0558ac434458c410f11538e8eec46af33f526da6eeb403aad10"
+      },
+      {
+        "role": "provenance",
+        "sha256": "cb88de724a60215ad93373301e07082a8f17d639e0930010a3122a82fdc1cbf8"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "ce92f1fc9b9b0abf8bec528b43ad2021c5882987c9f07a340148fbf6c8df0001"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "1066de89f374f36394d97fc881a6bcf11b9e89f3e3a357e02902c0d0db9f1663"
+      }
+    ],
+    "fold_map_sha256": "fd2b8cfefb11981fc353d89f0e551af02ce0283db07b4ae7b02dca8aebbf5c38",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "8cab0b6305f82743f194cfab06577a4fbadc1384ddf4677e242c4508e9a5013b",
+    "reported_bounds": {
+      "folded": [
+        10,
+        10
+      ],
+      "parent": [
+        10,
+        10
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": 10,
+  "folded_witness": {
+    "parent_support": [
+      0,
+      1,
+      4,
+      6,
+      9,
+      45,
+      46,
+      124,
+      148,
+      161
+    ],
+    "x": [
+      0,
+      1,
+      4,
+      6,
+      9,
+      45,
+      46,
+      99
+    ],
+    "z": [
+      51,
+      87
+    ]
+  },
+  "lower_bound": 10,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 10,
+    "k": 56,
+    "lower_bound": 10,
+    "n": 220,
+    "status": "exact",
+    "upper_bound": 10
+  },
+  "parent_cpm_sha256": "8cab0b6305f82743f194cfab06577a4fbadc1384ddf4677e242c4508e9a5013b",
+  "parent_witness_support": [
+    0,
+    1,
+    4,
+    6,
+    9,
+    45,
+    46,
+    124,
+    148,
+    161
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "exact",
+  "task_id": "plain_j4l10_voltage_seed14_p22",
+  "upper_bound": 10
+}

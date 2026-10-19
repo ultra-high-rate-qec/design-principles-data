@@ -1,0 +1,616 @@
+{
+  "codes": [
+    {
+      "J": 3,
+      "L": 10,
+      "P": 16,
+      "d": 4,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p16_k68_even.json",
+        "sha256": "3205a4ec2532a35767a85bcbe4d4112c14a4a098263573ea35afdbd3037796a2"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p16_k68_even.json",
+        "sha256": "831c7c739038c9ef6c9f2e5d9241ff6795fd40b80df2a367731aee1e803b1841"
+      },
+      "distance_status": "exact",
+      "k": 34,
+      "max_check_weight": 10,
+      "n": 80,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p16_k68_even.cpm",
+        "sha256": "0e37e3048dbf8eff206094edfbcdb526d4240af67869150c5813e1a851f39a43"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p16_k68_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 22,
+      "d": 7,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p22_k92_even.json",
+        "sha256": "3db11298ff16582cece61932de5c224f9490b33e88dd650e7ff2826d0d1491d7"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p22_k92_even.json",
+        "sha256": "4f46dee5409e9f13e7c67bc844d4c1d74972ce6f3e81159f02ba63634391d874"
+      },
+      "distance_status": "exact",
+      "k": 46,
+      "max_check_weight": 10,
+      "n": 110,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p22_k92_even.cpm",
+        "sha256": "e837494ca8cede54bcc55ac23f67e6f3ab86515b2ea08caa4d1c02b7ab6a99bc"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p22_k92_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 30,
+      "d": 8,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p30_k124_even.json",
+        "sha256": "ca6fea767e8dd76af0cbad17e3112d36d7e78df6ef9f2fd54c69441a86c43500"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p30_k124_even.json",
+        "sha256": "6aa7f1820f451b29900ddd64f8f34b7e53982db108a022748c425574f92e988a"
+      },
+      "distance_status": "exact",
+      "k": 62,
+      "max_check_weight": 10,
+      "n": 150,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p30_k124_even.cpm",
+        "sha256": "5f03458c7b45e7c5b8a77bab39435a0088280ee4b896a84789104706396f47ae"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p30_k124_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 38,
+      "d": 9,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p38_k156_strict.json",
+        "sha256": "8a3c4e5f14094e6fdec9ecc05fb57efea39a8bf4dc7fb443ac0f6307666a1df6"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p38_k156_strict.json",
+        "sha256": "e32a02b72f9f40cc16806d395e9bb77624c34a40a3c834a5b576762e1b6eed9b"
+      },
+      "distance_status": "exact",
+      "k": 78,
+      "max_check_weight": 10,
+      "n": 190,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p38_k156_strict.cpm",
+        "sha256": "39553cffc2ba919330e0b898bfa0c816c6975624edf893a467e1a21c208e4406"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p38_k156_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 46,
+      "d": 10,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p46_k188_strict.json",
+        "sha256": "e59b382a887c76d4c506627d4dfd415810726df4ac5bc27bc6e6e291f0ed34cc"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p46_k188_strict.json",
+        "sha256": "74624e8052a6b3403453cc8caae9327e613158c6750cbf2aed49412212a4c0d2"
+      },
+      "distance_status": "exact",
+      "k": 94,
+      "max_check_weight": 10,
+      "n": 230,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p46_k188_strict.cpm",
+        "sha256": "cb7fdf098c24b8ce64a2e1171e52b5b3135c1918c4e52f07c4624754805f91bc"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p46_k188_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 47,
+      "d": 7,
+      "definition": {
+        "path": "instances/plain_j3l10_odd_p47_k192.json",
+        "sha256": "ed64ffb90b3bd2792e6bd797f171e1888b3a0912f5bd8f7cbde0ef407035a1a0"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_odd_p47_k192.json",
+        "sha256": "727c74c45a1f771cfc566e35dbb5b3a69782b6c4e9d1dda0638cc610861fb959"
+      },
+      "distance_status": "exact",
+      "k": 96,
+      "max_check_weight": 9,
+      "n": 235,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_odd_p47_k192.cpm",
+        "sha256": "192c7a13a1bec0981ff16eb0dc6793e0457e8a165efcaebb65252ac935fe2719"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_odd_p47_k192"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 54,
+      "d": 10,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p54_k220_strict.json",
+        "sha256": "e4ef9442c7b7e08cbdaae1ad09bf53d828a2b07c416d68885f85bd33b5e6bdfd"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p54_k220_strict.json",
+        "sha256": "06ed05e92efe94848654a93641de11e94ffcfc3a4ff4c113846ab48d329fb0e8"
+      },
+      "distance_status": "exact",
+      "k": 110,
+      "max_check_weight": 10,
+      "n": 270,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p54_k220_strict.cpm",
+        "sha256": "3d8f25712bc12867ac0041f8f296174cf2891472bea7ab0b7235da8afda9c23f"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p54_k220_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 62,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_expanded_p62_k252_even.json",
+        "sha256": "ef177ab336af90ba23b989a6c3cd063137accb297e87ab9dd778c68792d150b7"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_expanded_p62_k252_even.json",
+        "sha256": "bd877b6421953f3b89967f99e7c1883bb40eaa8d727a13f61b16d0f4e83cb472"
+      },
+      "distance_status": "exact",
+      "k": 126,
+      "max_check_weight": 10,
+      "n": 310,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_expanded_p62_k252_even.cpm",
+        "sha256": "b4943e776b1960e2e85cda8cf64e458f955ff01babae706195433f8c3cc5538d"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_expanded_p62_k252_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 62,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p62_k252_strict.json",
+        "sha256": "bf450b80878bb13ae078c7b9ec9143632d84acdfa3cf4417909bbf9e90305892"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p62_k252_strict.json",
+        "sha256": "459622ca6bb246a69519b7b1012947a34398578a99d4065aaed842f7c53ee5a5"
+      },
+      "distance_status": "exact",
+      "k": 126,
+      "max_check_weight": 10,
+      "n": 310,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p62_k252_strict.cpm",
+        "sha256": "72d021c100ba09b862844efefcb6d8d1bcc2cf4ef6117f43de02ad62bd2dab24"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p62_k252_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 68,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p68_k276_strict.json",
+        "sha256": "aaa5247fb5172b12cce099240912fdc58caedeb0adfc5b590c59075b6246b39a"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p68_k276_strict.json",
+        "sha256": "90c0f6f743ce9bf2303c608d5ee7711ad8460b4b7cf9830ec366eef0a148a05c"
+      },
+      "distance_status": "exact",
+      "k": 138,
+      "max_check_weight": 10,
+      "n": 340,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p68_k276_strict.cpm",
+        "sha256": "87ab20098db338d62b175f1807ad2230e0d1c7fe698215903962c6d32333a7d8"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p68_k276_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 74,
+      "d": 12,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p74_k300_strict.json",
+        "sha256": "acc869533cc5bbf810d58105f7dda1b30add124136c895731f21b46f2429fb7f"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p74_k300_strict.json",
+        "sha256": "0d23aeced1f68b0d625d94d4f83d1f247c285a25f5e15d098be27882ecea9c2e"
+      },
+      "distance_status": "exact",
+      "k": 150,
+      "max_check_weight": 10,
+      "n": 370,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p74_k300_strict.cpm",
+        "sha256": "861ab5d1a8125ef4b2aaf1d718496244532a9e54abc3157b7f257535d3204b3b"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p74_k300_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 74,
+      "d": 12,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p74_k300_even.json",
+        "sha256": "269556477be2dd66a9963594c09bf665b3a19a45e64a01fdcae98cb201c35eaf"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p74_k300_even.json",
+        "sha256": "fde666e3f263f3fe71832245df81aaa86eeac7ada7ffa4ba0a14127da8ef48b2"
+      },
+      "distance_status": "exact",
+      "k": 150,
+      "max_check_weight": 10,
+      "n": 370,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p74_k300_even.cpm",
+        "sha256": "b8ef727ecc61174d4a8b3a210ff4832d86b80130eefa2febec2ab00d163bef3e"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p74_k300_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 74,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p74_k300_strict.json",
+        "sha256": "7d5db65d68db77ab73612fe658d8044ae78b07eb4a3855d3c557630896fca0d0"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p74_k300_strict.json",
+        "sha256": "5d563008553d13617b67bb9eff7e12a0bdc9d7d118276786878e07d5449360b7"
+      },
+      "distance_status": "exact",
+      "k": 150,
+      "max_check_weight": 10,
+      "n": 370,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p74_k300_strict.cpm",
+        "sha256": "291d40303b53b72e5811f6f4ca4d94ec4c615b9ed248e456855e1c3797c1c869"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p74_k300_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 80,
+      "d": 10,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p80_k324_strict.json",
+        "sha256": "790db2687e7d3f75d069df642e288b215beddddfbe41182db4bb132fd87c7a0f"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p80_k324_strict.json",
+        "sha256": "34d270f6ae9106f6a64d614ec5d8acdfa7ecb6a5f2135c1f29fab2c27f025faa"
+      },
+      "distance_status": "exact",
+      "k": 162,
+      "max_check_weight": 10,
+      "n": 400,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p80_k324_strict.cpm",
+        "sha256": "71a99c6432bcaccd94227332d81d8909552388273338fe85d2a7fb0ed163bc46"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p80_k324_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 86,
+      "d": 12,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p86_k348_strict.json",
+        "sha256": "1515998444375f58c72ceb4c897cae40059477e84fdd0d9647a22b8a08e00304"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p86_k348_strict.json",
+        "sha256": "a46de13e12cdb7b9ab08b8e213d91da923fa98239f805feed6fbbd7ae0b36927"
+      },
+      "distance_status": "exact",
+      "k": 174,
+      "max_check_weight": 10,
+      "n": 430,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p86_k348_strict.cpm",
+        "sha256": "5c5b917aa4a456e884711fc3990c2f143e38b3b5a2d0fa8cad95a15ac98225e4"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p86_k348_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 86,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p86_k348_even.json",
+        "sha256": "532287b456ddd52d23e78641ee09138ea6bab79285959316c2e7c91897b3296b"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p86_k348_even.json",
+        "sha256": "8e7a6f843a682cc279b00dfe38dea8b3497f5e9d1a29aabb54e3ad4e03851896"
+      },
+      "distance_status": "exact",
+      "k": 174,
+      "max_check_weight": 10,
+      "n": 430,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p86_k348_even.cpm",
+        "sha256": "51317bc4d433f7e6721f4254312315e2e4fe611a8dc13a2a9e071683a3387332"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p86_k348_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 86,
+      "d": 12,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p86_k348_strict.json",
+        "sha256": "e4a60143b0650cb8536adc5a7f1ccdebf8e693fd9f6e4df528b5f97bd7067ec9"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p86_k348_strict.json",
+        "sha256": "38954aab813c39a131b5b7cf8d7dd0c3358ec8b2cf35d8bfe87980254ac07422"
+      },
+      "distance_status": "exact",
+      "k": 174,
+      "max_check_weight": 10,
+      "n": 430,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p86_k348_strict.cpm",
+        "sha256": "8dda2c19ba14f39be0c1fda380f0d13f5cf744bec1c6579f6d7a0b9b6a9aa4d2"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p86_k348_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 94,
+      "d": 12,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p94_k380_strict.json",
+        "sha256": "05444be7c16e873e4cf7a630e72ec2a0d3c7f7928911060fa8aefd9b8b0c44c1"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p94_k380_strict.json",
+        "sha256": "0b718fb25f692549414edc2e090aec826953974dcf682b6ee2b1b6810d5fb5b3"
+      },
+      "distance_status": "exact",
+      "k": 190,
+      "max_check_weight": 10,
+      "n": 470,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p94_k380_strict.cpm",
+        "sha256": "f45e8887a6943383db76643a4293fa57fd2050cfc750f19923bb9c369c7006c4"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_main_p94_k380_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 94,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p94_k380_even.json",
+        "sha256": "2daa5fbe3daa17948c2832615edada71c8b1ae96333c84c11b2757a13aa2eee2"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p94_k380_even.json",
+        "sha256": "74ceaf9f61e032319f9c6d98fdc4725bbf9bc0f73fc025f8be2603e99c984272"
+      },
+      "distance_status": "exact",
+      "k": 190,
+      "max_check_weight": 10,
+      "n": 470,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p94_k380_even.cpm",
+        "sha256": "bd0cb4d982cdc37ad09b6fdf2e555047de51de269d10365ef996622742eff919"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p94_k380_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 94,
+      "d": 13,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p94_k380_strict.json",
+        "sha256": "167b4444a97a33b685c3bac923d8ce252ce715f02e2c60d63b14fca3be051f0a"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p94_k380_strict.json",
+        "sha256": "c128bb0ee3fcbcd692bf58a183dccc928d69bb0be228215e4e148068cb3255a6"
+      },
+      "distance_status": "exact",
+      "k": 190,
+      "max_check_weight": 10,
+      "n": 470,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p94_k380_strict.cpm",
+        "sha256": "92d5e288ae0593809517cda70ac03b40453d61534199703f29957490bb00e4e6"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_topology_p94_k380_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 97,
+      "d": 9,
+      "definition": {
+        "path": "instances/plain_j3l10_odd_p97_k392.json",
+        "sha256": "633070f6667e3e0dae855e5fc4271261c056f5949cefbfa138bd9cd17c06647f"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_odd_p97_k392.json",
+        "sha256": "e36dd841bc6844aa44b36c29f1df936ec86b968809e87b79b6218cd840ee6c46"
+      },
+      "distance_status": "exact",
+      "k": 196,
+      "max_check_weight": 9,
+      "n": 485,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_odd_p97_k392.cpm",
+        "sha256": "2654f03a435bf96f9e7d3a103bd8c0b231245bcb10e71ff4574dd8c0775e7930"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_odd_p97_k392"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 100,
+      "d": 14,
+      "definition": {
+        "path": "instances/plain_j3l10_main_p100_k404_strict.json",
+        "sha256": "00ec1df6c910d83256113fc914c1ba962431bf49cc8af945d75c9e1e4f72f000"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_main_p100_k404_strict.json",
+        "sha256": "a6ea52aac1b6ec129dc032438f8100d4ba17492c2bf5b1a10756dbb3e6ac8262"
+      },
+      "distance_status": "exact",
+      "k": 202,
+      "max_check_weight": 10,
+      "n": 500,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_main_p100_k404_strict.cpm",
+        "sha256": "99b65c41639a5fe2ae57064e01b558a619b0bd39ef3afcbd39578b773459578e"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_main_p100_k404_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 100,
+      "d": 8,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p100_k404_even.json",
+        "sha256": "8fcdac8c05ddd081c71a60b4cf208706b64e38ce81c633febf15f8bb7cbe59e0"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p100_k404_even.json",
+        "sha256": "cf7e8bd4fa0e12ccb0fcfebbb442f16ce73686f41b593ab6e7b61748f6646c7a"
+      },
+      "distance_status": "exact",
+      "k": 202,
+      "max_check_weight": 10,
+      "n": 500,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p100_k404_even.cpm",
+        "sha256": "e157949432339f07ad98f108ba1043848e28c4316ae438ea7f602769d1a5ad29"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p100_k404_even"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 100,
+      "d": 14,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p100_k404_strict.json",
+        "sha256": "1ecd2acda0d33e860930e5920973f352bb11a5aeefd986a135aa607ef1496c53"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p100_k404_strict.json",
+        "sha256": "cccb2bdc3850563c3ab958c83a30717931521f82d014bc845475462f074068b8"
+      },
+      "distance_status": "exact",
+      "k": 202,
+      "max_check_weight": 10,
+      "n": 500,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p100_k404_strict.cpm",
+        "sha256": "1e853aa24dfb9922a5cab870e55850c935debf9c1d0e21c26894d97b2d0def4e"
+      },
+      "selected": false,
+      "task_id": "plain_j3l10_topology_p100_k404_strict"
+    },
+    {
+      "J": 3,
+      "L": 10,
+      "P": 100,
+      "d": 11,
+      "definition": {
+        "path": "instances/plain_j3l10_topology_p100_k406_strict.json",
+        "sha256": "45f2dcbb709845d8179f5090933809eca4419dbbee06b3e9261ebd60952eb3a6"
+      },
+      "distance_record": {
+        "path": "distance/plain_j3l10_topology_p100_k406_strict.json",
+        "sha256": "04a8835b1e012faec88231af49060723ecbccee67cfff126e7ed5c4c0f3187a8"
+      },
+      "distance_status": "exact",
+      "k": 203,
+      "max_check_weight": 10,
+      "n": 500,
+      "parent_cpm": {
+        "path": "parents/plain_j3l10_topology_p100_k406_strict.cpm",
+        "sha256": "682337f47baa69b038a54172cf9383db3eac2b651398512c844bf168b40b31f6"
+      },
+      "selected": true,
+      "task_id": "plain_j3l10_topology_p100_k406_strict"
+    }
+  ],
+  "exact_count": 25,
+  "excluded_pending": [],
+  "family": {
+    "J": 3,
+    "L": 10
+  },
+  "schema": "plain-folded-pp-j3l10-catalogue-v1",
+  "scope": "All 25 specified realizations; 16 selected (n,k) groups. No inequivalence or global-optimality claim.",
+  "selected_count": 16,
+  "source_catalogue": {
+    "sha256": "5e898014f42008b4cfe971489d7d06cfcd6478e18255a7bd5f223593e0b2f6ab"
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "schema": "reversing-fold-catalogue-v2",
+ "family": {
+  "J": 4,
+  "L": 16
+ },
+ "count": 7,
+ "codes": [
+  {
+   "id": "reverse_j4l16_p32_k131",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 32,
+   "n": 256,
+   "k": 131,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 10,
+    "upper_bound": 11,
+    "certificate_search_nodes": 267524934
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p32_k131.json",
+    "sha256": "ffa2eb119e6e5fcf1dc4b68f60366b551b412d6b1fff9bde6e054344ce8498cc"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p36_k147",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 36,
+   "n": 288,
+   "k": 147,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 12,
+    "upper_bound": 13,
+    "certificate_search_nodes": 18212884285
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p36_k147.json",
+    "sha256": "d50992c5b50f2d3dd9074de0052aecec6221c552419f79a6d38c573071b8894f"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p38_k155",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 38,
+   "n": 304,
+   "k": 155,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 12,
+    "upper_bound": 14,
+    "certificate_search_nodes": 12760928515
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p38_k155.json",
+    "sha256": "23cb5e3bf13785d5d7b676e07541d57856cfa53e9a9278351983701b77e24b05"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p40_k163",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 40,
+   "n": 320,
+   "k": 163,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 13,
+    "upper_bound": 14,
+    "certificate_search_nodes": 87717377928
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p40_k163.json",
+    "sha256": "e93acd24edad97c4ef2c7def2ff66c1ef393c0a3cad9a1a96ec3494f047940fa"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p42_k171",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 42,
+   "n": 336,
+   "k": 171,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 13,
+    "upper_bound": 15,
+    "certificate_search_nodes": 68037357879
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p42_k171.json",
+    "sha256": "4b2f8bfa4b9fe5462b7af1787ebdbe5c0cf2e882c8ba1e248c5c3d9f91c629ff"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p45_k183",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 45,
+   "n": 360,
+   "k": 183,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 13,
+    "upper_bound": 15,
+    "certificate_search_nodes": 64199419216
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p45_k183.json",
+    "sha256": "d0cbb509addc48f0498a3eba1b481af3bd52d194682e0cfb86c02e5a145aca18"
+   }
+  },
+  {
+   "id": "reverse_j4l16_p56_k227",
+   "family": "j4l16",
+   "J": 4,
+   "L": 16,
+   "P": 56,
+   "n": 448,
+   "k": 227,
+   "distance": {
+    "status": "bracketed",
+    "lower_bound": 14,
+    "upper_bound": 18,
+    "certificate_search_nodes": 107639781918
+   },
+   "definition": {
+    "path": "specs/reverse_j4l16_p56_k227.json",
+    "sha256": "1eeccaccf95259e75c9344dee154f753473f593927ac8a8eade5a8a0667ed866"
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "schema": "reversing-fold-family-index-v1",
+ "fold_rule": "Parent X row (j,s) meets block-major column c*P + ((s - E[j][c]) mod P); parent Z uses D[j][c] = (A[j] + B[c] - E[rho[j]][sigma[c]]) mod P lifted the same way. The involution is pi(c*P + t) = sigma[c]*P + ((-t - B[sigma[c]]) mod P). Folded site i pairs the i-th smallest q with q < pi(q) with pi(q); folded checks are the parent X rows with the representative bit as X and the partner bit as Z. n = L*P/2 and k = n - rank(folded checks).",
+ "count": 113,
+ "families": [
+  {
+   "id": "j3l8",
+   "J": 3,
+   "L": 8,
+   "catalogue": {
+    "path": "j3l8/catalogue.json",
+    "sha256": "740428c1f9f3b6da0deed18f06e3e0ee3af7f014df28f7325cd72dfb0c4e5379"
+   },
+   "count": 17,
+   "exact": 17,
+   "bracketed": 0,
+   "upper_bound_only": 0
+  },
+  {
+   "id": "j3l10",
+   "J": 3,
+   "L": 10,
+   "catalogue": {
+    "path": "j3l10/catalogue.json",
+    "sha256": "43552cf382072c489ec68c53a1568476c3c194c9aa691277bd37904eec409b2a"
+   },
+   "count": 13,
+   "exact": 13,
+   "bracketed": 0,
+   "upper_bound_only": 0
+  },
+  {
+   "id": "j3l12",
+   "J": 3,
+   "L": 12,
+   "catalogue": {
+    "path": "j3l12/catalogue.json",
+    "sha256": "c6846cb52a624ea43f5610fe30bfd2f36e3b6478dc87109550043cf301eaad14"
+   },
+   "count": 13,
+   "exact": 13,
+   "bracketed": 0,
+   "upper_bound_only": 0
+  },
+  {
+   "id": "j3l14",
+   "J": 3,
+   "L": 14,
+   "catalogue": {
+    "path": "j3l14/catalogue.json",
+    "sha256": "bbdba2a2b3636156f8c35dfc853803b99863a9bdce47e985cecf9f115300ac93"
+   },
+   "count": 8,
+   "exact": 8,
+   "bracketed": 0,
+   "upper_bound_only": 0
+  },
+  {
+   "id": "j4l10",
+   "J": 4,
+   "L": 10,
+   "catalogue": {
+    "path": "j4l10/catalogue.json",
+    "sha256": "52fa00e17afa6f005be9e7393177b7de960d8237ad9d066685951c2c30c75ea2"
+   },
+   "count": 32,
+   "exact": 14,
+   "bracketed": 11,
+   "upper_bound_only": 7
+  },
+  {
+   "id": "j4l12",
+   "J": 4,
+   "L": 12,
+   "catalogue": {
+    "path": "j4l12/catalogue.json",
+    "sha256": "56868ed0766712dfae7c22d81a072c86c5c3d8310d89c9391d80f9d8c990e5f9"
+   },
+   "count": 15,
+   "exact": 6,
+   "bracketed": 8,
+   "upper_bound_only": 1
+  },
+  {
+   "id": "j4l14",
+   "J": 4,
+   "L": 14,
+   "catalogue": {
+    "path": "j4l14/catalogue.json",
+    "sha256": "41129f36001e93d4ece2639f9c0500bdcf13d54ca29f85714ba417fe1f859fde"
+   },
+   "count": 8,
+   "exact": 3,
+   "bracketed": 5,
+   "upper_bound_only": 0
+  },
+  {
+   "id": "j4l16",
+   "J": 4,
+   "L": 16,
+   "catalogue": {
+    "path": "j4l16/catalogue.json",
+    "sha256": "c5139a6f58ac694fe4e6cd8a33ace5d96a395dd31dabac5ab3ddb64f83da3661"
+   },
+   "count": 7,
+   "exact": 0,
+   "bracketed": 7,
+   "upper_bound_only": 0
+  }
+ ]
+}

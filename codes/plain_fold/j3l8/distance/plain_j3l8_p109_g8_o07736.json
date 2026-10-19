@@ -1,0 +1,4176 @@
+{
+  "evidence_kind": "Completed exhaustive prefix exclusions plus a physical weight-18 logical witness; not SAT/DRAT proof traces. Portable validation checks algebra, exact partition coverage, options and normalized receipt provenance, not an independent rerun of the exhaustive search.",
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256; each reference carries a summary with the fields the validator checks. Validation does not replay the searches.",
+  "evidence_variant": "prefix_partition_v1",
+  "exact_distance": 18,
+  "folded_exclusion": {
+    "path": "evidence/plain_j3l8_p109_g8_o07736/folded_exclusion.json",
+    "sha256": "3f773bf5746453e8dc92e475f5be6c5dd4c1e601c9c360e9f6bd360aaef379bf",
+    "summary": {
+      "P": 109,
+      "binary_sha256": "3aa0a9336d0bf331789e7dae55a7256b4abcb2653a3360a959904ddcdd4cce0e",
+      "build": {
+        "binary_sha256": "3aa0a9336d0bf331789e7dae55a7256b4abcb2653a3360a959904ddcdd4cce0e",
+        "compiler_identity": "c++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+        "key": {
+          "compiler": "c++",
+          "compiler_identity": "c++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+          "flags": [
+            "-O3",
+            "-DNDEBUG",
+            "-std=c++17",
+            "-pthread"
+          ],
+          "machine": "x86_64",
+          "platform": "Linux",
+          "source_inputs_sha256": {
+            "solver/exact_packing_bound.hpp": "fab0a1e87c784baffc1d4502ed6b18226b180742a26c2af675ba40d80473ca33",
+            "solver/solver.cpp": "c08f07f974c52cfcf5d9b4d5f8d524cfd8e175f791a433d0f0c2a4dcda754f77",
+            "solver/sparse_cpm_distance_core.hpp": "ec4f028a0828da862ca12e2ab716d2fa00abff36cc90df4cbe6ad1fa9d89f248"
+          }
+        },
+        "returncode": 0,
+        "source_inputs_sha256": {
+          "solver/exact_packing_bound.hpp": "fab0a1e87c784baffc1d4502ed6b18226b180742a26c2af675ba40d80473ca33",
+          "solver/solver.cpp": "c08f07f974c52cfcf5d9b4d5f8d524cfd8e175f791a433d0f0c2a4dcda754f77",
+          "solver/sparse_cpm_distance_core.hpp": "ec4f028a0828da862ca12e2ab716d2fa00abff36cc90df4cbe6ad1fa9d89f248"
+        },
+        "source_receipt": {
+          "sha256": "1f6dba7e7f3cf52d6a90f35e7b4f96bb8e74d4c8debcddadf81fa64aab171398"
+        }
+      },
+      "class_priority": "250134",
+      "complete": true,
+      "completed_shards": 270,
+      "coverage": [
+        {
+          "P": 109,
+          "file": "coverage/p109_r2_d2.json",
+          "partition_fingerprint": "57429ecc1aa9f51f90a81cfa5f3958b32fcc5c4977fb2e78c53427e1d40f9ebf",
+          "prefix_count": 180,
+          "result": {
+            "path": "evidence/plain_j3l8_p109_g8_o07736/coverage/root2.json",
+            "sha256": "652b766b54825f760d5fdc97c9bb308dd0ffc1273a189bd3535248166a238af6",
+            "summary": {
+              "class_priority": "250134",
+              "complete": false,
+              "completed_root_actions": [
+                2
+              ],
+              "completed_root_count": 1,
+              "early_terminals": [],
+              "elapsed_sec": 0.001523625,
+              "experimental_action_packing": true,
+              "experimental_dynamic_capacity": true,
+              "experimental_family_capacity": true,
+              "experimental_type_budget": true,
+              "folded_k": 111,
+              "folded_n": 436,
+              "found": false,
+              "interrupted": false,
+              "interruption_reason": "",
+              "max_states": 0,
+              "max_symbol_weight": 17,
+              "orbit_order": true,
+              "parent_distance": 18,
+              "parent_n": 872,
+              "partition_complete": true,
+              "prefix_indices": [],
+              "prefix_reached": true,
+              "prefixes": [
+                {
+                  "actions": [
+                    2,
+                    17,
+                    251
+                  ],
+                  "branch_indices": [
+                    0,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    953
+                  ],
+                  "branch_indices": [
+                    0,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1043
+                  ],
+                  "branch_indices": [
+                    0,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    14
+                  ],
+                  "branch_indices": [
+                    0,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1058
+                  ],
+                  "branch_indices": [
+                    0,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1277
+                  ],
+                  "branch_indices": [
+                    0,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1304
+                  ],
+                  "branch_indices": [
+                    0,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    952
+                  ],
+                  "branch_indices": [
+                    0,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    12
+                  ],
+                  "branch_indices": [
+                    0,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    250
+                  ],
+                  "branch_indices": [
+                    0,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1042
+                  ],
+                  "branch_indices": [
+                    0,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1057
+                  ],
+                  "branch_indices": [
+                    0,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1276
+                  ],
+                  "branch_indices": [
+                    0,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    17,
+                    1303
+                  ],
+                  "branch_indices": [
+                    0,
+                    13
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    14
+                  ],
+                  "branch_indices": [
+                    1,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    23
+                  ],
+                  "branch_indices": [
+                    1,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    5
+                  ],
+                  "branch_indices": [
+                    1,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    8
+                  ],
+                  "branch_indices": [
+                    1,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    11
+                  ],
+                  "branch_indices": [
+                    1,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    20
+                  ],
+                  "branch_indices": [
+                    1,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    4
+                  ],
+                  "branch_indices": [
+                    1,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    7
+                  ],
+                  "branch_indices": [
+                    1,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    10
+                  ],
+                  "branch_indices": [
+                    1,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    13
+                  ],
+                  "branch_indices": [
+                    1,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    16
+                  ],
+                  "branch_indices": [
+                    1,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    19
+                  ],
+                  "branch_indices": [
+                    1,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    365,
+                    22
+                  ],
+                  "branch_indices": [
+                    1,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    14
+                  ],
+                  "branch_indices": [
+                    2,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    23
+                  ],
+                  "branch_indices": [
+                    2,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    5
+                  ],
+                  "branch_indices": [
+                    2,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    8
+                  ],
+                  "branch_indices": [
+                    2,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    11
+                  ],
+                  "branch_indices": [
+                    2,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    20
+                  ],
+                  "branch_indices": [
+                    2,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    4
+                  ],
+                  "branch_indices": [
+                    2,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    7
+                  ],
+                  "branch_indices": [
+                    2,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    10
+                  ],
+                  "branch_indices": [
+                    2,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    13
+                  ],
+                  "branch_indices": [
+                    2,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    16
+                  ],
+                  "branch_indices": [
+                    2,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    19
+                  ],
+                  "branch_indices": [
+                    2,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    368,
+                    22
+                  ],
+                  "branch_indices": [
+                    2,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    14
+                  ],
+                  "branch_indices": [
+                    3,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    23
+                  ],
+                  "branch_indices": [
+                    3,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    5
+                  ],
+                  "branch_indices": [
+                    3,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    8
+                  ],
+                  "branch_indices": [
+                    3,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    11
+                  ],
+                  "branch_indices": [
+                    3,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    20
+                  ],
+                  "branch_indices": [
+                    3,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    4
+                  ],
+                  "branch_indices": [
+                    3,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    7
+                  ],
+                  "branch_indices": [
+                    3,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    10
+                  ],
+                  "branch_indices": [
+                    3,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    13
+                  ],
+                  "branch_indices": [
+                    3,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    16
+                  ],
+                  "branch_indices": [
+                    3,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    19
+                  ],
+                  "branch_indices": [
+                    3,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    362,
+                    22
+                  ],
+                  "branch_indices": [
+                    3,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    956
+                  ],
+                  "branch_indices": [
+                    4,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    1127
+                  ],
+                  "branch_indices": [
+                    4,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    53
+                  ],
+                  "branch_indices": [
+                    4,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    71
+                  ],
+                  "branch_indices": [
+                    4,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    965
+                  ],
+                  "branch_indices": [
+                    4,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    1124
+                  ],
+                  "branch_indices": [
+                    4,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    366
+                  ],
+                  "branch_indices": [
+                    4,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    51
+                  ],
+                  "branch_indices": [
+                    4,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    69
+                  ],
+                  "branch_indices": [
+                    4,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    954
+                  ],
+                  "branch_indices": [
+                    4,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    963
+                  ],
+                  "branch_indices": [
+                    4,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    1123
+                  ],
+                  "branch_indices": [
+                    4,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    371,
+                    1126
+                  ],
+                  "branch_indices": [
+                    4,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    641
+                  ],
+                  "branch_indices": [
+                    5,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    647
+                  ],
+                  "branch_indices": [
+                    5,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    632
+                  ],
+                  "branch_indices": [
+                    5,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    635
+                  ],
+                  "branch_indices": [
+                    5,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    638
+                  ],
+                  "branch_indices": [
+                    5,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    644
+                  ],
+                  "branch_indices": [
+                    5,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    360
+                  ],
+                  "branch_indices": [
+                    5,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    631
+                  ],
+                  "branch_indices": [
+                    5,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    634
+                  ],
+                  "branch_indices": [
+                    5,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    637
+                  ],
+                  "branch_indices": [
+                    5,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    640
+                  ],
+                  "branch_indices": [
+                    5,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    643
+                  ],
+                  "branch_indices": [
+                    5,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    374,
+                    646
+                  ],
+                  "branch_indices": [
+                    5,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1112
+                  ],
+                  "branch_indices": [
+                    6,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1205
+                  ],
+                  "branch_indices": [
+                    6,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    602
+                  ],
+                  "branch_indices": [
+                    6,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    605
+                  ],
+                  "branch_indices": [
+                    6,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1115
+                  ],
+                  "branch_indices": [
+                    6,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1202
+                  ],
+                  "branch_indices": [
+                    6,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    363
+                  ],
+                  "branch_indices": [
+                    6,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    600
+                  ],
+                  "branch_indices": [
+                    6,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    603
+                  ],
+                  "branch_indices": [
+                    6,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1110
+                  ],
+                  "branch_indices": [
+                    6,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1113
+                  ],
+                  "branch_indices": [
+                    6,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1201
+                  ],
+                  "branch_indices": [
+                    6,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    377,
+                    1204
+                  ],
+                  "branch_indices": [
+                    6,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    5
+                  ],
+                  "branch_indices": [
+                    7,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    8
+                  ],
+                  "branch_indices": [
+                    7,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    14
+                  ],
+                  "branch_indices": [
+                    7,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    23
+                  ],
+                  "branch_indices": [
+                    7,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    11
+                  ],
+                  "branch_indices": [
+                    7,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    20
+                  ],
+                  "branch_indices": [
+                    7,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    4
+                  ],
+                  "branch_indices": [
+                    7,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    7
+                  ],
+                  "branch_indices": [
+                    7,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    10
+                  ],
+                  "branch_indices": [
+                    7,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    13
+                  ],
+                  "branch_indices": [
+                    7,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    19
+                  ],
+                  "branch_indices": [
+                    7,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    15,
+                    22
+                  ],
+                  "branch_indices": [
+                    7,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    14
+                  ],
+                  "branch_indices": [
+                    8,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    23
+                  ],
+                  "branch_indices": [
+                    8,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    5
+                  ],
+                  "branch_indices": [
+                    8,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    8
+                  ],
+                  "branch_indices": [
+                    8,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    11
+                  ],
+                  "branch_indices": [
+                    8,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    20
+                  ],
+                  "branch_indices": [
+                    8,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    4
+                  ],
+                  "branch_indices": [
+                    8,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    7
+                  ],
+                  "branch_indices": [
+                    8,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    10
+                  ],
+                  "branch_indices": [
+                    8,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    13
+                  ],
+                  "branch_indices": [
+                    8,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    16
+                  ],
+                  "branch_indices": [
+                    8,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    19
+                  ],
+                  "branch_indices": [
+                    8,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    361,
+                    22
+                  ],
+                  "branch_indices": [
+                    8,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1043
+                  ],
+                  "branch_indices": [
+                    9,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1049
+                  ],
+                  "branch_indices": [
+                    9,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1061
+                  ],
+                  "branch_indices": [
+                    9,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1103
+                  ],
+                  "branch_indices": [
+                    9,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    245
+                  ],
+                  "branch_indices": [
+                    9,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    356
+                  ],
+                  "branch_indices": [
+                    9,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    244
+                  ],
+                  "branch_indices": [
+                    9,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    355
+                  ],
+                  "branch_indices": [
+                    9,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1041
+                  ],
+                  "branch_indices": [
+                    9,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1047
+                  ],
+                  "branch_indices": [
+                    9,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1060
+                  ],
+                  "branch_indices": [
+                    9,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    364,
+                    1102
+                  ],
+                  "branch_indices": [
+                    9,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    251
+                  ],
+                  "branch_indices": [
+                    10,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    269
+                  ],
+                  "branch_indices": [
+                    10,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    281
+                  ],
+                  "branch_indices": [
+                    10,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    389
+                  ],
+                  "branch_indices": [
+                    10,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    263
+                  ],
+                  "branch_indices": [
+                    10,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    380
+                  ],
+                  "branch_indices": [
+                    10,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    249
+                  ],
+                  "branch_indices": [
+                    10,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    261
+                  ],
+                  "branch_indices": [
+                    10,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    267
+                  ],
+                  "branch_indices": [
+                    10,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    279
+                  ],
+                  "branch_indices": [
+                    10,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    378
+                  ],
+                  "branch_indices": [
+                    10,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    367,
+                    387
+                  ],
+                  "branch_indices": [
+                    10,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    14
+                  ],
+                  "branch_indices": [
+                    11,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    23
+                  ],
+                  "branch_indices": [
+                    11,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    5
+                  ],
+                  "branch_indices": [
+                    11,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    8
+                  ],
+                  "branch_indices": [
+                    11,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    11
+                  ],
+                  "branch_indices": [
+                    11,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    20
+                  ],
+                  "branch_indices": [
+                    11,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    4
+                  ],
+                  "branch_indices": [
+                    11,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    7
+                  ],
+                  "branch_indices": [
+                    11,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    10
+                  ],
+                  "branch_indices": [
+                    11,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    13
+                  ],
+                  "branch_indices": [
+                    11,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    16
+                  ],
+                  "branch_indices": [
+                    11,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    19
+                  ],
+                  "branch_indices": [
+                    11,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    370,
+                    22
+                  ],
+                  "branch_indices": [
+                    11,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    14
+                  ],
+                  "branch_indices": [
+                    12,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    23
+                  ],
+                  "branch_indices": [
+                    12,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    5
+                  ],
+                  "branch_indices": [
+                    12,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    8
+                  ],
+                  "branch_indices": [
+                    12,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    11
+                  ],
+                  "branch_indices": [
+                    12,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    20
+                  ],
+                  "branch_indices": [
+                    12,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    4
+                  ],
+                  "branch_indices": [
+                    12,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    7
+                  ],
+                  "branch_indices": [
+                    12,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    10
+                  ],
+                  "branch_indices": [
+                    12,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    13
+                  ],
+                  "branch_indices": [
+                    12,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    16
+                  ],
+                  "branch_indices": [
+                    12,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    19
+                  ],
+                  "branch_indices": [
+                    12,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    373,
+                    22
+                  ],
+                  "branch_indices": [
+                    12,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    14
+                  ],
+                  "branch_indices": [
+                    13,
+                    0
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    23
+                  ],
+                  "branch_indices": [
+                    13,
+                    1
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    5
+                  ],
+                  "branch_indices": [
+                    13,
+                    2
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    8
+                  ],
+                  "branch_indices": [
+                    13,
+                    3
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    11
+                  ],
+                  "branch_indices": [
+                    13,
+                    4
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    20
+                  ],
+                  "branch_indices": [
+                    13,
+                    5
+                  ],
+                  "root_action": 2,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    4
+                  ],
+                  "branch_indices": [
+                    13,
+                    6
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    7
+                  ],
+                  "branch_indices": [
+                    13,
+                    7
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    10
+                  ],
+                  "branch_indices": [
+                    13,
+                    8
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    13
+                  ],
+                  "branch_indices": [
+                    13,
+                    9
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    16
+                  ],
+                  "branch_indices": [
+                    13,
+                    10
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    19
+                  ],
+                  "branch_indices": [
+                    13,
+                    11
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    2,
+                    376,
+                    22
+                  ],
+                  "branch_indices": [
+                    13,
+                    12
+                  ],
+                  "root_action": 2,
+                  "single_count": 2,
+                  "y_count": 1
+                }
+              ],
+              "root_action_end": 3,
+              "root_action_start": 2,
+              "schema": "plain-folded-prefix-search-v1",
+              "search_mode": "split",
+              "seconds": 180,
+              "split_depth": 2,
+              "stats": {
+                "branches": 194,
+                "count_prunes": 0,
+                "exact_packing_attempts": 0,
+                "exact_packing_prunes": 0,
+                "infeasible_prunes": 0,
+                "kernel_circuits": 0,
+                "lower_prunes": 0,
+                "stabilizer_circuits": 0,
+                "states": 195,
+                "wrong_shell_circuits": 0
+              },
+              "target_parent_hamming_weight": -1,
+              "target_single": -1,
+              "target_symbol_weight": 17,
+              "target_y": -1,
+              "threads": 1,
+              "witness": null
+            }
+          },
+          "root_action": 2,
+          "sha256": "652b766b54825f760d5fdc97c9bb308dd0ffc1273a189bd3535248166a238af6",
+          "split_depth": 2,
+          "terminal_count": 0
+        },
+        {
+          "P": 109,
+          "file": "coverage/p109_r5_d2.json",
+          "partition_fingerprint": "087deb1a863dbd3652e168a6c314d563c853326d60b66dab8dd4bd93c3f9a2e0",
+          "prefix_count": 90,
+          "result": {
+            "path": "evidence/plain_j3l8_p109_g8_o07736/coverage/root5.json",
+            "sha256": "8e9107b3aed03f90a02aec5992d8792da4b37f7d13fb3d9abfdb7a427cdfe1ad",
+            "summary": {
+              "class_priority": "250134",
+              "complete": false,
+              "completed_root_actions": [
+                5
+              ],
+              "completed_root_count": 1,
+              "early_terminals": [],
+              "elapsed_sec": 0.001105083,
+              "experimental_action_packing": true,
+              "experimental_dynamic_capacity": true,
+              "experimental_family_capacity": true,
+              "experimental_type_budget": true,
+              "folded_k": 111,
+              "folded_n": 436,
+              "found": false,
+              "interrupted": false,
+              "interruption_reason": "",
+              "max_states": 0,
+              "max_symbol_weight": 17,
+              "orbit_order": true,
+              "parent_distance": 18,
+              "parent_n": 872,
+              "partition_complete": true,
+              "prefix_indices": [],
+              "prefix_reached": true,
+              "prefixes": [
+                {
+                  "actions": [
+                    5,
+                    23,
+                    1103
+                  ],
+                  "branch_indices": [
+                    0,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    104
+                  ],
+                  "branch_indices": [
+                    0,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    134
+                  ],
+                  "branch_indices": [
+                    0,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    120
+                  ],
+                  "branch_indices": [
+                    0,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    15
+                  ],
+                  "branch_indices": [
+                    0,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    102
+                  ],
+                  "branch_indices": [
+                    0,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    114
+                  ],
+                  "branch_indices": [
+                    0,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    132
+                  ],
+                  "branch_indices": [
+                    0,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    1102
+                  ],
+                  "branch_indices": [
+                    0,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    23,
+                    1306
+                  ],
+                  "branch_indices": [
+                    0,
+                    9
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    8
+                  ],
+                  "branch_indices": [
+                    1,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    14
+                  ],
+                  "branch_indices": [
+                    1,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    1
+                  ],
+                  "branch_indices": [
+                    1,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    7
+                  ],
+                  "branch_indices": [
+                    1,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    10
+                  ],
+                  "branch_indices": [
+                    1,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    13
+                  ],
+                  "branch_indices": [
+                    1,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    16
+                  ],
+                  "branch_indices": [
+                    1,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    19
+                  ],
+                  "branch_indices": [
+                    1,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    320,
+                    22
+                  ],
+                  "branch_indices": [
+                    1,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    8
+                  ],
+                  "branch_indices": [
+                    2,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    14
+                  ],
+                  "branch_indices": [
+                    2,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 0,
+                  "y_count": 3
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    1
+                  ],
+                  "branch_indices": [
+                    2,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    7
+                  ],
+                  "branch_indices": [
+                    2,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    10
+                  ],
+                  "branch_indices": [
+                    2,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    13
+                  ],
+                  "branch_indices": [
+                    2,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    16
+                  ],
+                  "branch_indices": [
+                    2,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    19
+                  ],
+                  "branch_indices": [
+                    2,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    326,
+                    22
+                  ],
+                  "branch_indices": [
+                    2,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    8
+                  ],
+                  "branch_indices": [
+                    3,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    14
+                  ],
+                  "branch_indices": [
+                    3,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    1
+                  ],
+                  "branch_indices": [
+                    3,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    7
+                  ],
+                  "branch_indices": [
+                    3,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    10
+                  ],
+                  "branch_indices": [
+                    3,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    13
+                  ],
+                  "branch_indices": [
+                    3,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    16
+                  ],
+                  "branch_indices": [
+                    3,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    21,
+                    19
+                  ],
+                  "branch_indices": [
+                    3,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    8
+                  ],
+                  "branch_indices": [
+                    4,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    14
+                  ],
+                  "branch_indices": [
+                    4,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    1
+                  ],
+                  "branch_indices": [
+                    4,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    7
+                  ],
+                  "branch_indices": [
+                    4,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    10
+                  ],
+                  "branch_indices": [
+                    4,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    13
+                  ],
+                  "branch_indices": [
+                    4,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    16
+                  ],
+                  "branch_indices": [
+                    4,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    19
+                  ],
+                  "branch_indices": [
+                    4,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    318,
+                    22
+                  ],
+                  "branch_indices": [
+                    4,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    8
+                  ],
+                  "branch_indices": [
+                    5,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    14
+                  ],
+                  "branch_indices": [
+                    5,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    1
+                  ],
+                  "branch_indices": [
+                    5,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    7
+                  ],
+                  "branch_indices": [
+                    5,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    10
+                  ],
+                  "branch_indices": [
+                    5,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    13
+                  ],
+                  "branch_indices": [
+                    5,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    16
+                  ],
+                  "branch_indices": [
+                    5,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    19
+                  ],
+                  "branch_indices": [
+                    5,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    324,
+                    22
+                  ],
+                  "branch_indices": [
+                    5,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    8
+                  ],
+                  "branch_indices": [
+                    6,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    14
+                  ],
+                  "branch_indices": [
+                    6,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    1
+                  ],
+                  "branch_indices": [
+                    6,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    7
+                  ],
+                  "branch_indices": [
+                    6,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    10
+                  ],
+                  "branch_indices": [
+                    6,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    13
+                  ],
+                  "branch_indices": [
+                    6,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    16
+                  ],
+                  "branch_indices": [
+                    6,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    19
+                  ],
+                  "branch_indices": [
+                    6,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    918,
+                    22
+                  ],
+                  "branch_indices": [
+                    6,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    8
+                  ],
+                  "branch_indices": [
+                    7,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    14
+                  ],
+                  "branch_indices": [
+                    7,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    1
+                  ],
+                  "branch_indices": [
+                    7,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    7
+                  ],
+                  "branch_indices": [
+                    7,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    10
+                  ],
+                  "branch_indices": [
+                    7,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    13
+                  ],
+                  "branch_indices": [
+                    7,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    16
+                  ],
+                  "branch_indices": [
+                    7,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    19
+                  ],
+                  "branch_indices": [
+                    7,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    930,
+                    22
+                  ],
+                  "branch_indices": [
+                    7,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    8
+                  ],
+                  "branch_indices": [
+                    8,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    14
+                  ],
+                  "branch_indices": [
+                    8,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    1
+                  ],
+                  "branch_indices": [
+                    8,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    7
+                  ],
+                  "branch_indices": [
+                    8,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    10
+                  ],
+                  "branch_indices": [
+                    8,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    13
+                  ],
+                  "branch_indices": [
+                    8,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    16
+                  ],
+                  "branch_indices": [
+                    8,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    19
+                  ],
+                  "branch_indices": [
+                    8,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1111,
+                    22
+                  ],
+                  "branch_indices": [
+                    8,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    8
+                  ],
+                  "branch_indices": [
+                    9,
+                    0
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    14
+                  ],
+                  "branch_indices": [
+                    9,
+                    1
+                  ],
+                  "root_action": 5,
+                  "single_count": 1,
+                  "y_count": 2
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    1
+                  ],
+                  "branch_indices": [
+                    9,
+                    2
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    7
+                  ],
+                  "branch_indices": [
+                    9,
+                    3
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    10
+                  ],
+                  "branch_indices": [
+                    9,
+                    4
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    13
+                  ],
+                  "branch_indices": [
+                    9,
+                    5
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    16
+                  ],
+                  "branch_indices": [
+                    9,
+                    6
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    19
+                  ],
+                  "branch_indices": [
+                    9,
+                    7
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                },
+                {
+                  "actions": [
+                    5,
+                    1114,
+                    22
+                  ],
+                  "branch_indices": [
+                    9,
+                    8
+                  ],
+                  "root_action": 5,
+                  "single_count": 2,
+                  "y_count": 1
+                }
+              ],
+              "root_action_end": 6,
+              "root_action_start": 5,
+              "schema": "plain-folded-prefix-search-v1",
+              "search_mode": "split",
+              "seconds": 180,
+              "split_depth": 2,
+              "stats": {
+                "branches": 100,
+                "count_prunes": 0,
+                "exact_packing_attempts": 0,
+                "exact_packing_prunes": 0,
+                "infeasible_prunes": 0,
+                "kernel_circuits": 0,
+                "lower_prunes": 0,
+                "stabilizer_circuits": 0,
+                "states": 101,
+                "wrong_shell_circuits": 0
+              },
+              "target_parent_hamming_weight": -1,
+              "target_single": -1,
+              "target_symbol_weight": 17,
+              "target_y": -1,
+              "threads": 1,
+              "witness": null
+            }
+          },
+          "root_action": 5,
+          "sha256": "8e9107b3aed03f90a02aec5992d8792da4b37f7d13fb3d9abfdb7a427cdfe1ad",
+          "split_depth": 2,
+          "terminal_count": 0
+        }
+      ],
+      "folded_k": 111,
+      "folded_n": 436,
+      "found": false,
+      "max_symbol_weight": 17,
+      "parent_distance": 18,
+      "parent_n": 872,
+      "partition_replay": {
+        "binary_sha256": "3aa0a9336d0bf331789e7dae55a7256b4abcb2653a3360a959904ddcdd4cce0e",
+        "elapsed_sec": 0.05955837573856115,
+        "manifest_sha256": "7954c5a927e1a67d55be770f997ad62e30c5998ec15ad9fec7b22f8a09c2be86",
+        "result": true,
+        "schema": "plain-folded-prefix-partition-replay-v1",
+        "shards_sha256": "57a66124b9a66d516c509974a9b1df6d00335b25ef418c69ea3717dec9019628",
+        "verified": true
+      },
+      "required_shards": 270,
+      "root_actions": [
+        2,
+        5
+      ],
+      "schema": "plain-folded-prefix-exclusion-bundle-v1",
+      "shards_summary": {
+        "all_receipts_finished": true,
+        "all_results_exclude": true,
+        "count": 270,
+        "first_index": 270,
+        "max_solver_seconds": 1200,
+        "result_sha256s_sha256": "0669ba66c6d606fb45751bae93f4f456fd8dcd2049715f3f5515697599a28f17",
+        "shard_ids_sha256": "751a688afbf3017e94360f25dd5b295cbcec22bfe794e948c912eb3fd34d2ae3"
+      },
+      "solver_sources_sha256": {
+        "solver/exact_packing_bound.hpp": "fab0a1e87c784baffc1d4502ed6b18226b180742a26c2af675ba40d80473ca33",
+        "solver/solver.cpp": "c08f07f974c52cfcf5d9b4d5f8d524cfd8e175f791a433d0f0c2a4dcda754f77",
+        "solver/sparse_cpm_distance_core.hpp": "ec4f028a0828da862ca12e2ab716d2fa00abff36cc90df4cbe6ad1fa9d89f248"
+      },
+      "source_manifest_sha256": "7954c5a927e1a67d55be770f997ad62e30c5998ec15ad9fec7b22f8a09c2be86",
+      "source_shards_sha256": "57a66124b9a66d516c509974a9b1df6d00335b25ef418c69ea3717dec9019628",
+      "split_depth": 2,
+      "task_id": "plain_j3l8_p109_g8_o07736",
+      "witness": null
+    }
+  },
+  "folded_witness": {
+    "parent_support": [
+      0,
+      26,
+      29,
+      32,
+      68,
+      129,
+      166,
+      230,
+      236,
+      243,
+      282,
+      489,
+      531,
+      532,
+      535,
+      543,
+      549,
+      833
+    ],
+    "x": [
+      0,
+      26,
+      29,
+      32,
+      68,
+      127,
+      207,
+      242,
+      385
+    ],
+    "z": [
+      40,
+      41,
+      104,
+      108,
+      124,
+      140,
+      146,
+      333,
+      352
+    ]
+  },
+  "lower_bound": 18,
+  "parent_cpm_sha256": "06ec001376a93e7a91bbdd8939286c091346275a6854e8d6d22d6230212536c6",
+  "parent_exclusion": {
+    "path": "evidence/plain_j3l8_p109_g8_o07736/parent_exclusion.json",
+    "sha256": "23a727ad3b4dc483916947927805244a61ad50b707d55a0726ca1d3369132b6a",
+    "summary": {
+      "P": 109,
+      "base_columns": 8,
+      "complete": true,
+      "completed_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "effective_max_weight": 16,
+      "elapsed_sec": 55.4099,
+      "exact_packing_component_limit": 12,
+      "found": false,
+      "instance": "plain_j3l8_p109_g8_o07736",
+      "kernel_even_weight": true,
+      "lower_bound_policy": "greedy_plus_exact_component_packing",
+      "max_weight": 16,
+      "mode": "css",
+      "n": 872,
+      "ordered_root_stop": true,
+      "qc_root_reduction": true,
+      "requested_root_threads": 1,
+      "root_end": 8,
+      "root_start": 0,
+      "root_threads": 1,
+      "schema": "spectral-pair-partition-distance-v0.1",
+      "side": "X",
+      "speculative_roots": [],
+      "speculative_stats": {
+        "branches": 0,
+        "exact_packing_attempts": 0,
+        "exact_packing_prunes": 0,
+        "infeasible_prunes": 0,
+        "kernel_circuits": 0,
+        "lower_bound_prunes": 0,
+        "stabilizer_circuits": 0,
+        "states": 0,
+        "weight_prunes": 0
+      },
+      "stats": {
+        "branches": 33354193,
+        "exact_packing_attempts": 4416457,
+        "exact_packing_prunes": 1367014,
+        "infeasible_prunes": 14090,
+        "kernel_circuits": 445,
+        "lower_bound_prunes": 28327189,
+        "stabilizer_circuits": 445,
+        "states": 33354201,
+        "weight_prunes": 1006
+      },
+      "witness": null
+    }
+  },
+  "parent_witness_support": [
+    0,
+    26,
+    29,
+    32,
+    68,
+    129,
+    166,
+    230,
+    236,
+    243,
+    282,
+    489,
+    531,
+    532,
+    535,
+    543,
+    549,
+    833
+  ],
+  "provenance": {
+    "path": "evidence/plain_j3l8_p109_g8_o07736/provenance.json",
+    "sha256": "bdc12589cebdb9b7bfb74f71f86e3ea281af6599ea48717d436710ff2f95201c",
+    "summary": {
+      "generation": "prefix_partition_v1",
+      "import_validation": "passed",
+      "input_parent_sha256": "06ec001376a93e7a91bbdd8939286c091346275a6854e8d6d22d6230212536c6",
+      "parent_source": {
+        "sha256": "23a727ad3b4dc483916947927805244a61ad50b707d55a0726ca1d3369132b6a"
+      },
+      "result_sha256": "3f773bf5746453e8dc92e475f5be6c5dd4c1e601c9c360e9f6bd360aaef379bf",
+      "schema": "plain-folded-pp-import-provenance-v1",
+      "solver_source_sha256": "c08f07f974c52cfcf5d9b4d5f8d524cfd8e175f791a433d0f0c2a4dcda754f77",
+      "source_cluster_status": {
+        "sha256": "337a89518cbd3c509bb0033c994d101a4f65015d639941ed772504a9f9ba0607"
+      },
+      "source_inputs_sha256": {
+        "solver/exact_packing_bound.hpp": "fab0a1e87c784baffc1d4502ed6b18226b180742a26c2af675ba40d80473ca33",
+        "solver/solver.cpp": "c08f07f974c52cfcf5d9b4d5f8d524cfd8e175f791a433d0f0c2a4dcda754f77",
+        "solver/sparse_cpm_distance_core.hpp": "ec4f028a0828da862ca12e2ab716d2fa00abff36cc90df4cbe6ad1fa9d89f248"
+      },
+      "source_manifest": {
+        "sha256": "7954c5a927e1a67d55be770f997ad62e30c5998ec15ad9fec7b22f8a09c2be86"
+      },
+      "source_parent_registry": {
+        "sha256": "0609db91afb536ca697042e19a1c0ff082ad4f5bdb582ca1fc0c66ad50babeab"
+      },
+      "source_shards": {
+        "sha256": "57a66124b9a66d516c509974a9b1df6d00335b25ef418c69ea3717dec9019628"
+      },
+      "source_status": {
+        "sha256": "40ba547f8e0865a3ca19cbe74826ebd85615667289b52e0a6c06a1afd4bc6f1b"
+      },
+      "task_id": "plain_j3l8_p109_g8_o07736",
+      "upper_witness_source": {
+        "sha256": "78eb9d13b1a338f0135ba2492d82d930825db34b49d79635a81ba48c96e61a25"
+      },
+      "validator": {
+        "sha256": "225d7067e3a944460c02f1c3e809c534dda9f71c4f3fea931301d9061a35b83c"
+      }
+    }
+  },
+  "schema": "plain-folded-pp-distance-record-v1",
+  "status": "exact",
+  "task_id": "plain_j3l8_p109_g8_o07736",
+  "upper_bound": 18
+}

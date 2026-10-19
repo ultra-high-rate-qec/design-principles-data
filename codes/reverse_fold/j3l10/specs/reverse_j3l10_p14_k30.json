@@ -1,0 +1,92 @@
+{
+ "schema": "reversing-fold-spec-v1",
+ "id": "reverse_j3l10_p14_k30",
+ "family": "j3l10",
+ "J": 3,
+ "L": 10,
+ "P": 14,
+ "n": 70,
+ "k": 30,
+ "spec": {
+  "P": 14,
+  "E": [
+   [
+    8,
+    3,
+    11,
+    0,
+    7,
+    6,
+    12,
+    8,
+    13,
+    1
+   ],
+   [
+    7,
+    13,
+    6,
+    6,
+    9,
+    4,
+    13,
+    2,
+    3,
+    4
+   ],
+   [
+    2,
+    3,
+    3,
+    12,
+    8,
+    9,
+    9,
+    10,
+    6,
+    11
+   ]
+  ],
+  "rho": [
+   2,
+   1,
+   0
+  ],
+  "sigma": [
+   6,
+   7,
+   3,
+   2,
+   8,
+   9,
+   0,
+   1,
+   4,
+   5
+  ],
+  "A": [
+   0,
+   0,
+   0
+  ],
+  "B": [
+   12,
+   5,
+   1,
+   1,
+   1,
+   5,
+   12,
+   5,
+   1,
+   5
+  ]
+ },
+ "distance": {
+  "status": "exact",
+  "lower_bound": 5,
+  "upper_bound": 5,
+  "certificate_search_nodes": 10421
+ },
+ "evidence": "The certificate search output is not in this repository. witnesses.json gives a fold logical at the upper bound."
+}

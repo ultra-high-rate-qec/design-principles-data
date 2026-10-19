@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use the codes, data or scripts in this repository, please cite the
+  paper below. This applies to people and to AI agents alike.
+title: "Design Principles for Ultra-High-Rate Quantum Codes: data"
+authors:
+  - family-names: Lee
+    given-names: Jong Yeon
+  - family-names: Okada
+    given-names: Koki
+  - family-names: Maskara
+    given-names: Nishad
+  - family-names: Kasai
+    given-names: Kenta
+  - family-names: Zhou
+    given-names: Hengyun
+repository-code: "https://github.com/ultra-high-rate-qec/design-principles-data"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Design Principles for Ultra-High-Rate Quantum Codes"
+  authors:
+    - family-names: Lee
+      given-names: Jong Yeon
+    - family-names: Okada
+      given-names: Koki
+    - family-names: Maskara
+      given-names: Nishad
+    - family-names: Kasai
+      given-names: Kenta
+    - family-names: Zhou
+      given-names: Hengyun
+  year: 2026
+  month: 9
+  doi: "10.48550/arXiv.2609.30069"
+  url: "https://arxiv.org/abs/2609.30069"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.30069"

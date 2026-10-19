@@ -1,0 +1,105 @@
+{
+ "schema": "circuit-level-memory-summary-v1",
+ "code": "[[95,22,11]]",
+ "definition": "codes/reverse_fold/j4l10/specs/reverse_j4l10_p19_k22.json",
+ "k": 22,
+ "rounds": 20,
+ "schedule": "fold95_d11, 11 CX layers per round",
+ "noise_model": "p_2q = p_reset = p_meas = p (two-qubit depolarizing after every two-qubit gate, flips on reset and measurement), p_1q = p_idle = 0; noiseless state preparation and closing round",
+ "decoder": "symplectic belief-propagation decoder with relay and maximum-likelihood post-processing",
+ "simulator": {
+  "stim_version": "1.15.0",
+  "circuit_digest": "bcce889542a4d75d"
+ },
+ "definitions": {
+  "P_L": "failures / shots. Each shot is a memory experiment in one basis, X or Z, so P_L is the shot-weighted average of the two basis rates.",
+  "eps_per_logical_round": "1 - (1 - P_L)^(1/(k*rounds)), the rate per logical qubit per round."
+ },
+ "results": [
+  {
+   "p": 0.001,
+   "shots": 372967424,
+   "failures": 10,
+   "P_L": 2.6811993103183188e-08,
+   "eps_per_logical_round": 6.093636706339112e-11,
+   "by_basis": {
+    "X": {
+     "shots": 181770240,
+     "failures": 4
+    },
+    "Z": {
+     "shots": 191197184,
+     "failures": 6
+    }
+   }
+  },
+  {
+   "p": 0.002,
+   "shots": 8388608,
+   "failures": 152,
+   "P_L": 1.811981201171875e-05,
+   "eps_per_logical_round": 4.118176322176481e-08,
+   "by_basis": {
+    "X": {
+     "shots": 4194304,
+     "failures": 69
+    },
+    "Z": {
+     "shots": 4194304,
+     "failures": 83
+    }
+   }
+  },
+  {
+   "p": 0.003,
+   "shots": 262144,
+   "failures": 426,
+   "P_L": 0.00162506103515625,
+   "eps_per_logical_round": 3.696317893764345e-06,
+   "by_basis": {
+    "X": {
+     "shots": 131072,
+     "failures": 223
+    },
+    "Z": {
+     "shots": 131072,
+     "failures": 203
+    }
+   }
+  },
+  {
+   "p": 0.004,
+   "shots": 4096,
+   "failures": 162,
+   "P_L": 0.03955078125,
+   "eps_per_logical_round": 9.17098120579718e-05,
+   "by_basis": {
+    "X": {
+     "shots": 2048,
+     "failures": 79
+    },
+    "Z": {
+     "shots": 2048,
+     "failures": 83
+    }
+   }
+  },
+  {
+   "p": 0.005,
+   "shots": 1024,
+   "failures": 273,
+   "P_L": 0.2666015625,
+   "eps_per_logical_round": 0.0007044475643975812,
+   "by_basis": {
+    "X": {
+     "shots": 512,
+     "failures": 140
+    },
+    "Z": {
+     "shots": 512,
+     "failures": 133
+    }
+   }
+  }
+ ]
+}

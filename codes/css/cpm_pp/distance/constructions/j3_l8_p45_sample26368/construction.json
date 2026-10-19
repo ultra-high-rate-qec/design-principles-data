@@ -1,0 +1,508 @@
+{
+  "schema": "pp-target-witness-candidate-v1",
+  "family": "3,8",
+  "J": 3,
+  "L": 8,
+  "P": 45,
+  "n": 360,
+  "k": 94,
+  "target_d": 14,
+  "sample": 26368,
+  "pair_partition_variant": 0,
+  "M": [
+    [
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    ]
+  ],
+  "E": [
+    [
+      30,
+      20,
+      19,
+      22,
+      29,
+      3,
+      10,
+      34
+    ],
+    [
+      25,
+      38,
+      20,
+      33,
+      0,
+      30,
+      2,
+      24
+    ],
+    [
+      34,
+      1,
+      3,
+      4,
+      7,
+      34,
+      34,
+      42
+    ]
+  ],
+  "D": [
+    [
+      13,
+      43,
+      21,
+      19,
+      31,
+      31,
+      7,
+      12
+    ],
+    [
+      18,
+      40,
+      37,
+      14,
+      17,
+      23,
+      28,
+      26
+    ],
+    [
+      3,
+      11,
+      19,
+      16,
+      23,
+      3,
+      1,
+      7
+    ]
+  ],
+  "rank_HX": 133,
+  "rank_HZ": 133,
+  "girth_HX": 6,
+  "girth_HZ": 6,
+  "screen_results": [
+    {
+      "side": "X",
+      "root": 0,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root00_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 0,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root00_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 1,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root01_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 1,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root01_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 2,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root02_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 2,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root02_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 3,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root03_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 3,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root03_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 4,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root04_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 4,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root04_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 5,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root05_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 5,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root05_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 6,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root06_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 6,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root06_through14.json"
+    },
+    {
+      "side": "X",
+      "root": 7,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "X_screen_root07_through12.json"
+    },
+    {
+      "side": "X",
+      "root": 7,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "X_screen_root07_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 0,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root00_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 0,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root00_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 1,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root01_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 1,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root01_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 2,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root02_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 2,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root02_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 3,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root03_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 3,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root03_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 4,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root04_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 4,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root04_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 5,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root05_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 5,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root05_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 6,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root06_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 6,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root06_through14.json"
+    },
+    {
+      "side": "Z",
+      "root": 7,
+      "state": "ok",
+      "found": false,
+      "weight": null,
+      "certificate": "Z_screen_root07_through12.json"
+    },
+    {
+      "side": "Z",
+      "root": 7,
+      "state": "ok",
+      "found": true,
+      "weight": 14,
+      "certificate": "Z_screen_root07_through14.json"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "5ce32bfdb8c859d7986061c0a613cf2c02d63afc1ab04d42e458f06b6b931d17"
+      },
+      {
+        "role": "provenance",
+        "sha256": "d97c298c8c1207ac411ec5ac3a078627a90aaa6b8e36883bc49b5b1b28fbeeea"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "6bf860a4a366446e9d88169940fffc1a7e6c4e04914cd54ed33d41f2a5c99432"
+      }
+    ],
+    "fold_map_sha256": "f3f16df7f3ad557e6bbfc6df4c848712094077a7deaea5584ae18bc12b457ec2",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "7f57da7236a98bbb299f53cb904162bbbe42e46c5052788ef58ef03e0327dd09",
+    "reported_bounds": {
+      "folded": [
+        13,
+        32
+      ],
+      "parent": [
+        26,
+        32
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": null,
+  "folded_witness": {
+    "parent_support": [
+      4,
+      12,
+      36,
+      49,
+      114,
+      122,
+      146,
+      159,
+      224,
+      232,
+      256,
+      269,
+      334,
+      342,
+      366,
+      379,
+      444,
+      452,
+      476,
+      489,
+      554,
+      562,
+      586,
+      599,
+      664,
+      672,
+      696,
+      709,
+      774,
+      782,
+      806,
+      819
+    ],
+    "x": [
+      4,
+      12,
+      31,
+      41,
+      100,
+      119,
+      129,
+      188,
+      207,
+      217,
+      276,
+      292,
+      299,
+      350,
+      355,
+      385,
+      407,
+      429
+    ],
+    "z": [
+      48,
+      85,
+      86,
+      136,
+      173,
+      174,
+      224,
+      261,
+      262,
+      332,
+      333,
+      374,
+      396,
+      418
+    ]
+  },
+  "lower_bound": 13,
+  "lower_bound_method": "ceil(parent_lower_bound/2)",
+  "parent": {
+    "exact_distance": null,
+    "k": 182,
+    "lower_bound": 26,
+    "n": 880,
+    "status": "bounded",
+    "upper_bound": 32
+  },
+  "parent_cpm_sha256": "7f57da7236a98bbb299f53cb904162bbbe42e46c5052788ef58ef03e0327dd09",
+  "parent_witness_support": [
+    4,
+    12,
+    36,
+    49,
+    114,
+    122,
+    146,
+    159,
+    224,
+    232,
+    256,
+    269,
+    334,
+    342,
+    366,
+    379,
+    444,
+    452,
+    476,
+    489,
+    554,
+    562,
+    586,
+    599,
+    664,
+    672,
+    696,
+    709,
+    774,
+    782,
+    806,
+    819
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "bounded",
+  "task_id": "plain_v21_p88_7c50e59ac948",
+  "upper_bound": 32
+}

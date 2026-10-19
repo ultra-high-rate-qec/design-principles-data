@@ -1,0 +1,212 @@
+{
+  "evidence_kind": "Completed exhaustive-search records plus physical logical witnesses; not SAT/DRAT proof traces. Portable validation checks consistency and algebra, not an independent rerun of the exhaustive search.",
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256; each reference carries a summary with the fields the validator checks. Validation does not replay the searches.",
+  "exact_distance": 12,
+  "folded_exclusion": {
+    "path": "evidence/plain_j3l8_p47_g8_o00000/folded_exclusion.json",
+    "sha256": "3eb237ed8120cd157d01d902b4ac8bcbfa2022652da2fa09c0f064fdd1b7d8a5",
+    "summary": {
+      "complete": true,
+      "completed_root_actions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "completed_root_count": 6,
+      "elapsed_sec": 10.457594417,
+      "experimental_action_packing": true,
+      "experimental_family_capacity": true,
+      "experimental_type_budget": false,
+      "folded_k": 49,
+      "folded_n": 188,
+      "found": false,
+      "max_symbol_weight": 11,
+      "orbit_order": true,
+      "parent_distance": 12,
+      "parent_n": 376,
+      "root_action_end": 6,
+      "root_action_start": 0,
+      "schema": "folded-plain-symbol-frontier-distance-v1",
+      "search_mode": "frontier",
+      "stats": {
+        "branches": 2598487,
+        "count_prunes": 169,
+        "exact_packing_attempts": 291593,
+        "exact_packing_prunes": 157224,
+        "infeasible_prunes": 1198,
+        "kernel_circuits": 3,
+        "lower_prunes": 2349227,
+        "stabilizer_circuits": 3,
+        "states": 2598493,
+        "wrong_shell_circuits": 0
+      },
+      "target_parent_hamming_weight": -1,
+      "target_single": -1,
+      "target_symbol_weight": 11,
+      "target_y": -1,
+      "threads": 1,
+      "witness": null
+    }
+  },
+  "folded_witness": {
+    "parent_support": [
+      0,
+      5,
+      7,
+      19,
+      20,
+      22,
+      29,
+      66,
+      72,
+      323,
+      329,
+      374
+    ],
+    "x": [
+      0,
+      5,
+      7,
+      19,
+      20,
+      22,
+      29,
+      57,
+      62
+    ],
+    "z": [
+      48,
+      80,
+      177
+    ]
+  },
+  "lower_bound": 12,
+  "parent_cpm_sha256": "08d314b6cc62d113b45ccbe020d72bba7ab5f6a7d524bde208cff686c7ebb77e",
+  "parent_exclusion": {
+    "path": "evidence/plain_j3l8_p47_g8_o00000/parent_exclusion.json",
+    "sha256": "fbbfceb5359ed63716c8bbddcbd90142dadb4d12b3110de72c40b7cca529aee5",
+    "summary": {
+      "P": 47,
+      "base_columns": 8,
+      "complete": true,
+      "completed_roots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "effective_max_weight": 10,
+      "elapsed_sec": 0.115317,
+      "exact_packing_component_limit": 12,
+      "found": false,
+      "instance": "plain_j3l8_p47_g8_o00000",
+      "kernel_even_weight": true,
+      "lower_bound_policy": "greedy_plus_exact_component_packing",
+      "max_weight": 10,
+      "mode": "css",
+      "n": 376,
+      "ordered_root_stop": true,
+      "qc_root_reduction": true,
+      "requested_root_threads": 1,
+      "root_end": 8,
+      "root_start": 0,
+      "root_threads": 1,
+      "schema": "spectral-pair-partition-distance-v0.1",
+      "side": "X",
+      "speculative_roots": [],
+      "speculative_stats": {
+        "branches": 0,
+        "exact_packing_attempts": 0,
+        "exact_packing_prunes": 0,
+        "infeasible_prunes": 0,
+        "kernel_circuits": 0,
+        "lower_bound_prunes": 0,
+        "stabilizer_circuits": 0,
+        "states": 0,
+        "weight_prunes": 0
+      },
+      "stats": {
+        "branches": 74744,
+        "exact_packing_attempts": 10509,
+        "exact_packing_prunes": 3579,
+        "infeasible_prunes": 15,
+        "kernel_circuits": 17,
+        "lower_bound_prunes": 63455,
+        "stabilizer_circuits": 17,
+        "states": 74752,
+        "weight_prunes": 0
+      },
+      "witness": null
+    }
+  },
+  "parent_witness_support": [
+    0,
+    5,
+    7,
+    19,
+    20,
+    22,
+    29,
+    66,
+    72,
+    323,
+    329,
+    374
+  ],
+  "provenance": {
+    "path": "evidence/plain_j3l8_p47_g8_o00000/provenance.json",
+    "sha256": "eab458618828b9bdb4134d26de35b06ae430143fb20438d1202f803a81e2df4e",
+    "summary": {
+      "folded_source": {
+        "sha256": "3eb237ed8120cd157d01d902b4ac8bcbfa2022652da2fa09c0f064fdd1b7d8a5"
+      },
+      "generation": "v1",
+      "import_validation": "passed",
+      "input_parent_sha256": "08d314b6cc62d113b45ccbe020d72bba7ab5f6a7d524bde208cff686c7ebb77e",
+      "parent_source": {
+        "sha256": "fbbfceb5359ed63716c8bbddcbd90142dadb4d12b3110de72c40b7cca529aee5"
+      },
+      "result_sha256": "3eb237ed8120cd157d01d902b4ac8bcbfa2022652da2fa09c0f064fdd1b7d8a5",
+      "schema": "plain-folded-pp-import-provenance-v1",
+      "solver_flags": [
+        "--orbit-order",
+        "--action-packing",
+        "--family-capacity"
+      ],
+      "solver_input_hashes": {
+        "exact_packing_bound.hpp": "fab0a1e87c784baffc1d4502ed6b18226b180742a26c2af675ba40d80473ca33",
+        "fold_audit.json": "790833f9fe5b44d613cfad605e18b9bd88e7d680f025ee6372b8029bd755cee3",
+        "parent.cpm": "08d314b6cc62d113b45ccbe020d72bba7ab5f6a7d524bde208cff686c7ebb77e",
+        "selected_task.json": "1a209a30eb9a20a0848f50d95b6b2cff5c9c2ebbf5fb32d26ddf324681949bc5",
+        "solver.cpp": "9766452b90e9abc7c0df3a14e9d916f2ebd0b7600b43696468ee60ef901cf357",
+        "sparse_cpm_distance_core.hpp": "ec4f028a0828da862ca12e2ab716d2fa00abff36cc90df4cbe6ad1fa9d89f248",
+        "symmetry_audit.json": "4656e2f2ebf6e2b2493aeefcddb1ed84269811b944ea5cc97fc233b56ed90951"
+      },
+      "solver_source_sha256": "9766452b90e9abc7c0df3a14e9d916f2ebd0b7600b43696468ee60ef901cf357",
+      "source_manifest": {
+        "sha256": "05ee85138d1cde2ab23a0afc1b80ef1ef181d12f7653322921af7e2a2082e071"
+      },
+      "source_parent_registry": {
+        "sha256": "0609db91afb536ca697042e19a1c0ff082ad4f5bdb582ca1fc0c66ad50babeab"
+      },
+      "source_receipt": {
+        "sha256": "8772053995d40eb4a610a1e4423ccd777886ba7b5dd61bcc684b7915a49cf52f"
+      },
+      "task_id": "plain_j3l8_p47_g8_o00000",
+      "validator": {
+        "sha256": "a5f03ee873ed9732788ea53e679a6c1a2a829cae55a12ac7cccb23030d067f57"
+      }
+    }
+  },
+  "schema": "plain-folded-pp-distance-record-v1",
+  "status": "exact",
+  "task_id": "plain_j3l8_p47_g8_o00000",
+  "upper_bound": 12
+}

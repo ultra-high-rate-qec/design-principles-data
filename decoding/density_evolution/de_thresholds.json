@@ -1,0 +1,894 @@
+{
+  "bisection_tolerance": 0.0002,
+  "decoder": "sum-product BP density evolution",
+  "max_iterations": 180,
+  "population_size": 30000,
+  "profiles": {
+    "cpm-j3-l10": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.07365478515625,
+      "threshold_median": 0.07355224609375,
+      "threshold_min": 0.07344970703125
+    },
+    "cpm-j3-l12": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.05714599609375,
+      "threshold_median": 0.05704345703125,
+      "threshold_min": 0.05694091796875
+    },
+    "cpm-j3-l14": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.046174316406250006,
+      "threshold_median": 0.046174316406250006,
+      "threshold_min": 0.04607177734375001
+    },
+    "cpm-j3-l8": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.10072509765625001,
+      "threshold_median": 0.10072509765625001,
+      "threshold_min": 0.10072509765625001
+    },
+    "cpm-j4-l10": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.09928955078125001,
+      "threshold_median": 0.09928955078125001,
+      "threshold_min": 0.09918701171875002
+    },
+    "cpm-j4-l12": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.07816650390624999,
+      "threshold_median": 0.07806396484375,
+      "threshold_min": 0.07806396484375
+    },
+    "cpm-j4-l14": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.06401611328125001,
+      "threshold_median": 0.06401611328125001,
+      "threshold_min": 0.06401611328125001
+    },
+    "cpm-j4-l16": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.05406982421875,
+      "threshold_median": 0.05396728515625,
+      "threshold_min": 0.05396728515625
+    },
+    "cpm-j5-l12": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.09200927734375001,
+      "threshold_median": 0.09190673828125001,
+      "threshold_min": 0.09180419921875002
+    },
+    "cpm-j5-l14": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.07580810546875,
+      "threshold_median": 0.07570556640625001,
+      "threshold_min": 0.07570556640625001
+    },
+    "cpm-j5-l16": {
+      "family": "CPM-PP",
+      "replicates": 3,
+      "threshold_max": 0.06422119140625,
+      "threshold_median": 0.06422119140625,
+      "threshold_min": 0.06422119140625
+    },
+    "lp-r2-n3-w2": {
+      "family": "LP",
+      "replicates": 3,
+      "threshold_max": 0.11190185546875,
+      "threshold_median": 0.11179931640625002,
+      "threshold_min": 0.11169677734375001
+    },
+    "lp-r2-n3-w3": {
+      "family": "LP",
+      "replicates": 3,
+      "threshold_max": 0.08483154296875,
+      "threshold_median": 0.08483154296875,
+      "threshold_min": 0.08483154296875
+    },
+    "lp-r2-n4-w2": {
+      "family": "LP",
+      "replicates": 3,
+      "threshold_max": 0.09334228515625001,
+      "threshold_median": 0.09323974609375002,
+      "threshold_min": 0.09323974609375002
+    },
+    "lp-r3-n6-w1": {
+      "family": "LP",
+      "replicates": 3,
+      "threshold_max": 0.10892822265625,
+      "threshold_median": 0.10882568359375,
+      "threshold_min": 0.10872314453125001
+    }
+  },
+  "replicate_results": [
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l10",
+      "replicate": 0,
+      "seed": 821701000,
+      "threshold_lower": 0.073603515625,
+      "threshold_midpoint": 0.07365478515625,
+      "threshold_upper": 0.0737060546875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l10",
+      "replicate": 1,
+      "seed": 821701001,
+      "threshold_lower": 0.0733984375,
+      "threshold_midpoint": 0.07344970703125,
+      "threshold_upper": 0.0735009765625,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l10",
+      "replicate": 2,
+      "seed": 821701002,
+      "threshold_lower": 0.0735009765625,
+      "threshold_midpoint": 0.07355224609375,
+      "threshold_upper": 0.073603515625,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l12",
+      "replicate": 0,
+      "seed": 821702000,
+      "threshold_lower": 0.056889648437499996,
+      "threshold_midpoint": 0.05694091796875,
+      "threshold_upper": 0.0569921875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l12",
+      "replicate": 1,
+      "seed": 821702001,
+      "threshold_lower": 0.0569921875,
+      "threshold_midpoint": 0.05704345703125,
+      "threshold_upper": 0.0570947265625,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l12",
+      "replicate": 2,
+      "seed": 821702002,
+      "threshold_lower": 0.0570947265625,
+      "threshold_midpoint": 0.05714599609375,
+      "threshold_upper": 0.057197265625,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l14",
+      "replicate": 0,
+      "seed": 821703000,
+      "threshold_lower": 0.046123046875000004,
+      "threshold_midpoint": 0.046174316406250006,
+      "threshold_upper": 0.04622558593750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l14",
+      "replicate": 1,
+      "seed": 821703001,
+      "threshold_lower": 0.046123046875000004,
+      "threshold_midpoint": 0.046174316406250006,
+      "threshold_upper": 0.04622558593750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l14",
+      "replicate": 2,
+      "seed": 821703002,
+      "threshold_lower": 0.04602050781250001,
+      "threshold_midpoint": 0.04607177734375001,
+      "threshold_upper": 0.046123046875000004,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        8
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l8",
+      "replicate": 0,
+      "seed": 821700000,
+      "threshold_lower": 0.100673828125,
+      "threshold_midpoint": 0.10072509765625001,
+      "threshold_upper": 0.10077636718750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        8
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l8",
+      "replicate": 1,
+      "seed": 821700001,
+      "threshold_lower": 0.100673828125,
+      "threshold_midpoint": 0.10072509765625001,
+      "threshold_upper": 0.10077636718750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        8
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j3-l8",
+      "replicate": 2,
+      "seed": 821700002,
+      "threshold_lower": 0.100673828125,
+      "threshold_midpoint": 0.10072509765625001,
+      "threshold_upper": 0.10077636718750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l10",
+      "replicate": 0,
+      "seed": 821704000,
+      "threshold_lower": 0.09923828125000002,
+      "threshold_midpoint": 0.09928955078125001,
+      "threshold_upper": 0.09934082031250002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l10",
+      "replicate": 1,
+      "seed": 821704001,
+      "threshold_lower": 0.09923828125000002,
+      "threshold_midpoint": 0.09928955078125001,
+      "threshold_upper": 0.09934082031250002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        10
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l10",
+      "replicate": 2,
+      "seed": 821704002,
+      "threshold_lower": 0.09913574218750001,
+      "threshold_midpoint": 0.09918701171875002,
+      "threshold_upper": 0.09923828125000002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l12",
+      "replicate": 0,
+      "seed": 821705000,
+      "threshold_lower": 0.078115234375,
+      "threshold_midpoint": 0.07816650390624999,
+      "threshold_upper": 0.0782177734375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l12",
+      "replicate": 1,
+      "seed": 821705001,
+      "threshold_lower": 0.07801269531249999,
+      "threshold_midpoint": 0.07806396484375,
+      "threshold_upper": 0.078115234375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l12",
+      "replicate": 2,
+      "seed": 821705002,
+      "threshold_lower": 0.07801269531249999,
+      "threshold_midpoint": 0.07806396484375,
+      "threshold_upper": 0.078115234375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l14",
+      "replicate": 0,
+      "seed": 821706000,
+      "threshold_lower": 0.06396484375,
+      "threshold_midpoint": 0.06401611328125001,
+      "threshold_upper": 0.0640673828125,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l14",
+      "replicate": 1,
+      "seed": 821706001,
+      "threshold_lower": 0.06396484375,
+      "threshold_midpoint": 0.06401611328125001,
+      "threshold_upper": 0.0640673828125,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l14",
+      "replicate": 2,
+      "seed": 821706002,
+      "threshold_lower": 0.06396484375,
+      "threshold_midpoint": 0.06401611328125001,
+      "threshold_upper": 0.0640673828125,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l16",
+      "replicate": 0,
+      "seed": 821707000,
+      "threshold_lower": 0.053916015625,
+      "threshold_midpoint": 0.05396728515625,
+      "threshold_upper": 0.0540185546875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l16",
+      "replicate": 1,
+      "seed": 821707001,
+      "threshold_lower": 0.053916015625,
+      "threshold_midpoint": 0.05396728515625,
+      "threshold_upper": 0.0540185546875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        4,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j4-l16",
+      "replicate": 2,
+      "seed": 821707002,
+      "threshold_lower": 0.0540185546875,
+      "threshold_midpoint": 0.05406982421875,
+      "threshold_upper": 0.05412109375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l12",
+      "replicate": 0,
+      "seed": 821708000,
+      "threshold_lower": 0.09195800781250002,
+      "threshold_midpoint": 0.09200927734375001,
+      "threshold_upper": 0.09206054687500001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l12",
+      "replicate": 1,
+      "seed": 821708001,
+      "threshold_lower": 0.09175292968750001,
+      "threshold_midpoint": 0.09180419921875002,
+      "threshold_upper": 0.09185546875000002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        12
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l12",
+      "replicate": 2,
+      "seed": 821708002,
+      "threshold_lower": 0.09185546875000002,
+      "threshold_midpoint": 0.09190673828125001,
+      "threshold_upper": 0.09195800781250002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l14",
+      "replicate": 0,
+      "seed": 821709000,
+      "threshold_lower": 0.075654296875,
+      "threshold_midpoint": 0.07570556640625001,
+      "threshold_upper": 0.0757568359375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l14",
+      "replicate": 1,
+      "seed": 821709001,
+      "threshold_lower": 0.075654296875,
+      "threshold_midpoint": 0.07570556640625001,
+      "threshold_upper": 0.0757568359375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        14
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l14",
+      "replicate": 2,
+      "seed": 821709002,
+      "threshold_lower": 0.0757568359375,
+      "threshold_midpoint": 0.07580810546875,
+      "threshold_upper": 0.075859375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l16",
+      "replicate": 0,
+      "seed": 821710000,
+      "threshold_lower": 0.06416992187500001,
+      "threshold_midpoint": 0.06422119140625,
+      "threshold_upper": 0.0642724609375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l16",
+      "replicate": 1,
+      "seed": 821710001,
+      "threshold_lower": 0.06416992187500001,
+      "threshold_midpoint": 0.06422119140625,
+      "threshold_upper": 0.0642724609375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "CPM-PP",
+      "max_iterations": 180,
+      "parameters": [
+        5,
+        16
+      ],
+      "population_size": 30000,
+      "profile": "cpm-j5-l16",
+      "replicate": 2,
+      "seed": 821710002,
+      "threshold_lower": 0.06416992187500001,
+      "threshold_midpoint": 0.06422119140625,
+      "threshold_upper": 0.0642724609375,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w2",
+      "replicate": 0,
+      "seed": 821711000,
+      "threshold_lower": 0.11164550781250002,
+      "threshold_midpoint": 0.11169677734375001,
+      "threshold_upper": 0.111748046875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w2",
+      "replicate": 1,
+      "seed": 821711001,
+      "threshold_lower": 0.111748046875,
+      "threshold_midpoint": 0.11179931640625002,
+      "threshold_upper": 0.11185058593750001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w2",
+      "replicate": 2,
+      "seed": 821711002,
+      "threshold_lower": 0.11185058593750001,
+      "threshold_midpoint": 0.11190185546875,
+      "threshold_upper": 0.11195312500000001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        3
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w3",
+      "replicate": 0,
+      "seed": 821712000,
+      "threshold_lower": 0.08478027343750001,
+      "threshold_midpoint": 0.08483154296875,
+      "threshold_upper": 0.08488281250000002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        3
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w3",
+      "replicate": 1,
+      "seed": 821712001,
+      "threshold_lower": 0.08478027343750001,
+      "threshold_midpoint": 0.08483154296875,
+      "threshold_upper": 0.08488281250000002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        3,
+        3
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n3-w3",
+      "replicate": 2,
+      "seed": 821712002,
+      "threshold_lower": 0.08478027343750001,
+      "threshold_midpoint": 0.08483154296875,
+      "threshold_upper": 0.08488281250000002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        4,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n4-w2",
+      "replicate": 0,
+      "seed": 821713000,
+      "threshold_lower": 0.09318847656250001,
+      "threshold_midpoint": 0.09323974609375002,
+      "threshold_upper": 0.09329101562500001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        4,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n4-w2",
+      "replicate": 1,
+      "seed": 821713001,
+      "threshold_lower": 0.09329101562500001,
+      "threshold_midpoint": 0.09334228515625001,
+      "threshold_upper": 0.09339355468750002,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        2,
+        4,
+        2
+      ],
+      "population_size": 30000,
+      "profile": "lp-r2-n4-w2",
+      "replicate": 2,
+      "seed": 821713002,
+      "threshold_lower": 0.09318847656250001,
+      "threshold_midpoint": 0.09323974609375002,
+      "threshold_upper": 0.09329101562500001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        6,
+        1
+      ],
+      "population_size": 30000,
+      "profile": "lp-r3-n6-w1",
+      "replicate": 0,
+      "seed": 821714000,
+      "threshold_lower": 0.1087744140625,
+      "threshold_midpoint": 0.10882568359375,
+      "threshold_upper": 0.10887695312500001,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        6,
+        1
+      ],
+      "population_size": 30000,
+      "profile": "lp-r3-n6-w1",
+      "replicate": 1,
+      "seed": 821714001,
+      "threshold_lower": 0.10887695312500001,
+      "threshold_midpoint": 0.10892822265625,
+      "threshold_upper": 0.1089794921875,
+      "tolerance": 0.0002
+    },
+    {
+      "evaluations": 10,
+      "family": "LP",
+      "max_iterations": 180,
+      "parameters": [
+        3,
+        6,
+        1
+      ],
+      "population_size": 30000,
+      "profile": "lp-r3-n6-w1",
+      "replicate": 2,
+      "seed": 821714002,
+      "threshold_lower": 0.108671875,
+      "threshold_midpoint": 0.10872314453125001,
+      "threshold_upper": 0.1087744140625,
+      "tolerance": 0.0002
+    }
+  ],
+  "schema": "fer-de-broad-profile-thresholds-v1",
+  "target_symbol_error": 1e-05
+}

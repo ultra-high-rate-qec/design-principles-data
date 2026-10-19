@@ -1,0 +1,85 @@
+{
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256. lower_summary carries the fields the validator checks; validation does not replay the searches.",
+  "exact_distance": 22,
+  "fold_upper_bound": 20,
+  "id": "reverse_j4l10_p40",
+  "lower_bound": 22,
+  "lower_evidence": {
+    "certificate": {
+      "path": "evidence/reverse_j4l10_p40/prior22.json",
+      "sha256": "3dc48f2d1e67425add6fcd41badb0d96d1b71fd6eaab4c970cbe83bebbfd2dd4"
+    },
+    "kind": "archived_prior22"
+  },
+  "lower_summary": {
+    "complete": true,
+    "completed_tasks": 286,
+    "covered_roots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "effective_max_weight": 20,
+    "expected_tasks": 286,
+    "found": false,
+    "kernel_even_weight": true,
+    "qc_root_reduction": true,
+    "searched_max_weight": 21
+  },
+  "parent_cpm_sha256": "1d24dc4885e849a1e9156638f0394abeac42aa3ecdf93eb9bbeb65467c31544b",
+  "provenance": {
+    "construction_pack": {
+      "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+    },
+    "parent_cpm_sha256": "1d24dc4885e849a1e9156638f0394abeac42aa3ecdf93eb9bbeb65467c31544b",
+    "source_prior": {
+      "file": "prior22.json, kept outside this repository",
+      "sha256": "3dc48f2d1e67425add6fcd41badb0d96d1b71fd6eaab4c970cbe83bebbfd2dd4"
+    }
+  },
+  "schema": "reverse-foldable-pp-parent-distance-v1",
+  "source_entry_id": "j4l10_p40",
+  "status": "exact",
+  "upper_bound": 22,
+  "upper_evidence": {
+    "certificate": {
+      "path": "evidence/reverse_j4l10_p40/exact22_witness.json",
+      "sha256": "81c2e7910c558dcf733d24b11d66c47803f333ff742fcba437641841a9e6eb50"
+    },
+    "kind": "checked_witness22"
+  },
+  "witness": {
+    "support": [
+      0,
+      16,
+      21,
+      22,
+      41,
+      61,
+      73,
+      86,
+      104,
+      123,
+      129,
+      132,
+      140,
+      150,
+      154,
+      157,
+      178,
+      273,
+      289,
+      296,
+      329,
+      332
+    ],
+    "weight": 22
+  }
+}

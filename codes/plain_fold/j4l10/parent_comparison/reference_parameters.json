@@ -1,0 +1,263 @@
+{
+  "records": [
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 7,
+        "k": 15,
+        "max_check_weight": 8,
+        "n": 52
+      },
+      "id": "j3l8_p13_00382",
+      "parent": {
+        "cpm_sha256": "03de98ec7bc2c7d2094d79a952407499cfc65f6a01e3be657bf8d4bb23c1f79e",
+        "exact_distance": 8,
+        "k": 30,
+        "n": 104
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 11,
+        "k": 33,
+        "max_check_weight": 8,
+        "n": 124
+      },
+      "id": "plain_j3l8_p31_g8_o00000",
+      "parent": {
+        "cpm_sha256": "22ce28ec2ae9849af7dd8c63d0ce5d2ef960884e2be795e837d35e806543bdb7",
+        "exact_distance": 12,
+        "k": 66,
+        "n": 248
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 12,
+        "k": 39,
+        "max_check_weight": 8,
+        "n": 148
+      },
+      "id": "plain_j3l8_p37_g8_o00000",
+      "parent": {
+        "cpm_sha256": "275492af15b49feda25fefe08382a983c2a703de48af4337a07d34a5f1dfdab4",
+        "exact_distance": 12,
+        "k": 78,
+        "n": 296
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 10,
+        "k": 43,
+        "max_check_weight": 8,
+        "n": 164
+      },
+      "id": "plain_j3l8_p41_g8_o00001",
+      "parent": {
+        "cpm_sha256": "c885c445e98c0155bd431342820ca5676969cec7f6851d8c68faf41276d45540",
+        "exact_distance": 12,
+        "k": 86,
+        "n": 328
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 12,
+        "k": 49,
+        "max_check_weight": 8,
+        "n": 188
+      },
+      "id": "plain_j3l8_p47_g8_o00000",
+      "parent": {
+        "cpm_sha256": "08d314b6cc62d113b45ccbe020d72bba7ab5f6a7d524bde208cff686c7ebb77e",
+        "exact_distance": 12,
+        "k": 98,
+        "n": 376
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 12,
+        "k": 55,
+        "max_check_weight": 8,
+        "n": 212
+      },
+      "id": "plain_j3l8_p53_g8_o00329",
+      "parent": {
+        "cpm_sha256": "531a224bce13665e29f68fa6cd62f48f99d8512d0bb5678e0867f4ddf9ef5675",
+        "exact_distance": 14,
+        "k": 110,
+        "n": 424
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 14,
+        "k": 61,
+        "max_check_weight": 8,
+        "n": 236
+      },
+      "id": "plain_j3l8_p59_g8_o00384",
+      "parent": {
+        "cpm_sha256": "06dba15dba31107dffcbe4e3cacff0ab79076e7b73a5d372c8f20255c6811900",
+        "exact_distance": 16,
+        "k": 122,
+        "n": 472
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 14,
+        "k": 69,
+        "max_check_weight": 8,
+        "n": 268
+      },
+      "id": "plain_j3l8_p67_g8_o00564",
+      "parent": {
+        "cpm_sha256": "72d05b55452831000a731611cee1dd74ad18152532a35eda977c22b638d78d8d",
+        "exact_distance": 16,
+        "k": 138,
+        "n": 536
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 14,
+        "k": 75,
+        "max_check_weight": 8,
+        "n": 292
+      },
+      "id": "plain_j3l8_p73_g8_o00949",
+      "parent": {
+        "cpm_sha256": "bc69c5379d26e7fc9d942f0c70e364c1eb20ca65d81987a7d0719a9b7e569636",
+        "exact_distance": 16,
+        "k": 150,
+        "n": 584
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 15,
+        "k": 81,
+        "max_check_weight": 8,
+        "n": 316
+      },
+      "id": "plain_j3l8_p79_g8_o01188",
+      "parent": {
+        "cpm_sha256": "0a9759108d38fae23aef01a56d3bbd12b1e08082722eec2ad6f26951060a64b4",
+        "exact_distance": 16,
+        "k": 162,
+        "n": 632
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 14,
+        "k": 85,
+        "max_check_weight": 8,
+        "n": 332
+      },
+      "id": "plain_j3l8_p83_g8_o01244",
+      "parent": {
+        "cpm_sha256": "bc430dfa6fd70d2ce1756126ef73c2cc0f43216705f021b9145aa64c552a8092",
+        "exact_distance": 16,
+        "k": 170,
+        "n": 664
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 14,
+        "k": 91,
+        "max_check_weight": 8,
+        "n": 356
+      },
+      "id": "plain_j3l8_p89_g8_o01589",
+      "parent": {
+        "cpm_sha256": "1ff9e8226123191bc9dce56cac476fda49ab4d441191ee4866624bfdb2a9b20f",
+        "exact_distance": 16,
+        "k": 182,
+        "n": 712
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 18,
+        "k": 99,
+        "max_check_weight": 8,
+        "n": 388
+      },
+      "id": "plain_j3l8_p97_g8_o04082",
+      "parent": {
+        "cpm_sha256": "7c89f193bf5d7e23b618fc7c7b768349de924ac2ec1904bd987168345050ed5e",
+        "exact_distance": 20,
+        "k": 198,
+        "n": 776
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 17,
+        "k": 105,
+        "max_check_weight": 8,
+        "n": 412
+      },
+      "id": "plain_j3l8_p103_g8_o13365",
+      "parent": {
+        "cpm_sha256": "8dbb743864dc9ab8bc3a24ae61f3aa800a316ebe81cfa9bd0cee4d89be847c43",
+        "exact_distance": 18,
+        "k": 210,
+        "n": 824
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 18,
+        "k": 111,
+        "max_check_weight": 8,
+        "n": 436
+      },
+      "id": "plain_j3l8_p109_g8_o07736",
+      "parent": {
+        "cpm_sha256": "06ec001376a93e7a91bbdd8939286c091346275a6854e8d6d22d6230212536c6",
+        "exact_distance": 18,
+        "k": 222,
+        "n": 872
+      }
+    },
+    {
+      "catalogue_ref": "../../catalogue.json",
+      "folded": {
+        "d": 18,
+        "k": 115,
+        "max_check_weight": 8,
+        "n": 452
+      },
+      "id": "plain_j3l8_p113_g8_o04829",
+      "parent": {
+        "cpm_sha256": "e918455786f55b2440a127467030cfa4ec41babdcfa084791a434a8b037677cb",
+        "exact_distance": 20,
+        "k": 230,
+        "n": 904
+      }
+    }
+  ],
+  "source": {
+    "sha256": "6b3ba705a0e4bee03f5c8eba2e7cb7cc7649943577c02f60f4cd7ddd225eacb5"
+  }
+}

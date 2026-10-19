@@ -1,0 +1,99 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "805b38a64bbaf11169d0b90377f916e5d7bc6ac74f515d663b0ee948cb1b5bb0"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "db8a69e3980b24d61548a6bcbee7f64f85cdaab29e06108312dcbe4e86a606c4"
+      },
+      {
+        "role": "provenance",
+        "sha256": "c236bc73c8f35e61f145cd16617cc7507c41fefd9e98878978ae02ad1c3ed2f7"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "39878d3ca2cee45a80889fe964fc605f1cc4c0d076ce07bdc8ffb0ac2cec5681"
+      }
+    ],
+    "fold_map_sha256": "a1b28934d6010151282f07e72f0f06a6be0f3f22b7fe657f7163cffbbaae40a3",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "7d535ab765eeb43f0a1ea4aeba072216d57a48a85be4e9acd21bac2b9730a24e",
+    "reported_bounds": {
+      "folded": [
+        9,
+        12
+      ],
+      "parent": [
+        12,
+        12
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": null,
+  "folded_witness": {
+    "parent_support": [
+      0,
+      15,
+      20,
+      41,
+      56,
+      61,
+      102,
+      111,
+      142,
+      149,
+      170,
+      189
+    ],
+    "x": [
+      0,
+      16,
+      29,
+      38,
+      41,
+      66,
+      82
+    ],
+    "z": [
+      1,
+      4,
+      40,
+      81,
+      97
+    ]
+  },
+  "lower_bound": 9,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 12,
+    "k": 50,
+    "lower_bound": 12,
+    "n": 220,
+    "status": "exact",
+    "upper_bound": 12
+  },
+  "parent_cpm_sha256": "7d535ab765eeb43f0a1ea4aeba072216d57a48a85be4e9acd21bac2b9730a24e",
+  "parent_witness_support": [
+    0,
+    15,
+    20,
+    41,
+    56,
+    61,
+    102,
+    111,
+    142,
+    149,
+    170,
+    189
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "bounded",
+  "task_id": "plain_v4_rows_p22_f2_arm15_c0",
+  "upper_bound": 12
+}

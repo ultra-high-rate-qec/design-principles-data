@@ -1,0 +1,33 @@
+{
+  "schema": "pp-cpm-construction-audit-v1",
+  "candidate_cpm_sha256": "20d50f8dd438c507ef7c25b66027bfac2839f4d28cbd56e07da1d3fd4671f699",
+  "construction_sha256": "79f945c89b754abfbdf480087a881175bf8fb86d895e82e2bd1a5689a3e78863",
+  "instance": "j3l8p22d10_s121472",
+  "J": 3,
+  "L": 8,
+  "P": 22,
+  "n": 176,
+  "M_cells": 9,
+  "pairs_per_cell": 4,
+  "pair_partition_cells_verified": 9,
+  "paired_difference_equations_verified": 36,
+  "candidate_cpm_matches_E_D": true,
+  "css_orthogonal": true,
+  "rank_Hx": 64,
+  "rank_Hz": 64,
+  "k": 48,
+  "Hx_row_weight_histogram": {
+    "8": 66
+  },
+  "Hz_row_weight_histogram": {
+    "8": 66
+  },
+  "Hx_column_weight_histogram": {
+    "3": 176
+  },
+  "Hz_column_weight_histogram": {
+    "3": 176
+  },
+  "issues": [],
+  "verified": true
+}

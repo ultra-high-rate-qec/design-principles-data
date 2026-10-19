@@ -1,0 +1,3 @@
+n,k,distance_status,physical_error_rate,rounds,shots,failures,block_logical_error_rate,per_round_rate,per_logical_qubit_per_round_rate,notes
+186,65,"d = 14",0.001,20,557503376,0,"<5.4e-9","<2.7e-10","<4.1e-12","95% rule-of-three upper bounds"
+95,22,"d = 11",0.001,20,372967424,10,"2.7e-8 (+2.2e-8/-1.4e-8)","1.3e-9 (+1.1e-9/-0.7e-9)",6.1e-11,"exact Poisson 95% intervals"

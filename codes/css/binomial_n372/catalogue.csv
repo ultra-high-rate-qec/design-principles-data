@@ -1,0 +1,3 @@
+n,k,distance,J,L,P,group,terms_per_cell,girth,row_weight,column_weight,all_ones_in_rowspace,family,destination
+372,128,18,2,6,62,Z_2 x Z_31,2,6,12,4,false,binomial_2x6,instances/ppbinom_n372_k128_a.json
+372,128,18,2,6,62,Z_2 x Z_31,2,6,12,4,true,binomial_2x6,instances/ppbinom_n372_k128_b.json

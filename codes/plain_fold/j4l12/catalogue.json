@@ -1,0 +1,129 @@
+{
+  "bounded_count": 3,
+  "codes": [
+    {
+      "J": 4,
+      "L": 12,
+      "P": 31,
+      "d": 15,
+      "definition": {
+        "path": "instances/plain412_original_p31.json",
+        "sha256": "ff3c7b8a6ce9660591bbdb6a9c9292905bd3ac61cd8c04bd778f06f1656502eb"
+      },
+      "distance_record": {
+        "path": "distance/plain412_original_p31.json",
+        "sha256": "511c21fe9cce50a2682875986dc5c28f7c03c28880ec9d5bf08c293445efb592"
+      },
+      "distance_status": "exact",
+      "evidence_level": "external_distance_audit_summary",
+      "k": 65,
+      "label": "Original P31 pilot",
+      "lower_bound": 15,
+      "max_check_weight": 12,
+      "n": 186,
+      "parent_cpm": {
+        "path": "parents/plain412_original_p31.cpm",
+        "sha256": "bedad4da7491ebbdc87991d93ca13d899950fb30a674fe82800aa3cc2c2076d4"
+      },
+      "selected": true,
+      "task_id": "plain412_original_p31",
+      "upper_bound": 15
+    },
+    {
+      "J": 4,
+      "L": 12,
+      "P": 41,
+      "d": null,
+      "definition": {
+        "path": "instances/plain412_six_060b7201d7_t61_p41_06.json",
+        "sha256": "f1e4b94ec5fcad8fa8c6ba01d9031bc83a53dc2dc1ba2645d73f213cbf518900"
+      },
+      "distance_record": {
+        "path": "distance/plain412_six_060b7201d7_t61_p41_06.json",
+        "sha256": "c33f9584a1d00f7c96eca3e21a946edd40fe23352b7447397ea5246fe22b9cac"
+      },
+      "distance_status": "bounded",
+      "evidence_level": "external_distance_audit_summary",
+      "k": 85,
+      "label": "Six-parameter P41, exact parent",
+      "lower_bound": 15,
+      "max_check_weight": 12,
+      "n": 246,
+      "parent_cpm": {
+        "path": "parents/plain412_six_060b7201d7_t61_p41_06.cpm",
+        "sha256": "d33f0d53c00214a56aaac20e58f285854bef9f41a7eb99831b4b9147f22d0df3"
+      },
+      "selected": true,
+      "task_id": "plain412_six_060b7201d7_t61_p41_06",
+      "upper_bound": 18
+    },
+    {
+      "J": 4,
+      "L": 12,
+      "P": 61,
+      "d": null,
+      "definition": {
+        "path": "instances/plain_j4l12_p31top_p61_s000.json",
+        "sha256": "a9fc0b44a4fd778f9bdacc576b013c3628963cbe5e18a90e57c6e577b1cdd85c"
+      },
+      "distance_record": {
+        "path": "distance/plain_j4l12_p31top_p61_s000.json",
+        "sha256": "e5bb87a94b3e5a5c8305732900914db5406610514701d34b97534a6b92929b4e"
+      },
+      "distance_status": "bounded",
+      "evidence_level": "external_distance_audit_summary",
+      "k": 125,
+      "label": "Original-voltage P61",
+      "lower_bound": 16,
+      "max_check_weight": 12,
+      "n": 366,
+      "parent_cpm": {
+        "path": "parents/plain_j4l12_p31top_p61_s000.cpm",
+        "sha256": "f968cdb70234a0c2ffcfa3864a32584c0ed1eb789a639fffa253b33874281f71"
+      },
+      "selected": true,
+      "task_id": "plain_j4l12_p31top_p61_s000",
+      "upper_bound": 24
+    },
+    {
+      "J": 4,
+      "L": 12,
+      "P": 83,
+      "d": null,
+      "definition": {
+        "path": "instances/plain_j4l12_p31top_p83_s000.json",
+        "sha256": "09641b0fa0ecc9addb320ad383627d0cdaf5fa3e0b3f6546d3d35862803e6ae6"
+      },
+      "distance_record": {
+        "path": "distance/plain_j4l12_p31top_p83_s000.json",
+        "sha256": "90dbdc4db2b926c3f4811852c245e545520f3507550060ea1bb839fb89a402af"
+      },
+      "distance_status": "bounded",
+      "evidence_level": "external_distance_audit_summary",
+      "k": 169,
+      "label": "Original-voltage P83",
+      "lower_bound": 17,
+      "max_check_weight": 12,
+      "n": 498,
+      "parent_cpm": {
+        "path": "parents/plain_j4l12_p31top_p83_s000.cpm",
+        "sha256": "d87002304d45152738d99a7517d4a4581f8350b4d500a6bbf1474f8ec66f0040"
+      },
+      "selected": true,
+      "task_id": "plain_j4l12_p31top_p83_s000",
+      "upper_bound": 24
+    }
+  ],
+  "evidence_level": "external_distance_audit_summary",
+  "exact_count": 1,
+  "family": {
+    "J": 4,
+    "L": 12
+  },
+  "parent_bounded_count": 1,
+  "parent_exact_count": 3,
+  "schema": "plain-folded-pp-j4l12-catalogue-v1",
+  "scope": "Four realizations, one per (n,k). Code definitions and compact results are shared; full distance evidence remains outside Git.",
+  "selected_count": 4,
+  "total_count": 4
+}

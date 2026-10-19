@@ -1,0 +1,960 @@
+{
+  "codes": [
+    {
+      "J": 4,
+      "L": 10,
+      "P": 12,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p12.json",
+        "sha256": "379defc7e5ed7e4fa37d316a2b8e9067a4dae490f13ddfde6e51427ca4438625"
+      },
+      "distance": {
+        "exact_distance": 6,
+        "lower_bound": 6,
+        "status": "exact",
+        "upper_bound": 6
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p12.json",
+        "sha256": "1fa4ceb8912a6f3f3d63e4fd0ea22b1e2360c50592eaff283d7533ed15a023c6"
+      },
+      "id": "reverse_j4l10_p12",
+      "k": 30,
+      "n": 120,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p12.cpm",
+        "sha256": "4c9f59bedc790950df7df90dc5e412937561c5520abba1600867a24d89807b9b"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 14,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p14.json",
+        "sha256": "be184b48a9dc8496d3c71807b9e5faf9497200cbb2e9dcd2edce2dfc00ba8c7b"
+      },
+      "distance": {
+        "exact_distance": 6,
+        "lower_bound": 6,
+        "status": "exact",
+        "upper_bound": 6
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p14.json",
+        "sha256": "d598c8ee1fa1e702f5649bde102fce36fb8f48a2ba9b84380e685cd455271483"
+      },
+      "id": "reverse_j4l10_p14",
+      "k": 34,
+      "n": 140,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p14.cpm",
+        "sha256": "0098af2fe786a17e6d5f8d6b9acb058978d2e91e723acea7ad1d4bc14ac4b5ce"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 16,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p16.json",
+        "sha256": "6080a5948080ec0d952981980c2ceda86b9fcd6ff4bf62b33c37e2762162e280"
+      },
+      "distance": {
+        "exact_distance": 8,
+        "lower_bound": 8,
+        "status": "exact",
+        "upper_bound": 8
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p16.json",
+        "sha256": "2f53605ca4b4427c0518e77e0ca6bfd790d48d395b1fee7b52e64048049b3537"
+      },
+      "id": "reverse_j4l10_p16",
+      "k": 38,
+      "n": 160,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p16.cpm",
+        "sha256": "17aafa2de85f6b1e44017b361c45301e5e0eef021f78807cd8741111e98c79d9"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 18,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p18.json",
+        "sha256": "ac51c51fcc3ad2565d9eda5cca1587979354182cbcc4d2aa7c4bbecf74e5445a"
+      },
+      "distance": {
+        "exact_distance": 12,
+        "lower_bound": 12,
+        "status": "exact",
+        "upper_bound": 12
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p18.json",
+        "sha256": "710c4fa00403076b2fc849ffd8ee7f5bd14cf0ce3a7c4d6fcdce3c3114adc485"
+      },
+      "id": "reverse_j4l10_p18",
+      "k": 42,
+      "n": 180,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p18.cpm",
+        "sha256": "ba8f4085eaeb3c7635b51d736498467a5695d66a156a280babfb0eb2cff7b146"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 20,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p20.json",
+        "sha256": "f25cc1612a9d7f8a2c39491a4c199ed8f6024888b868b08455c40190112a2260"
+      },
+      "distance": {
+        "exact_distance": 14,
+        "lower_bound": 14,
+        "status": "exact",
+        "upper_bound": 14
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p20.json",
+        "sha256": "f9e64aed1e95cd5794c20b49ad36d1ee714ec32355e5d65b12708978a7fb17a4"
+      },
+      "id": "reverse_j4l10_p20",
+      "k": 46,
+      "n": 200,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p20.cpm",
+        "sha256": "33561d1c4d70d2d17f586e819522bcc9e425274eef4ac85f036c0417879a6fca"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 22,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p22.json",
+        "sha256": "171ce64b528079720234a7aa65202606747827ac196e1f67a64eb3980c79c61d"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p22.json",
+        "sha256": "f28fa125439269c624f3d82120d8a6edb11edc661db8554c78baf10735c772d2"
+      },
+      "id": "reverse_j4l10_p22",
+      "k": 50,
+      "n": 220,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p22.cpm",
+        "sha256": "13e86d863bd94afa5b7cb755372210c4a4b6471e221455965320fca4ee9495cd"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 24,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p24.json",
+        "sha256": "c3f8eea92edd536d33c2cb4b2cf7fa929d5f49c5a0fabad25ffc44a7de46b29d"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p24.json",
+        "sha256": "03eede4493fa931ad7fba677bd664408d1bbb7d20aad51442d64f82b68fd3217"
+      },
+      "id": "reverse_j4l10_p24",
+      "k": 54,
+      "n": 240,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p24.cpm",
+        "sha256": "010b045d49a035a2272949dd330c0cd45278a7921ff59a17c89cfaf19ff47406"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 25,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p25.json",
+        "sha256": "dc375623cece0bd85c6b1c0485e55089c116ef7c1695f2d94ed5cb4ad5a3e750"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p25.json",
+        "sha256": "31716876ab162cea4a08670544d7043c2bfc078442c173d8379a6a53ef1f3e19"
+      },
+      "id": "reverse_j4l10_p25",
+      "k": 56,
+      "n": 250,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p25.cpm",
+        "sha256": "aae9159ac8bb78a843e2570b89859a542caaaa1a77ea8a4860908e9df766c12b"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 26,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p26.json",
+        "sha256": "f90c34f7bf7411d5425ac9994dded9df59f44f34dbcc58ad6042a3728aa2cd26"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p26.json",
+        "sha256": "64507b68519b492b4ebd7df688ab0bb566695798b5b4067c8391259ec1b8dad6"
+      },
+      "id": "reverse_j4l10_p26",
+      "k": 58,
+      "n": 260,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p26.cpm",
+        "sha256": "3b5c78cb324e7a9ff72c3f13f9327949173b0d04f8144a899ba20366e98c0886"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 27,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p27.json",
+        "sha256": "90b4e541a97a67d79c2c1150f069b01c04054b4471a10c0c34131529057c244b"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p27.json",
+        "sha256": "297a0295857733649b7a167fbbb51ed3b0b64b4c83eeedaccfae779b7350f692"
+      },
+      "id": "reverse_j4l10_p27",
+      "k": 60,
+      "n": 270,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p27.cpm",
+        "sha256": "17e8eb1752af72af06e65e51f24dfb27b93878ac6fa01a67c58d3db68b453410"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 28,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p28.json",
+        "sha256": "b0fe5873a8ab448388d166c3eaa0a1098223ee3a156408705139ad2c52135ee4"
+      },
+      "distance": {
+        "exact_distance": 16,
+        "lower_bound": 16,
+        "status": "exact",
+        "upper_bound": 16
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p28.json",
+        "sha256": "3fd4c079990ff136cea3e13227c7bfb6007796571a8e3a3a04af926194a3d7e3"
+      },
+      "id": "reverse_j4l10_p28",
+      "k": 62,
+      "n": 280,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p28.cpm",
+        "sha256": "f18980b7c56cea7f4805f6176a7e796c54588db84863a0e524241b902b9ec629"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 29,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p29.json",
+        "sha256": "1600a13c56fe786660e49f0ba1855abf77df58bbbe8c245396372545480c7af7"
+      },
+      "distance": {
+        "exact_distance": 18,
+        "lower_bound": 18,
+        "status": "exact",
+        "upper_bound": 18
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p29.json",
+        "sha256": "e77402180763e940519e7016c427a745aba23d39dd75aee0e3070bd4e9ba1d39"
+      },
+      "id": "reverse_j4l10_p29",
+      "k": 64,
+      "n": 290,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p29.cpm",
+        "sha256": "101614851cca057cb5c967758d1395132173e3a64fb2b884336243e9ca85d6aa"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 30,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p30.json",
+        "sha256": "754fe13416b5b8821db08a5b2c8195a95ab18eea8ef17b0fad3e04a8afbd513f"
+      },
+      "distance": {
+        "exact_distance": 18,
+        "lower_bound": 18,
+        "status": "exact",
+        "upper_bound": 18
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p30.json",
+        "sha256": "fa3dbdf66b9fa8023e620c996732f44749923d935d4f420fd696c7204939e3f4"
+      },
+      "id": "reverse_j4l10_p30",
+      "k": 66,
+      "n": 300,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p30.cpm",
+        "sha256": "1b761f9464ddfa382384200d7e7cc65f745ec89dcc2d7c8033c2ac7321a88d3b"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 31,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p31.json",
+        "sha256": "f0fa78625be1259dcb7e8adf1f952266a28e59d4d6140b5016d6c50effc362d0"
+      },
+      "distance": {
+        "exact_distance": 18,
+        "lower_bound": 18,
+        "status": "exact",
+        "upper_bound": 18
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p31.json",
+        "sha256": "f345d6efb808beeb24f94d54842b44abdfa7e0f9dbe68f4a89a3b3dce18b706c"
+      },
+      "id": "reverse_j4l10_p31",
+      "k": 68,
+      "n": 310,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p31.cpm",
+        "sha256": "7365cf3334a45739c2c05433356fae3daf6548b3e7ec0fcc809a768eb3159945"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 32,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p32.json",
+        "sha256": "77a9daf11c07ae16bee6278d434718cf4d7042210ac8fe00805ab26babd99c3d"
+      },
+      "distance": {
+        "exact_distance": 20,
+        "lower_bound": 20,
+        "status": "exact",
+        "upper_bound": 20
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p32.json",
+        "sha256": "86cd59f0a2277bcb00d677e2d2e0016bd059820a2752a3d4f7a501f9e1a71c0c"
+      },
+      "id": "reverse_j4l10_p32",
+      "k": 70,
+      "n": 320,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p32.cpm",
+        "sha256": "e94ddd434281140d0c86bda7dc5f4dcb158a0fbd0af81b6fd45cb1cca0e91de8"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 33,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p33.json",
+        "sha256": "656292f2dc853f9f030970c59ac73637d1893013cfa429268d29c443a286cda5"
+      },
+      "distance": {
+        "exact_distance": 20,
+        "lower_bound": 20,
+        "status": "exact",
+        "upper_bound": 20
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p33.json",
+        "sha256": "0410af1235efb7aa543808681bb8bd67dd20e8fdab8b794f8b4d1fa01937eab4"
+      },
+      "id": "reverse_j4l10_p33",
+      "k": 72,
+      "n": 330,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p33.cpm",
+        "sha256": "8189a9c603443ef482a680497a4607065e05c800a3dac8b465ce84b4341ba1cf"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 34,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p34.json",
+        "sha256": "33570370965bfe653b91525aa849fea3f0e6b5063637697fea097266d07257b5"
+      },
+      "distance": {
+        "exact_distance": 20,
+        "lower_bound": 20,
+        "status": "exact",
+        "upper_bound": 20
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p34.json",
+        "sha256": "e21f88de30040bcb4883d77d34a42f16f4790796d134f89c7f5fe026341804ce"
+      },
+      "id": "reverse_j4l10_p34",
+      "k": 74,
+      "n": 340,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p34.cpm",
+        "sha256": "9da9c18bd263bb4ad1faf150d8a2a35f2e790184897287bcb7b91a1a3c92b08b"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 35,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p35.json",
+        "sha256": "ecd5a1aec5d1da8b98e178549595f9d2f8bb9990a80854565d1a92bb667e30b9"
+      },
+      "distance": {
+        "exact_distance": 20,
+        "lower_bound": 20,
+        "status": "exact",
+        "upper_bound": 20
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p35.json",
+        "sha256": "74d5fca01c601ecebde158cdb9f62c1807727ed0e3ad80b3246d0303631458b7"
+      },
+      "id": "reverse_j4l10_p35",
+      "k": 76,
+      "n": 350,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p35.cpm",
+        "sha256": "69d14a828737de76bc4aa98def42bed8205a7830c6c5d3171f568e71e22c9baa"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 36,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p36.json",
+        "sha256": "253062cf9f00e3d3a0d8d998207ed1dcf5a19317570929087fa86865ab2b54c7"
+      },
+      "distance": {
+        "exact_distance": 18,
+        "lower_bound": 18,
+        "status": "exact",
+        "upper_bound": 18
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p36.json",
+        "sha256": "02fd654aa4235f04de19bba0b238fa12b5176dc2c72ef1cd378bb0abf38bb19d"
+      },
+      "id": "reverse_j4l10_p36",
+      "k": 78,
+      "n": 360,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p36.cpm",
+        "sha256": "dd6fa504b8164b0148c095b88e790623da702505214d4f674fcb09788c5b7b7f"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 37,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p37.json",
+        "sha256": "25697ad5a20408f8e2d49edd69ef0120aaca3a154aed99e3ca4380c8b6352101"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 22
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p37.json",
+        "sha256": "8fe31b8105ec144f84e8e51e47937c6e4facb41a53421dde38631e2341c005c4"
+      },
+      "id": "reverse_j4l10_p37",
+      "k": 80,
+      "n": 370,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p37.cpm",
+        "sha256": "413abcb134a88d8679c17199cd85fea62b228c2a4f5e3773a192362d195e0f07"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 38,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p38.json",
+        "sha256": "b071e35ce7a023d52f4144921b0d0a3d010a723ae6d57ef71179e6d29285b9b4"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 22
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p38.json",
+        "sha256": "2afc6b3375a25fe4baae067d75453c83a2ee0adb8459fd01edc08821c077c3c2"
+      },
+      "id": "reverse_j4l10_p38",
+      "k": 82,
+      "n": 380,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p38.cpm",
+        "sha256": "0070e0ab6fbc5fbf0901b2ba8f941007ad7beb91206d9d982b9b1ce238bc3c9f"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 39,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p39.json",
+        "sha256": "b70c6fc1e3361d582962acdfccee09813ea3bf7a58f45d361597f2f3e5058787"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 24
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p39.json",
+        "sha256": "ac88b8cab53a9402b647b5b3bda467f2147dcbc3464bc817f4ac1062e08f9c55"
+      },
+      "id": "reverse_j4l10_p39",
+      "k": 84,
+      "n": 390,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p39.cpm",
+        "sha256": "cb9eedecd7a6f71cda26d626a4bd02491819f7aee760da1dae0c73e306839f62"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 40,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p40.json",
+        "sha256": "8b8183fcdee4c0bad57651a0f162ae0f625d9e9b5f11fdf3f0155371011153e6"
+      },
+      "distance": {
+        "exact_distance": 22,
+        "lower_bound": 22,
+        "status": "exact",
+        "upper_bound": 22
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p40.json",
+        "sha256": "39e96ce2aef10ff61fb894e6a54ae21b4553e9d5576e7a7ddaa10a60471171b8"
+      },
+      "fold_distance": {
+        "exact_distance": 20,
+        "k": 43,
+        "lower_bound": 20,
+        "n": 200,
+        "status": "exact",
+        "upper_bound": 20
+      },
+      "fold_distance_record": {
+        "path": "folds/reverse_j4l10_p40.json",
+        "sha256": "0074b75e5bf74f9289e780bd65707b670a1a4d7f991197de0637ea475c06f0a2"
+      },
+      "id": "reverse_j4l10_p40",
+      "k": 86,
+      "n": 400,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p40.cpm",
+        "sha256": "1d24dc4885e849a1e9156638f0394abeac42aa3ecdf93eb9bbeb65467c31544b"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 41,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p41.json",
+        "sha256": "b68b91cacac641839010ea208430c5925348903278a84ba99d60e1af3a9591f4"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 22
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p41.json",
+        "sha256": "2769408f7896ea5e78c7c6d9530e3580635904d8e0117a8db835fc4200fecbef"
+      },
+      "id": "reverse_j4l10_p41",
+      "k": 88,
+      "n": 410,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p41.cpm",
+        "sha256": "a3759b813712824132aa83d85930f306261eb6865a33c35d31b2c594a385446a"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 43,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p43.json",
+        "sha256": "ac05ef08f8727e5ca45a70a741a11673e631e4c3c478059fd6b3f1c15a836e8a"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 24
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p43.json",
+        "sha256": "013a3bb19ca21a2ac5cbb599b1ccb4d6d56b369447051c4d30e6172f8f9943ed"
+      },
+      "id": "reverse_j4l10_p43",
+      "k": 92,
+      "n": 430,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p43.cpm",
+        "sha256": "29cdd44d9b973ade31087592928a1e92e9ce10f5376c22af8d56ffa97dff1d89"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 44,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p44.json",
+        "sha256": "1b5ef54e8c0580be0b42db3eeb9253409fbafa911965b70c834e2a2b39bd3110"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 24
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p44.json",
+        "sha256": "be3c69aa518c5e9fc78ec9030af9b9544851e4aebd7c8cc4c09333fb8716012a"
+      },
+      "id": "reverse_j4l10_p44",
+      "k": 94,
+      "n": 440,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p44.cpm",
+        "sha256": "f1def18e598ec663eab00cbea569d30d41a6480567ca0a07cf23cdc9ec825bd9"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 45,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p45.json",
+        "sha256": "97ed972fd23b3118d2e43bc651bc74b389e776c80940c88886f23f64ff0a2964"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 24
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p45.json",
+        "sha256": "29d932a93b0b5a6619f33722914d775039b0afb0378deca756342916164cd959"
+      },
+      "id": "reverse_j4l10_p45",
+      "k": 96,
+      "n": 450,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p45.cpm",
+        "sha256": "80535029e6879bf0ce95ce9ba87874a2deb3468bd57c8d343ac93575755bca84"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 46,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p46.json",
+        "sha256": "0ffdd7ee71d9aa10c1b1b73b22fb1c12952f35a2eef48d7dfcd211f126c03ab9"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 26
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p46.json",
+        "sha256": "96dd07330ca762a95db9d6a73ae6b05aa0b3c0f9f251371ef37e7f40703cdbc1"
+      },
+      "id": "reverse_j4l10_p46",
+      "k": 98,
+      "n": 460,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p46.cpm",
+        "sha256": "26e7999dcf285de6e28ecaa9a02cbd50043abf12d71859a45882f538bcbc96d1"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 47,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p47.json",
+        "sha256": "14128f50979d31268c29f93394fdb6d6181d9b86a0ab349059ce438bf0f72304"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 26
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p47.json",
+        "sha256": "34a7d9e89351736b17a8972e2917375c9c881209c75df52325ffac19e462f10e"
+      },
+      "id": "reverse_j4l10_p47",
+      "k": 100,
+      "n": 470,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p47.cpm",
+        "sha256": "dcad54ffadd2f2ea3708bf8f106d1dd0f26130d7efa9530385d71f1dc52664cd"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 49,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p49.json",
+        "sha256": "f398e9baebe26bf23ba3b04e8b086f687f5935d598be7e484ea6e361f64d62aa"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 26
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p49.json",
+        "sha256": "910cc6c223c8d542184992aa8011782c7bcdbff8210b5c34d58b8893b74ce310"
+      },
+      "id": "reverse_j4l10_p49",
+      "k": 104,
+      "n": 490,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p49.cpm",
+        "sha256": "a97cd2a1f452abf528e64164dd569e4cfb825b6eedd3f46796dfc2a909b654b5"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 61,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p61.json",
+        "sha256": "885e9d09671cb9be3a67d95e02970b8a02cdcce0cbacc08771e42b3c5844e4bd"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 28
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p61.json",
+        "sha256": "9488dc56cd3ed646677aefa749f06f262aa745428061670698c43571dabf2ad5"
+      },
+      "id": "reverse_j4l10_p61",
+      "k": 128,
+      "n": 610,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p61.cpm",
+        "sha256": "4a64d9951b1ff7b60495eb336d3d63d86cdf076cc5685073f7696c1db1e68e56"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 73,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p73.json",
+        "sha256": "de9e7de0cab30cb8201c48ab624762ab315cd4e74a0fd58b25c88e2fc10da257"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 38
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p73.json",
+        "sha256": "677c6bbc67c75060c85a2ff98ae07d828a98b326ada4a7050a1981ff20745f6d"
+      },
+      "id": "reverse_j4l10_p73",
+      "k": 152,
+      "n": 730,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p73.cpm",
+        "sha256": "caeff75d99dc48d4dae0ccf2a437a613a1b747711b06ac81188fbcef3dbdf477"
+      }
+    },
+    {
+      "J": 4,
+      "L": 10,
+      "P": 85,
+      "check_weight": 10,
+      "column_weight": 4,
+      "definition": {
+        "path": "instances/reverse_j4l10_p85.json",
+        "sha256": "1c513c2c1088b9af85aa3c5270a59199f0bc5c333713c1f532fa2cb86f375571"
+      },
+      "distance": {
+        "exact_distance": null,
+        "lower_bound": null,
+        "status": "upper_bound_only",
+        "upper_bound": 32
+      },
+      "distance_record": {
+        "path": "distance/reverse_j4l10_p85.json",
+        "sha256": "db1b12baa9937f667268eb2b83f60c18487d17d8d46829f54cc1736845d10ee8"
+      },
+      "id": "reverse_j4l10_p85",
+      "k": 176,
+      "n": 850,
+      "parent_cpm": {
+        "path": "parents/reverse_j4l10_p85.cpm",
+        "sha256": "d62b63a0c39dbd7779ff5912f2972d21c50460780de48b66c510ddfe6b2c1528"
+      }
+    }
+  ],
+  "counts": {
+    "bounded": 0,
+    "exact": 20,
+    "total": 33,
+    "upper_bound_only": 13
+  },
+  "family": {
+    "J": 4,
+    "L": 10
+  },
+  "object": "parent_css",
+  "schema": "reverse-foldable-pp-parent-catalogue-v1",
+  "scope": "All 33 reconstructible J4L10 parents of the retained reverse-fold table. These are parent codes, not halved-code distance claims. No inequivalence, exhaustive-construction, or global-optimality claim.",
+  "source_construction_pack": {
+    "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+  },
+  "upper_witness_campaign": {
+    "path": "evidence/cluster_witness_v3/summary.json",
+    "sha256": "fcec393c5b01b0789623bd46f83e7da2405e45d4b93db7243ca938846ceaea45"
+  }
+}

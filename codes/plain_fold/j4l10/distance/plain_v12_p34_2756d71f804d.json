@@ -1,0 +1,131 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "c71a0a5202f1ea1557b7f6ab05417d3860a9967a92e1472601ba232ee3c60027"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "198c831911054983f77a9e71bb0a4451c55636b5c65ea57e3ac5936e9f2f4175"
+      },
+      {
+        "role": "provenance",
+        "sha256": "45b4b8681e4140e7b997609a3bcbfa1cf4150869afb5b5ad9e3891cc046e7f29"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "ed20c511925a525aa7f8206186d6b131044e25961b54e8f5b7f9743a5152302f"
+      }
+    ],
+    "fold_map_sha256": "3b7e500aff19d2a6166677acbcb85f9b5e1d13dbe9b1c3710ca5ca8f7fd9c056",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "544e5756ce923d0d12d6d0c048525bfed484bf3f67151ddbe382f9a20cc0ba23",
+    "reported_bounds": {
+      "folded": [
+        16,
+        18
+      ],
+      "parent": [
+        20,
+        20
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": null,
+  "folded_witness": {
+    "parent_support": [
+      40,
+      43,
+      45,
+      69,
+      74,
+      91,
+      96,
+      98,
+      142,
+      146,
+      163,
+      167,
+      210,
+      213,
+      215,
+      239,
+      244,
+      261,
+      266,
+      268,
+      312,
+      316,
+      333,
+      337
+    ],
+    "x": [
+      32,
+      53,
+      63,
+      66,
+      67,
+      94,
+      96,
+      139,
+      148,
+      149,
+      166,
+      168
+    ],
+    "z": [
+      22,
+      23,
+      32,
+      37,
+      63,
+      94,
+      96,
+      118,
+      119,
+      129,
+      166,
+      168
+    ]
+  },
+  "lower_bound": 16,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 20,
+    "k": 74,
+    "lower_bound": 20,
+    "n": 340,
+    "status": "exact",
+    "upper_bound": 20
+  },
+  "parent_cpm_sha256": "544e5756ce923d0d12d6d0c048525bfed484bf3f67151ddbe382f9a20cc0ba23",
+  "parent_witness_support": [
+    9,
+    63,
+    69,
+    84,
+    86,
+    144,
+    166,
+    183,
+    207,
+    220,
+    221,
+    223,
+    227,
+    260,
+    261,
+    262,
+    266,
+    282,
+    306,
+    323
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "bounded",
+  "task_id": "plain_v12_p34_2756d71f804d",
+  "upper_bound": 18
+}

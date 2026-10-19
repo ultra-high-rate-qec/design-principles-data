@@ -1,0 +1,472 @@
+{
+  "J": 4,
+  "L": 10,
+  "P": 78,
+  "Z_witness_rule": "Apply the physical involution to the X witness.",
+  "check_weight": 10,
+  "column_weight_per_css_sector": 4,
+  "comparison_to_saved_j3l8_folds": {
+    "dominators_at_verified_upper": [
+      "plain_j3l8_p97_g8_o04082"
+    ],
+    "minimum_distance_to_avoid_known_domination": 19
+  },
+  "comparison_to_saved_j3l8_parents": {
+    "dominators_at_verified_upper": [
+      "plain_j3l8_p97_g8_o04082"
+    ]
+  },
+  "cpm": {
+    "path": "parents/plain_v5_p78_c1.cpm",
+    "sha256": "146a80ac558b5505c5be66edb922a77d49a877d154e4a382fd78c92b0157b307"
+  },
+  "distance_status": "exact",
+  "equivalence_classification": "not_established",
+  "evidence_kind": "Archived exhaustive-search completion records plus physical logical witnesses; not formal SAT/DRAT certificates.",
+  "evidence_scope": "The exclusion outputs under evidence/ are external and identified by sha256; each reference carries the fields the validator checks. Validation does not replay the searches.",
+  "family_distance_optimality": "not_established",
+  "id": "plain_v5_p78_c1",
+  "involution_metadata": {
+    "path": "parents/plain_v5_p78_c1_audit.json",
+    "sha256": "8095d77d385769f8bfefc26e14f6c7cf44e75f83ccb0a8cc93bb39c0988abc29"
+  },
+  "k": 162,
+  "kernel_even_weight_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "lower_bound": 20,
+  "lower_exclusion_records": [
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r0-1.json",
+      "sha256": "fda4afd5f18e4a9b090d28dbbae9e30851726ce13618825b0f6708db65bd2084",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          0
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 1,
+        "root_start": 0,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r1-2.json",
+      "sha256": "90d796c146a4323132b66024516ae9c5bc8cb71bfee9a7b6420d410256baa26a",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          1
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 2,
+        "root_start": 1,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r2-3.json",
+      "sha256": "9405bf3fd539ac555bac284cffa0ca31df778c81270475ca4efe7221b4cfe44b",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          2
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 3,
+        "root_start": 2,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r3-4.json",
+      "sha256": "dcd49bf66280adf7f5290bd627a3dff4367dc5e8091af9790bf0a62242a36758",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          3
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 4,
+        "root_start": 3,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r4-5.json",
+      "sha256": "0395e224761e4692f4f5b316f2cb1dac3a79e8c6f35b290c3ca26b1f39b15b01",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          4
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 5,
+        "root_start": 4,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r5-6.json",
+      "sha256": "f55a424f28a4850a12e139a233a090d28334bdcd12aa978fddef85fdfb329ab7",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          5
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 6,
+        "root_start": 5,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r6-7.json",
+      "sha256": "93bb4b04dfdf5b452d57d2be139052e23ae778b0d133e1d939160a7e9283b60d",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          6
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 7,
+        "root_start": 6,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r7-8.json",
+      "sha256": "d03604f23247a55a5d5adf0984aad4d34ef3f3f249823d9fe278d2b670e152f2",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          7
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 8,
+        "root_start": 7,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r8-9.json",
+      "sha256": "629b561bba5e6add39a2efdbfcc1a13d285cffc3256a5e0c898a455ce975a441",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          8
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 9,
+        "root_start": 8,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    },
+    {
+      "path": "evidence/plain_v5_p78_c1/lower_w19_r9-10.json",
+      "sha256": "90cbcd9e779ffe9cd640c716ee77cc9e81018d59b8b31edecf1cd4ca433ccb8f",
+      "summary": {
+        "P": 78,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          9
+        ],
+        "effective_max_weight": 18,
+        "found": false,
+        "instance": "plain_v5_p78_c1",
+        "kernel_even_weight": true,
+        "max_weight": 19,
+        "mode": "css",
+        "n": 780,
+        "qc_root_reduction": true,
+        "root_end": 10,
+        "root_start": 9,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    }
+  ],
+  "mixed_multiplicity_profile": {
+    "(2, 2, 2, 2, 2)": 15,
+    "(2, 4, 4)": 1
+  },
+  "n": 780,
+  "parent_X_witness_support": [
+    1,
+    20,
+    115,
+    129,
+    193,
+    197,
+    224,
+    228,
+    292,
+    306,
+    391,
+    410,
+    505,
+    519,
+    583,
+    587,
+    614,
+    618,
+    682,
+    696
+  ],
+  "plain_fold": {
+    "distance_status": "no_exact_folded_claim_in_this_parent_archive",
+    "k": 81,
+    "lower_bound_from_parent": 10,
+    "n": 390,
+    "supplied_check_weight": 10,
+    "upper_bound": 18,
+    "upper_witness_parent_support": [
+      1,
+      20,
+      115,
+      129,
+      193,
+      197,
+      224,
+      228,
+      292,
+      306,
+      391,
+      410,
+      505,
+      519,
+      583,
+      587,
+      614,
+      618,
+      682,
+      696
+    ]
+  },
+  "provenance": {
+    "input": {
+      "sha256": "146a80ac558b5505c5be66edb922a77d49a877d154e4a382fd78c92b0157b307"
+    },
+    "lower_exclusions": [
+      {
+        "sha256": "fda4afd5f18e4a9b090d28dbbae9e30851726ce13618825b0f6708db65bd2084"
+      },
+      {
+        "sha256": "90d796c146a4323132b66024516ae9c5bc8cb71bfee9a7b6420d410256baa26a"
+      },
+      {
+        "sha256": "9405bf3fd539ac555bac284cffa0ca31df778c81270475ca4efe7221b4cfe44b"
+      },
+      {
+        "sha256": "dcd49bf66280adf7f5290bd627a3dff4367dc5e8091af9790bf0a62242a36758"
+      },
+      {
+        "sha256": "0395e224761e4692f4f5b316f2cb1dac3a79e8c6f35b290c3ca26b1f39b15b01"
+      },
+      {
+        "sha256": "f55a424f28a4850a12e139a233a090d28334bdcd12aa978fddef85fdfb329ab7"
+      },
+      {
+        "sha256": "93bb4b04dfdf5b452d57d2be139052e23ae778b0d133e1d939160a7e9283b60d"
+      },
+      {
+        "sha256": "d03604f23247a55a5d5adf0984aad4d34ef3f3f249823d9fe278d2b670e152f2"
+      },
+      {
+        "sha256": "629b561bba5e6add39a2efdbfcc1a13d285cffc3256a5e0c898a455ce975a441"
+      },
+      {
+        "sha256": "90cbcd9e779ffe9cd640c716ee77cc9e81018d59b8b31edecf1cd4ca433ccb8f"
+      }
+    ],
+    "metadata": {
+      "sha256": "f76b21bb8dad53d8bb908d5aad85d62688214ff9e751c2750ca038c9bb4f6a1b"
+    },
+    "upper_source": {
+      "sha256": "5cca3be5dc8938e097c44b8cee52b91cfdf2ee4ebd03f4f2701b8da7dbff2456"
+    }
+  },
+  "role": "selected_scaling",
+  "same_side_four_cycles": false,
+  "schema": "plain-j4l10-parent-record-v1",
+  "unfinished_next_cutoff": null,
+  "upper_bound": 20
+}

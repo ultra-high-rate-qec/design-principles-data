@@ -1,0 +1,115 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "7ad972f6b013887a73848738c97384bec78334256514cb25b7587e78576062a6"
+      },
+      {
+        "role": "folded_audit_report",
+        "sha256": "bfdba824fc6f7afbcb235c2f1024f974252aff65ae0af50d5068e6e8240a453e"
+      }
+    ],
+    "fold_map_sha256": "bc70c92825f8b09dcb6bec99dc5e54e0a89db880b39ce2ced3424466f80729ab",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "d33f0d53c00214a56aaac20e58f285854bef9f41a7eb99831b4b9147f22d0df3",
+    "reported_bounds": {
+      "folded": [
+        15,
+        18
+      ],
+      "parent": [
+        20,
+        20
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": null,
+  "folded_witness": {
+    "parent_support": [
+      13,
+      162,
+      198,
+      207,
+      219,
+      232,
+      241,
+      248,
+      249,
+      256,
+      261,
+      272,
+      277,
+      412,
+      436,
+      440,
+      464,
+      465,
+      469,
+      477
+    ],
+    "x": [
+      7,
+      105,
+      111,
+      118,
+      121,
+      130,
+      139,
+      208,
+      220,
+      235
+    ],
+    "z": [
+      4,
+      7,
+      13,
+      88,
+      99,
+      100,
+      115,
+      117,
+      121,
+      238
+    ]
+  },
+  "lower_bound": 15,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 20,
+    "k": 170,
+    "lower_bound": 20,
+    "n": 492,
+    "status": "exact",
+    "upper_bound": 20
+  },
+  "parent_cpm_sha256": "d33f0d53c00214a56aaac20e58f285854bef9f41a7eb99831b4b9147f22d0df3",
+  "parent_witness_support": [
+    13,
+    162,
+    198,
+    207,
+    219,
+    232,
+    241,
+    248,
+    249,
+    256,
+    261,
+    272,
+    277,
+    412,
+    436,
+    440,
+    464,
+    465,
+    469,
+    477
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "bounded",
+  "task_id": "plain412_six_060b7201d7_t61_p41_06",
+  "upper_bound": 18
+}

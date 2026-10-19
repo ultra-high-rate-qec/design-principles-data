@@ -1,0 +1,73 @@
+N,k,d,J,L,P,girth,construction,source_set,R_des,delta_JL,N_delta_JL
+16,8,2,3,8,2,4,CPM-PP,girth-4 graph-only set,0.250,0.00811771,0.12988336
+40,14,4,3,8,5,4,CPM-PP,girth-4 graph-only set,0.250,0.00811771,0.32470840
+88,26,6,3,8,11,4,CPM-PP,girth-4 graph-only set,0.250,0.00811771,0.71435848
+104,30,8,3,8,13,4,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.250,0.00811771,0.84424184
+176,48,10,3,8,22,6,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.250,0.00811771,1.42871696
+232,62,12,3,8,29,6,CPM-PP,verified catalogue,0.250,0.00811771,1.88330872
+360,94,14,3,8,45,6,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.250,0.00811771,2.92237560
+472,122,16,3,8,59,8,CPM-PP,verified catalogue,0.250,0.00811771,3.83155912
+584,150,18,3,8,73,8,CPM-PP,verified catalogue,0.250,0.00811771,4.74074264
+776,198,20,3,8,97,8,CPM-PP,exact plain-fold parent certificate,0.250,0.00811771,6.29934296
+1336,338,22,3,8,167,8,CPM-PP,verified catalogue,0.250,0.00811771,10.84526056
+1784,450,24,3,8,223,8,CPM-PP,verified catalogue,0.250,0.00811771,14.48199464
+20,12,2,3,10,2,4,CPM-PP,girth-4 graph-only set,0.400,0.00378517,0.07570340
+50,24,4,3,10,5,4,CPM-PP,girth-4 graph-only set,0.400,0.00378517,0.18925850
+110,48,6,3,10,11,4,CPM-PP,girth-4 graph-only set,0.400,0.00378517,0.41636870
+230,96,8,3,10,23,4,CPM-PP,girth-4 graph-only set,0.400,0.00378517,0.87058910
+470,192,12,3,10,47,6,CPM-PP,verified catalogue,0.400,0.00378517,1.77902990
+710,288,14,3,10,71,6,CPM-PP,verified catalogue,0.400,0.00378517,2.68747070
+970,392,16,3,10,97,6,CPM-PP,verified catalogue,0.400,0.00378517,3.67161490
+1390,560,18,3,10,139,6,CPM-PP,verified catalogue,0.400,0.00378517,5.26138630
+1630,656,20,3,10,163,8,CPM-PP,verified catalogue,0.400,0.00378517,6.16982710
+2110,848,22,3,10,211,6,CPM-PP,verified catalogue,0.400,0.00378517,7.98670870
+2230,896,24,3,10,223,8,CPM-PP,verified catalogue,0.400,0.00378517,8.44092910
+24,16,2,3,12,2,4,CPM-PP,girth-4 graph-only set,0.500,0.00206334,0.04952016
+84,46,4,3,12,7,4,CPM-PP,girth-4 graph-only set,0.500,0.00206334,0.17332056
+228,118,6,3,12,19,4,CPM-PP,girth-4 graph-only set,0.500,0.00206334,0.47044152
+444,226,8,3,12,37,4,CPM-PP,girth-4 graph-only set,0.500,0.00206334,0.91612296
+804,406,10,3,12,67,4,CPM-PP,girth-4 graph-only set,0.500,0.00206334,1.65892536
+1356,682,14,3,12,113,6,CPM-PP,verified catalogue,0.500,0.00206334,2.79788904
+2004,1006,16,3,12,167,6,CPM-PP,verified catalogue,0.500,0.00206334,4.13493336
+2676,1342,18,3,12,223,6,CPM-PP,verified catalogue,0.500,0.00206334,5.52149784
+28,20,2,3,14,2,4,CPM-PP,girth-4 graph-only set,0.571,0.00124652,0.03490256
+70,44,4,3,14,5,4,CPM-PP,girth-4 graph-only set,0.571,0.00124652,0.08725640
+322,188,6,3,14,23,4,CPM-PP,girth-4 graph-only set,0.571,0.00124652,0.40137944
+518,300,8,3,14,37,4,CPM-PP,girth-4 graph-only set,0.571,0.00124652,0.64569736
+938,540,10,3,14,67,4,CPM-PP,girth-4 graph-only set,0.571,0.00124652,1.16923576
+1414,812,12,3,14,101,6,CPM-PP,verified catalogue,0.571,0.00124652,1.76257928
+3122,1788,16,3,14,223,6,CPM-PP,verified catalogue,0.571,0.00124652,3.89163544
+110,28,10,4,10,11,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,4.06395440
+180,42,12,4,10,18,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,6.65010720
+200,46,14,4,10,20,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,7.38900800
+220,50,16,4,10,22,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,8.12790880
+290,64,18,4,10,29,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,10.71406160
+320,70,20,4,10,32,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,11.82241280
+370,80,22,4,10,37,6,CPM-PP,independently verified exact supplement,0.200,0.03694504,13.66966480
+24,14,2,4,12,2,4,CPM-PP,girth-4 graph-only set,0.333,0.02431862,0.58364688
+60,26,4,4,12,5,4,CPM-PP,girth-4 graph-only set,0.333,0.02431862,1.45911720
+84,34,6,4,12,7,4,CPM-PP,girth-4 graph-only set,0.333,0.02431862,2.04276408
+132,50,8,4,12,11,4,CPM-PP,girth-4 graph-only set,0.333,0.02431862,3.21005784
+204,74,10,4,12,17,4,CPM-PP,girth-4 graph-only set,0.333,0.02431862,4.96099848
+276,98,14,4,12,23,6,CPM-PP,verified catalogue,0.333,0.02431862,6.71193912
+372,130,18,4,12,31,6,CPM-PP,exact monomial n372 certificate,0.333,0.02431862,9.04652664
+492,170,20,4,12,41,6,CPM-PP,verified catalogue,0.333,0.02431862,11.96476104
+708,242,22,4,12,59,6,CPM-PP,verified catalogue,0.333,0.02431862,17.21758296
+28,18,2,4,14,2,4,CPM-PP,girth-4 graph-only set,0.429,0.01720717,0.48180076
+70,36,4,4,14,5,4,CPM-PP,girth-4 graph-only set,0.429,0.01720717,1.20450190
+98,48,6,4,14,7,4,CPM-PP,girth-4 graph-only set,0.429,0.01720717,1.68630266
+182,84,8,4,14,13,4,CPM-PP,girth-4 graph-only set,0.429,0.01720717,3.13170494
+238,108,10,4,14,17,4,CPM-PP,girth-4 graph-only set,0.429,0.01720717,4.09530646
+322,144,12,4,14,23,4,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.429,0.01720717,5.54070874
+406,180,14,4,14,29,4,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.429,0.01720717,6.98611102
+518,228,16,4,14,37,6,CPM-PP,verified catalogue,0.429,0.01720717,8.91331406
+574,252,18,4,14,41,6,CPM-PP,verified catalogue,0.429,0.01720717,9.87691558
+32,22,2,4,16,2,4,CPM-PP,girth-4 graph-only set,0.500,0.01281199,0.40998368
+80,46,4,4,16,5,4,CPM-PP,girth-4 graph-only set,0.500,0.01281199,1.02495920
+176,94,6,4,16,11,4,CPM-PP,girth-4 graph-only set,0.500,0.01281199,2.25491024
+208,110,8,4,16,13,4,CPM-PP,girth-4 graph-only set,0.500,0.01281199,2.66489392
+368,190,10,4,16,23,4,CPM-PP,girth-4 graph-only set,0.500,0.01281199,4.71481232
+560,286,12,4,16,35,4,CPM-PP / APM-PP frontier,verified catalogue,0.500,0.01281199,7.17471440
+592,302,14,4,16,37,4,CPM-PP,independently constructed exact CPM-PP frontier supplement,0.500,0.01281199,7.58469808
+848,430,18,4,16,53,6,CPM-PP,verified catalogue,0.500,0.01281199,10.86456752
+944,478,20,4,16,59,6,CPM-PP,verified catalogue,0.500,0.01281199,12.09451856

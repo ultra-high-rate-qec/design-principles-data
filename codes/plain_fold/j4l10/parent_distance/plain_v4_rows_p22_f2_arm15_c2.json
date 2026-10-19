@@ -1,0 +1,153 @@
+{
+  "J": 4,
+  "L": 10,
+  "P": 22,
+  "Z_witness_rule": "Apply the physical involution to the X witness.",
+  "check_weight": 10,
+  "column_weight_per_css_sector": 4,
+  "comparison_to_saved_j3l8_folds": {
+    "dominators_at_verified_upper": [],
+    "minimum_distance_to_avoid_known_domination": 1
+  },
+  "comparison_to_saved_j3l8_parents": {
+    "dominators_at_verified_upper": []
+  },
+  "cpm": {
+    "path": "parents/plain_v4_rows_p22_f2_arm15_c2.cpm",
+    "sha256": "3ded0719b4954fc3d0cc2b433f3de28e402d5ea0d04afb76392ddb950a3dfac3"
+  },
+  "distance_status": "exact",
+  "equivalence_classification": "not_established",
+  "evidence_kind": "Archived exhaustive-search completion records plus physical logical witnesses; not formal SAT/DRAT certificates.",
+  "evidence_scope": "The exclusion outputs under evidence/ are external and identified by sha256; each reference carries the fields the validator checks. Validation does not replay the searches.",
+  "family_distance_optimality": "not_established",
+  "id": "plain_v4_rows_p22_f2_arm15_c2",
+  "involution_metadata": {
+    "path": "parents/plain_v4_rows_p22_f2_arm15_c2_audit.json",
+    "sha256": "2397fe3ed006295caf4216d95d86af09d996b9d195b774435d87207201c23921"
+  },
+  "k": 50,
+  "kernel_even_weight_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "lower_bound": 12,
+  "lower_exclusion_records": [
+    {
+      "path": "evidence/plain_v4_rows_p22_f2_arm15_c2/lower_w11_r0-10.json",
+      "sha256": "d53983e1ba92be32a0c1e79c157f0f2cbab2dd268e793f65e35c4a588eb63ba0",
+      "summary": {
+        "P": 22,
+        "base_columns": 10,
+        "complete": true,
+        "completed_roots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "effective_max_weight": 10,
+        "found": false,
+        "instance": "plain_v4_rows_p22_f2_arm15_c2",
+        "kernel_even_weight": true,
+        "max_weight": 11,
+        "mode": "css",
+        "n": 220,
+        "qc_root_reduction": true,
+        "root_end": 10,
+        "root_start": 0,
+        "side": "X",
+        "speculative_roots": [],
+        "witness": null
+      }
+    }
+  ],
+  "mixed_multiplicity_profile": {
+    "(2, 2, 2, 2, 2)": 15,
+    "(2, 4, 4)": 1
+  },
+  "n": 220,
+  "parent_X_witness_support": [
+    0,
+    7,
+    21,
+    22,
+    47,
+    98,
+    102,
+    115,
+    138,
+    147,
+    155,
+    202
+  ],
+  "plain_fold": {
+    "distance_status": "no_exact_folded_claim_in_this_parent_archive",
+    "k": 25,
+    "lower_bound_from_parent": 6,
+    "n": 110,
+    "supplied_check_weight": 10,
+    "upper_bound": 12,
+    "upper_witness_parent_support": [
+      0,
+      7,
+      21,
+      22,
+      47,
+      98,
+      102,
+      115,
+      138,
+      147,
+      155,
+      202
+    ]
+  },
+  "provenance": {
+    "input": {
+      "sha256": "3ded0719b4954fc3d0cc2b433f3de28e402d5ea0d04afb76392ddb950a3dfac3"
+    },
+    "lower_exclusions": [
+      {
+        "sha256": "d53983e1ba92be32a0c1e79c157f0f2cbab2dd268e793f65e35c4a588eb63ba0"
+      }
+    ],
+    "metadata": {
+      "sha256": "2397fe3ed006295caf4216d95d86af09d996b9d195b774435d87207201c23921"
+    },
+    "upper_source": {
+      "sha256": "1573958d79d3c0c157758530a6cc33e08458aea348a75c09020fe2c78ae95dfd"
+    }
+  },
+  "role": "earlier_seed",
+  "same_side_four_cycles": false,
+  "schema": "plain-j4l10-parent-record-v1",
+  "unfinished_next_cutoff": null,
+  "upper_bound": 12
+}

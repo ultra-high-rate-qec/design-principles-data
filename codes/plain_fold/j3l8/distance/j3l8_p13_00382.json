@@ -1,0 +1,1689 @@
+{
+  "canary_certificate": {
+    "path": "evidence/j3l8_p13_00382/canary_certificate.json",
+    "sha256": "37f318951edadc89533fb06ba266dcbe9ec73fc9bf9c8cea397a1c77ccca0721",
+    "summary": {
+      "certificate_status": "valid_exact_canary",
+      "claim": {
+        "exact_distance": 7,
+        "folded_parameters": "[[52,15,7]]",
+        "global_exclusion_complete_through_symbol_weight": 6,
+        "root_actions_with_plain_translation": 12,
+        "root_actions_without_symmetry": 156,
+        "root_reduction_factor": 13,
+        "upper_bound_witness_weight": 7
+      },
+      "coverage_argument": "For any nonempty folded Pauli, minimize its least occupied root action over its C_13 translates. That least action is the minimum of its action orbit. The independently verified action-orbit minima are exactly 0,...,11. The shell engine enumerates every support-minimal kernel dependency whose least site and symbol equal its selected root. Translation preserves the normalizer kernel, stabilizer space, logical nontriviality, and Pauli symbol weight. Therefore exclusion on roots 0,...,11 is a global exclusion.",
+      "fail_closed_requirements": {
+        "all_reduced_runs_completed_every_transversal_root": true,
+        "independent_no_parent_floor_lower_run_passed": true,
+        "no_stop_enumeration_required_and_used": true,
+        "parent_assisted_run_matches_independent_run": true,
+        "parent_check_space_interchange_validated": true,
+        "physical_action_orbits_validated": true,
+        "plain_involution_commutes_with_translation": true,
+        "plain_involution_validated": true,
+        "reduced_weight7_translation_closure_matches_legacy_all_root_census": true,
+        "root_transversal_validated": true,
+        "translation_preserves_both_parent_check_spaces": true
+      },
+      "parent_distance_audit": {
+        "X_lower_complete_through_effective_weight": 6,
+        "Z_lower_complete_through_effective_weight": 6,
+        "all_checks_passed": true,
+        "distance": 8,
+        "even_X_kernel_certified": true,
+        "even_Z_kernel_certified": true
+      },
+      "provenance": {
+        "driver": {
+          "python": "3.9.6",
+          "sha256": "f111f0b62fb9468be91dc82d8bf818584739ef8bd7dc45a2aa195cc2493d196b"
+        },
+        "input": {
+          "sha256": "03de98ec7bc2c7d2094d79a952407499cfc65f6a01e3be657bf8d4bb23c1f79e"
+        },
+        "legacy_all_root_weight7": {
+          "sha256": "f7a90e87e69f8c389e9d6c82f70cbda2904a30dd7de8ff04baa53511a16f3ee9"
+        },
+        "parent_audit_index": {
+          "sha256": "74ea22985435db0094fc5330d9591b1be596a1a547cb9af4102ff931b1c1a10a"
+        },
+        "solver_binary": {
+          "sha256": "4e7f658ebe996fc2012e643db93f4a41db91ced6b2abca39fe42651608c23d7e"
+        },
+        "solver_source": {
+          "sha256": "566812fc429c1d35f0c58cdad095bcd5206195d696a600f0ca39617b7fec5316"
+        }
+      },
+      "runs": {
+        "w6_no_parent_floor": {
+          "completed_root_actions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "elapsed_sec": 0.076340125,
+          "found": false,
+          "max_symbol_weight": 6,
+          "parent_distance_argument": 1,
+          "parent_floor_role": "tautological_nonzero_floor; no parent-distance pruning",
+          "raw_interval_complete": true,
+          "raw_interval_exclusion_complete": true,
+          "sha256": "b155e60d83f3c9b623b33dd0be99dba1ab959e11b5bfeb22afeba2ff38d1bd99",
+          "states": 46564,
+          "witness_count": 0
+        },
+        "w6_parent_d8": {
+          "completed_root_actions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "elapsed_sec": 0.046925625,
+          "found": false,
+          "max_symbol_weight": 6,
+          "parent_distance_argument": 8,
+          "parent_floor_role": "certified parent d_X=8 pruning floor",
+          "raw_interval_complete": true,
+          "raw_interval_exclusion_complete": true,
+          "sha256": "765287a8de7821131718c384eef9baa3cb448706a0d0052c3f3b08a9dab92e06",
+          "states": 42433,
+          "witness_count": 0
+        },
+        "w7_no_parent_floor": {
+          "completed_root_actions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "elapsed_sec": 0.727524417,
+          "found": true,
+          "max_symbol_weight": 7,
+          "parent_distance_argument": 1,
+          "parent_floor_role": "tautological_nonzero_floor; no parent-distance pruning",
+          "raw_interval_complete": true,
+          "raw_interval_exclusion_complete": false,
+          "sha256": "06e9074d4c64c57b98276c43ae917b96e34f3afe9725dd9118312d38486ff68b",
+          "states": 364591,
+          "witness_count": 66
+        },
+        "w7_parent_d8": {
+          "completed_root_actions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "elapsed_sec": 0.480659,
+          "found": true,
+          "max_symbol_weight": 7,
+          "parent_distance_argument": 8,
+          "parent_floor_role": "certified parent d_X=8 pruning floor",
+          "raw_interval_complete": true,
+          "raw_interval_exclusion_complete": false,
+          "sha256": "56de78fb2c8083a8eca0945c75f1b69daba1551bfb28bbb2c6dca19530c8dfb1",
+          "states": 324332,
+          "witness_count": 66
+        }
+      },
+      "schema": "p13-plain-fold-symmetry-canary-certificate-v1",
+      "symmetry": {
+        "folded_code": {
+          "k": 15,
+          "n": 52,
+          "rank": 37
+        },
+        "parent_code": {
+          "css_orthogonal": true,
+          "k": 30,
+          "n": 104,
+          "name": "j3l8_p13_00382",
+          "rank_X": 37,
+          "rank_Z": 37,
+          "translation_preserves_X_check_space": true,
+          "translation_preserves_Z_check_space": true
+        },
+        "plain_involution": {
+          "commutes_with_translation": true,
+          "fixed_point_free": true,
+          "involutive": true,
+          "maps_parent_X_check_space_onto_Z_check_space": true,
+          "offset": [
+            11,
+            12,
+            1,
+            2,
+            12,
+            2,
+            11,
+            1
+          ],
+          "sigma": [
+            5,
+            7,
+            4,
+            6,
+            2,
+            0,
+            3,
+            1
+          ]
+        },
+        "translation": {
+          "action_orbit_count": 12,
+          "action_orbit_lengths": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13
+          ],
+          "action_orbit_minima": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "action_orbits": [
+            [
+              0,
+              16,
+              24,
+              37,
+              42,
+              54,
+              66,
+              78,
+              90,
+              102,
+              114,
+              126,
+              138
+            ],
+            [
+              1,
+              15,
+              25,
+              36,
+              43,
+              55,
+              67,
+              79,
+              91,
+              103,
+              115,
+              127,
+              139
+            ],
+            [
+              2,
+              17,
+              26,
+              38,
+              44,
+              56,
+              68,
+              80,
+              92,
+              104,
+              116,
+              128,
+              140
+            ],
+            [
+              3,
+              22,
+              27,
+              45,
+              57,
+              69,
+              81,
+              93,
+              105,
+              117,
+              129,
+              141,
+              150
+            ],
+            [
+              4,
+              21,
+              28,
+              46,
+              58,
+              70,
+              82,
+              94,
+              106,
+              118,
+              130,
+              142,
+              151
+            ],
+            [
+              5,
+              23,
+              29,
+              47,
+              59,
+              71,
+              83,
+              95,
+              107,
+              119,
+              131,
+              143,
+              152
+            ],
+            [
+              6,
+              13,
+              34,
+              49,
+              61,
+              73,
+              85,
+              97,
+              109,
+              121,
+              133,
+              145,
+              154
+            ],
+            [
+              7,
+              12,
+              33,
+              48,
+              60,
+              72,
+              84,
+              96,
+              108,
+              120,
+              132,
+              144,
+              153
+            ],
+            [
+              8,
+              14,
+              35,
+              50,
+              62,
+              74,
+              86,
+              98,
+              110,
+              122,
+              134,
+              146,
+              155
+            ],
+            [
+              9,
+              19,
+              30,
+              40,
+              52,
+              64,
+              76,
+              88,
+              100,
+              112,
+              124,
+              136,
+              148
+            ],
+            [
+              10,
+              18,
+              31,
+              39,
+              51,
+              63,
+              75,
+              87,
+              99,
+              111,
+              123,
+              135,
+              147
+            ],
+            [
+              11,
+              20,
+              32,
+              41,
+              53,
+              65,
+              77,
+              89,
+              101,
+              113,
+              125,
+              137,
+              149
+            ]
+          ],
+          "action_permutation": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            13,
+            12,
+            14,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            4,
+            3,
+            5,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            19,
+            18,
+            20,
+            48,
+            49,
+            50,
+            1,
+            0,
+            2,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            16,
+            15,
+            17,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            10,
+            9,
+            11,
+            22,
+            21,
+            23,
+            7,
+            6,
+            8
+          ],
+          "full_root_action_count": 156,
+          "order": 13,
+          "reduced_root_action_count": 12,
+          "root_action_transversal": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "root_reduction_factor": 13,
+          "site_orbit_count": 4,
+          "site_orbit_lengths": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "site_orbit_minima": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "site_permutation": [
+            8,
+            9,
+            4,
+            10,
+            11,
+            12,
+            13,
+            1,
+            14,
+            15,
+            6,
+            16,
+            0,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            5,
+            50,
+            51,
+            3,
+            7,
+            2
+          ]
+        }
+      },
+      "weight7_census_crosscheck": {
+        "legacy_all_root_words": 156,
+        "reduced_anchored_words": 66,
+        "sets_equal": true,
+        "translation_closure_words": 156,
+        "translation_orbit_count": 12,
+        "translation_orbit_size_distribution": {
+          "13": 12
+        }
+      }
+    }
+  },
+  "evidence_kind": "Completed exhaustive-search records plus physical logical witnesses; not SAT/DRAT proof traces. Absolute command provenance is normalized explicitly. Portable validation checks consistency and algebra, not an independent rerun of the exhaustive search.",
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256; each reference carries a summary with the fields the validator checks. Validation does not replay the searches.",
+  "evidence_variant": "p13_canary_v1",
+  "exact_distance": 7,
+  "folded_exclusion": {
+    "path": "evidence/j3l8_p13_00382/folded_exclusion.json",
+    "sha256": "72f5b31dd78270f797956acfbddb176343211e22437a4aa5f1a4799a5d7df873",
+    "summary": {
+      "all_witness_actions": [],
+      "complete": true,
+      "completed_root_actions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "completed_root_count": 12,
+      "elapsed_sec": 0.076340125,
+      "enumeration_complete": true,
+      "exclusion_complete": true,
+      "folded_k": 15,
+      "folded_n": 52,
+      "found": false,
+      "full_root_coverage": true,
+      "max_symbol_weight": 6,
+      "parent_distance": 1,
+      "parent_n": 104,
+      "root_action_end": 12,
+      "root_action_start": 0,
+      "schema": "folded-p13-symbol-frontier-distance-v2",
+      "search_mode": "frontier",
+      "stats": {
+        "branches": 46552,
+        "count_prunes": 2954,
+        "exact_packing_attempts": 9272,
+        "exact_packing_prunes": 5364,
+        "infeasible_prunes": 41,
+        "kernel_circuits": 0,
+        "lower_prunes": 39530,
+        "stabilizer_circuits": 0,
+        "states": 46564,
+        "wrong_shell_circuits": 0
+      },
+      "stop_on_witness": false,
+      "target_parent_hamming_weight": -1,
+      "target_single": -1,
+      "target_symbol_weight": 6,
+      "target_y": -1,
+      "threads": 4,
+      "witness": null
+    }
+  },
+  "folded_shell": {
+    "path": "evidence/j3l8_p13_00382/folded_shell.json",
+    "sha256": "91e63c88aedd5b62134315c08eb96f293dd58d57a443c781c737dc06738e826e",
+    "summary": {
+      "all_witness_actions": [
+        {
+          "actions": [
+            0,
+            21,
+            50,
+            63,
+            58,
+            85,
+            150
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            60,
+            53,
+            30,
+            150,
+            94,
+            81
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            69,
+            27,
+            89,
+            103,
+            66,
+            81
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            75,
+            49,
+            101,
+            61,
+            64,
+            108
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            41,
+            27,
+            3,
+            55,
+            141,
+            126
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            140,
+            30,
+            108,
+            121,
+            49,
+            142
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            0,
+            140,
+            36,
+            64,
+            45,
+            27,
+            142
+          ],
+          "root_action": 0
+        },
+        {
+          "actions": [
+            1,
+            34,
+            5,
+            91,
+            15,
+            94,
+            144
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            76,
+            57,
+            17,
+            45,
+            24,
+            151
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            96,
+            104,
+            144,
+            27,
+            20,
+            128
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            105,
+            138,
+            11,
+            90,
+            141,
+            150
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            47,
+            33,
+            97,
+            64,
+            84,
+            22
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            47,
+            43,
+            115,
+            118,
+            7,
+            61
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            1,
+            107,
+            103,
+            79,
+            121,
+            72,
+            4
+          ],
+          "root_action": 1
+        },
+        {
+          "actions": [
+            2,
+            40,
+            34,
+            49,
+            10,
+            88,
+            85
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            2,
+            60,
+            105,
+            101,
+            44,
+            91,
+            7
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            2,
+            69,
+            54,
+            81,
+            43,
+            100,
+            4
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            2,
+            154,
+            54,
+            85,
+            52,
+            4,
+            144
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            2,
+            77,
+            67,
+            81,
+            17,
+            33,
+            144
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            2,
+            77,
+            70,
+            18,
+            13,
+            101,
+            118
+          ],
+          "root_action": 2
+        },
+        {
+          "actions": [
+            3,
+            18,
+            35,
+            111,
+            51,
+            70,
+            120
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            91,
+            54,
+            77,
+            69,
+            57,
+            37
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            109,
+            87,
+            74,
+            82,
+            28,
+            42
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            109,
+            96,
+            76,
+            25,
+            59,
+            48
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            118,
+            105,
+            77,
+            40,
+            42,
+            84
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            118,
+            116,
+            22,
+            16,
+            139,
+            40
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            20,
+            22,
+            43,
+            37,
+            114,
+            129
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            92,
+            32,
+            116,
+            132,
+            36,
+            84
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            128,
+            37,
+            27,
+            52,
+            15,
+            130
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            3,
+            149,
+            112,
+            93,
+            153,
+            114,
+            28
+          ],
+          "root_action": 3
+        },
+        {
+          "actions": [
+            4,
+            10,
+            72,
+            146,
+            135,
+            63,
+            129
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            4,
+            22,
+            24,
+            70,
+            62,
+            75,
+            97
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            4,
+            22,
+            81,
+            137,
+            144,
+            102,
+            100
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            4,
+            8,
+            18,
+            49,
+            138,
+            130,
+            117
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            4,
+            11,
+            87,
+            137,
+            85,
+            80,
+            130
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            4,
+            20,
+            128,
+            135,
+            133,
+            70,
+            53
+          ],
+          "root_action": 4
+        },
+        {
+          "actions": [
+            5,
+            7,
+            15,
+            141,
+            60,
+            40,
+            73
+          ],
+          "root_action": 5
+        },
+        {
+          "actions": [
+            6,
+            15,
+            120,
+            70,
+            67,
+            152,
+            127
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            52,
+            49,
+            140,
+            154,
+            9,
+            123
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            72,
+            85,
+            136,
+            106,
+            138,
+            104
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            72,
+            65,
+            138,
+            39,
+            13,
+            19
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            81,
+            136,
+            153,
+            91,
+            119,
+            108
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            81,
+            142,
+            134,
+            147,
+            102,
+            94
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            87,
+            124,
+            104,
+            30,
+            121,
+            133
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            17,
+            13,
+            64,
+            61,
+            30,
+            135
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            26,
+            28,
+            66,
+            97,
+            64,
+            153
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            53,
+            18,
+            126,
+            154,
+            60,
+            30
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            6,
+            89,
+            65,
+            38,
+            31,
+            58,
+            106
+          ],
+          "root_action": 6
+        },
+        {
+          "actions": [
+            7,
+            10,
+            118,
+            86,
+            75,
+            69,
+            99
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            7,
+            13,
+            109,
+            76,
+            46,
+            44,
+            78
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            7,
+            13,
+            148,
+            120,
+            131,
+            103,
+            93
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            7,
+            11,
+            109,
+            124,
+            121,
+            135,
+            78
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            7,
+            11,
+            126,
+            105,
+            46,
+            27,
+            124
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            7,
+            17,
+            53,
+            120,
+            128,
+            43,
+            57
+          ],
+          "root_action": 7
+        },
+        {
+          "actions": [
+            8,
+            10,
+            87,
+            18,
+            46,
+            96,
+            150
+          ],
+          "root_action": 8
+        },
+        {
+          "actions": [
+            9,
+            12,
+            34,
+            105,
+            143,
+            115,
+            132
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            9,
+            103,
+            80,
+            141,
+            82,
+            114,
+            129
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            9,
+            121,
+            92,
+            109,
+            112,
+            154,
+            75
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            9,
+            130,
+            37,
+            34,
+            128,
+            109,
+            96
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            9,
+            41,
+            31,
+            114,
+            145,
+            154,
+            48
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            9,
+            41,
+            37,
+            82,
+            69,
+            141,
+            48
+          ],
+          "root_action": 9
+        },
+        {
+          "actions": [
+            10,
+            13,
+            114,
+            146,
+            151,
+            93,
+            106
+          ],
+          "root_action": 10
+        },
+        {
+          "actions": [
+            10,
+            17,
+            53,
+            77,
+            154,
+            46,
+            94
+          ],
+          "root_action": 10
+        },
+        {
+          "actions": [
+            10,
+            20,
+            148,
+            102,
+            133,
+            145,
+            33
+          ],
+          "root_action": 10
+        },
+        {
+          "actions": [
+            11,
+            22,
+            80,
+            104,
+            120,
+            15,
+            72
+          ],
+          "root_action": 11
+        },
+        {
+          "actions": [
+            11,
+            20,
+            109,
+            104,
+            46,
+            111,
+            151
+          ],
+          "root_action": 11
+        }
+      ],
+      "complete": true,
+      "completed_root_actions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "completed_root_count": 12,
+      "elapsed_sec": 0.727524417,
+      "enumeration_complete": true,
+      "exclusion_complete": false,
+      "folded_k": 15,
+      "folded_n": 52,
+      "found": true,
+      "full_root_coverage": true,
+      "max_symbol_weight": 7,
+      "parent_distance": 1,
+      "parent_n": 104,
+      "root_action_end": 12,
+      "root_action_start": 0,
+      "schema": "folded-p13-symbol-frontier-distance-v2",
+      "search_mode": "frontier",
+      "stats": {
+        "branches": 364579,
+        "count_prunes": 15558,
+        "exact_packing_attempts": 77542,
+        "exact_packing_prunes": 45526,
+        "infeasible_prunes": 487,
+        "kernel_circuits": 66,
+        "lower_prunes": 315342,
+        "stabilizer_circuits": 0,
+        "states": 364591,
+        "wrong_shell_circuits": 0
+      },
+      "stop_on_witness": false,
+      "target_parent_hamming_weight": -1,
+      "target_single": -1,
+      "target_symbol_weight": 7,
+      "target_y": -1,
+      "threads": 4,
+      "witness": {
+        "actual_single": 6,
+        "actual_symbol_weight": 7,
+        "actual_y": 1,
+        "parent_support": [
+          0,
+          9,
+          13,
+          17,
+          43,
+          80,
+          95,
+          101
+        ],
+        "root_action": 0,
+        "x_sites": [
+          0,
+          12,
+          15,
+          9
+        ],
+        "y_sites": [
+          46
+        ],
+        "z_sites": [
+          21,
+          47
+        ]
+      }
+    }
+  },
+  "folded_witness": {
+    "parent_support": [
+      0,
+      9,
+      13,
+      17,
+      43,
+      80,
+      95,
+      101
+    ],
+    "x": [
+      0,
+      9,
+      12,
+      15,
+      46
+    ],
+    "z": [
+      21,
+      46,
+      47
+    ]
+  },
+  "lower_bound": 7,
+  "parent_cpm_sha256": "03de98ec7bc2c7d2094d79a952407499cfc65f6a01e3be657bf8d4bb23c1f79e",
+  "parent_distance_argument": "The folded exclusion uses only the tautological nonzero parent floor 1. Folding cannot increase weight, so parent d_X >= 7. The all-ones vector in the parent Z-check span makes every X-normalizer word even, hence d_X >= 8. The parent weight-eight witness saturates this floor; pi gives the same distance in Z.",
+  "parent_distance_derivation": "independent_folded_floor_and_even_parent_kernel",
+  "parent_witness_support": [
+    0,
+    9,
+    13,
+    17,
+    43,
+    80,
+    95,
+    101
+  ],
+  "provenance": {
+    "path": "evidence/j3l8_p13_00382/provenance.json",
+    "sha256": "01558d309dfe85fa93957d7a2893153d1bcee80500890c79a016af30e1c52dba",
+    "summary": {
+      "generation": "p13_canary",
+      "import_validation": "passed",
+      "input_parent_sha256": "03de98ec7bc2c7d2094d79a952407499cfc65f6a01e3be657bf8d4bb23c1f79e",
+      "result_sha256": "72f5b31dd78270f797956acfbddb176343211e22437a4aa5f1a4799a5d7df873",
+      "schema": "plain-folded-pp-import-provenance-v1",
+      "solver_source_sha256": "566812fc429c1d35f0c58cdad095bcd5206195d696a600f0ca39617b7fec5316",
+      "sources": {
+        "canary_certificate": {
+          "archived_sha256": "37f318951edadc89533fb06ba266dcbe9ec73fc9bf9c8cea397a1c77ccca0721",
+          "normalization": "omit_solver_build_and_run_commands",
+          "sha256": "3f99f0804ab6ca9c25480cd92458efe9a1bc91b338f6db1e1d4dc3a0f3ef963c"
+        },
+        "folded_exclusion": {
+          "archived_sha256": "72f5b31dd78270f797956acfbddb176343211e22437a4aa5f1a4799a5d7df873",
+          "normalization": "omit_provenance",
+          "sha256": "b155e60d83f3c9b623b33dd0be99dba1ab959e11b5bfeb22afeba2ff38d1bd99"
+        },
+        "folded_shell": {
+          "archived_sha256": "91e63c88aedd5b62134315c08eb96f293dd58d57a443c781c737dc06738e826e",
+          "normalization": "omit_provenance",
+          "sha256": "06e9074d4c64c57b98276c43ae917b96e34f3afe9725dd9118312d38486ff68b"
+        }
+      },
+      "task_id": "j3l8_p13_00382",
+      "validator": {
+        "sha256": "f111f0b62fb9468be91dc82d8bf818584739ef8bd7dc45a2aa195cc2493d196b"
+      }
+    }
+  },
+  "schema": "plain-folded-pp-distance-record-v1",
+  "status": "exact",
+  "task_id": "j3l8_p13_00382",
+  "upper_bound": 7
+}

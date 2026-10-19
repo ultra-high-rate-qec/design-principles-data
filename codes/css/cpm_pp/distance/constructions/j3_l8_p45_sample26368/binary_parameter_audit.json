@@ -1,0 +1,15 @@
+{
+  "schema": "cpm-css-parameter-audit-v1",
+  "input": "candidate.cpm",
+  "sha256": "e485f0b27a7c3e00893df36dd7dbe957097f16d001bd0a54de1a92ad9aca6045",
+  "instance": "j3l8p45d14_s26368",
+  "P": 45,
+  "L": 8,
+  "n": 360,
+  "rank_Hx": 133,
+  "rank_Hz": 133,
+  "k": 94,
+  "css_orthogonal": true,
+  "all_one_in_row_Hx": true,
+  "all_one_in_row_Hz": true
+}

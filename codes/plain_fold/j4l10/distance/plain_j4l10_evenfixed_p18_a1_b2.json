@@ -1,0 +1,97 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "591aca62bbfecd9acbbcbdef50d4b8fdfbc60d6ba158bd08176a5a61af56cc45"
+      },
+      {
+        "role": "provenance",
+        "sha256": "94718cd6a274c32ff9b40a3a15642d00ed5982472154b54181031064490cbe0a"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "2deb7c61e45cd3391585306ee920b977bdfdcfad875d64209aeacfc17b368743"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "1066de89f374f36394d97fc881a6bcf11b9e89f3e3a357e02902c0d0db9f1663"
+      }
+    ],
+    "fold_map_sha256": "3e299be5457a06b88654ffb75e994df0f8e2f4b6fd357a06a7a5a5718b374756",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "e0711cff52657801116fb7eacf8a08961ebbf0e07185281b5f5b20c1caf56966",
+    "reported_bounds": {
+      "folded": [
+        9,
+        9
+      ],
+      "parent": [
+        10,
+        10
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": 9,
+  "folded_witness": {
+    "parent_support": [
+      19,
+      28,
+      42,
+      53,
+      79,
+      88,
+      102,
+      113,
+      139,
+      148,
+      162,
+      173
+    ],
+    "x": [
+      17,
+      23,
+      32,
+      59,
+      64,
+      83,
+      88
+    ],
+    "z": [
+      32,
+      41,
+      64,
+      71,
+      88
+    ]
+  },
+  "lower_bound": 9,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 10,
+    "k": 42,
+    "lower_bound": 10,
+    "n": 180,
+    "status": "exact",
+    "upper_bound": 10
+  },
+  "parent_cpm_sha256": "e0711cff52657801116fb7eacf8a08961ebbf0e07185281b5f5b20c1caf56966",
+  "parent_witness_support": [
+    0,
+    12,
+    35,
+    41,
+    76,
+    88,
+    94,
+    133,
+    147,
+    159
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "exact",
+  "task_id": "plain_j4l10_evenfixed_p18_a1_b2",
+  "upper_bound": 9
+}

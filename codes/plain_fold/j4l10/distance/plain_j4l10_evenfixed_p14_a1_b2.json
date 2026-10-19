@@ -1,0 +1,87 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "a593232761dc362069b7f59537a170aa0641e15227deb0390f3f2806141a5637"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "a2d3e3995bf6b1adf5e9188f59a2a714373cd5dfd150f6fe73695c78c0ae6d84"
+      },
+      {
+        "role": "provenance",
+        "sha256": "9a3f76e54bda7a2cab58433760aa611f9fe01043574b642770b5399e0b60af44"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "186a5b0afd72a3a9499531f48a81b66b158be6d4f00c271e10436b6cbb2609d1"
+      }
+    ],
+    "fold_map_sha256": "4902c20b632b3d148e08cbc8f4b851b1940b2492bda1fce558a0afa78e411e6e",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "3bb004fea410180365802152d5f7464a6bf22876650a1b4d8483adc07dee42a8",
+    "reported_bounds": {
+      "folded": [
+        8,
+        8
+      ],
+      "parent": [
+        8,
+        8
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": 8,
+  "folded_witness": {
+    "parent_support": [
+      0,
+      11,
+      27,
+      29,
+      62,
+      95,
+      136,
+      138
+    ],
+    "x": [
+      0,
+      11,
+      44
+    ],
+    "z": [
+      6,
+      8,
+      15,
+      17,
+      53
+    ]
+  },
+  "lower_bound": 8,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 8,
+    "k": 34,
+    "lower_bound": 8,
+    "n": 140,
+    "status": "exact",
+    "upper_bound": 8
+  },
+  "parent_cpm_sha256": "3bb004fea410180365802152d5f7464a6bf22876650a1b4d8483adc07dee42a8",
+  "parent_witness_support": [
+    0,
+    11,
+    27,
+    29,
+    62,
+    95,
+    136,
+    138
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "exact",
+  "task_id": "plain_j4l10_evenfixed_p14_a1_b2",
+  "upper_bound": 8
+}

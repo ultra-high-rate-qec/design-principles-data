@@ -1,0 +1,93 @@
+{
+  "source_file": "data/cpm_pp_frontier/pp_site_catalogue.html",
+  "selection": "exact CPM-PP per-(J,L) (N,d) Pareto frontier",
+  "bounds_source_files": [
+    "codes/css/cpm_pp/distance/intervals/intervals.json"
+  ],
+  "supplemental_source_files": [
+    "data/cpm_pp_frontier/exact_supplement.json"
+  ],
+  "bounds_interpretation": "Selected unresolved codes are plotted at proved lower endpoints with upward arrows and are not joined to the exact frontier.",
+  "number_of_distance_intervals": 2,
+  "distance_intervals": [
+    {
+      "instance": "j4_l12_p79_m2_l28",
+      "N": 948,
+      "k": 322,
+      "J": 4,
+      "L": 12,
+      "P": 79,
+      "girth": 6,
+      "d_lower": 22,
+      "d_upper": 80,
+      "complete_exclusion_through": 20
+    },
+    {
+      "instance": "j4_l12_p89_m0_l6",
+      "N": 1068,
+      "k": 362,
+      "J": 4,
+      "L": 12,
+      "P": 89,
+      "girth": 6,
+      "d_lower": 26,
+      "d_upper": 84,
+      "complete_exclusion_through": 24
+    }
+  ],
+  "number_of_codes": 72,
+  "number_of_exact_off_frontier_codes": 1,
+  "exact_off_frontier_codes": [
+    {
+      "N": 876,
+      "k": 298,
+      "d": 22,
+      "J": 4,
+      "L": 12,
+      "P": 73,
+      "girth": 6,
+      "construction": "CPM-PP",
+      "source_set": "independently verified exact supplement"
+    }
+  ],
+  "family_counts": {
+    "(3,8)": 12,
+    "(3,10)": 11,
+    "(3,12)": 8,
+    "(3,14)": 7,
+    "(4,10)": 7,
+    "(4,12)": 9,
+    "(4,14)": 9,
+    "(4,16)": 9
+  },
+  "design_rates": {
+    "(3,8)": "0.250",
+    "(3,10)": "0.400",
+    "(3,12)": "0.500",
+    "(3,14)": "0.571",
+    "(4,10)": "0.200",
+    "(4,12)": "0.333",
+    "(4,14)": "0.429",
+    "(4,16)": "0.500"
+  },
+  "delta_JL": {
+    "(3,8)": 0.00811771,
+    "(3,10)": 0.00378517,
+    "(3,12)": 0.00206334,
+    "(3,14)": 0.00124652,
+    "(4,10)": 0.03694504,
+    "(4,12)": 0.02431862,
+    "(4,14)": 0.01720717,
+    "(4,16)": 0.01281199
+  },
+  "N_range": [
+    16,
+    3122
+  ],
+  "d_range": [
+    2,
+    24
+  ],
+  "girth_4_count": 37,
+  "girth_at_least_6_count": 35
+}

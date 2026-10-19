@@ -1,0 +1,82 @@
+{
+  "evidence_scope": "Search outputs under evidence/ are external and named by sha256. lower_summary carries the fields the validator checks; validation does not replay the searches.",
+  "exact_distance": 18,
+  "fold_upper_bound": 18,
+  "id": "reverse_j4l10_p36",
+  "lower_bound": 18,
+  "lower_evidence": {
+    "kind": "full_roots",
+    "results": [
+      {
+        "path": "evidence/reverse_j4l10_p36/search_below_020.json",
+        "sha256": "6644bbe22dc78741e68e24509463bc092919d519bd4495bae420e7f4a82d0e8a"
+      },
+      {
+        "path": "evidence/reverse_j4l10_p36/search_below_018.json",
+        "sha256": "085fc8996eea6b21e7a4fe9099fe2fc37b6930c60910f416107434c802f10a47"
+      }
+    ],
+    "summary": {
+      "path": "evidence/reverse_j4l10_p36/parent_exact_summary.json",
+      "sha256": "59a5e56e24f301ca755a82ea3157ce1e145834f3f15cc277a0ab373ef8767c73"
+    }
+  },
+  "lower_summary": {
+    "complete": true,
+    "covered_roots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "effective_max_weight": 16,
+    "found": false,
+    "kernel_even_weight": true,
+    "qc_root_reduction": true,
+    "search_iterations": 2,
+    "searched_max_weight": 17
+  },
+  "parent_cpm_sha256": "dd6fa504b8164b0148c095b88e790623da702505214d4f674fcb09788c5b7b7f",
+  "provenance": {
+    "completed_source_summary": {
+      "sha256": "59a5e56e24f301ca755a82ea3157ce1e145834f3f15cc277a0ab373ef8767c73"
+    },
+    "construction_pack": {
+      "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+    },
+    "parent_cpm_sha256": "dd6fa504b8164b0148c095b88e790623da702505214d4f674fcb09788c5b7b7f"
+  },
+  "schema": "reverse-foldable-pp-parent-distance-v1",
+  "source_entry_id": "j4l10_p36",
+  "status": "exact",
+  "upper_bound": 18,
+  "witness": {
+    "support": [
+      0,
+      22,
+      40,
+      62,
+      80,
+      102,
+      120,
+      142,
+      160,
+      182,
+      200,
+      222,
+      240,
+      262,
+      280,
+      302,
+      320,
+      342
+    ],
+    "weight": 18
+  }
+}

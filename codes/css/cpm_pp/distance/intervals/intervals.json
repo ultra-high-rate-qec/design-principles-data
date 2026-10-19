@@ -1,0 +1,61 @@
+{
+  "schema": "cpm-pp-distance-intervals-v1",
+  "interpretation": "The [[876,298]] distance is exact. For the other two records, the lower endpoint is proved and the upper endpoint is the weight of an explicitly verified non-stabilizer zero-syndrome permanent vector.",
+  "records": [
+    {
+      "instance": "j4_l12_p73_m1_l22",
+      "n": 876,
+      "k": 298,
+      "J": 4,
+      "L": 12,
+      "P": 73,
+      "girth": 6,
+      "distance_lower": 22,
+      "distance_upper": 22,
+      "distance_exact": true,
+      "complete_exclusion_through": 20,
+      "lower_bound_evidence": "All 12 cyclic root classes were exhausted on the X side with no logical vector through weight 20 (16,253,204,156 states in total); the verified Hamming-isometric X/Z coordinate map transfers the result to the Z side, and the kernel has even weight.",
+      "upper_bound_evidence": "An independently verified weight-22 X logical vector; together with complete exclusion through weight 20 and even kernel weight, this proves d=22.",
+      "candidate_sha256": "452095d42b29dd69c05aeeb44071ec07a3757c546563cacbf57a792726cb71a3",
+      "xz_isomorphism_sha256": "a12948762c51cd88f45ba9ee8d5a1ec4d602e9194b49ecf3b524c7e42dc4a037",
+      "upper_certificate_path": "exact_witnesses/qc_876_298_x_w22.json",
+      "upper_certificate_sha256": "53929a80f7513528472983293e3ba42ddae9169159f00bb67407d450477c371d"
+    },
+    {
+      "instance": "j4_l12_p79_m2_l28",
+      "n": 948,
+      "k": 322,
+      "J": 4,
+      "L": 12,
+      "P": 79,
+      "girth": 6,
+      "distance_lower": 22,
+      "distance_upper": 80,
+      "distance_exact": false,
+      "complete_exclusion_through": 20,
+      "lower_bound_evidence": "Complete X-side exclusion through weight 20 and a verified Hamming-isometric X/Z coordinate map; the kernel has even weight.",
+      "upper_bound_evidence": "Verified weight-80 permanent logical vectors on both CSS sides.",
+      "candidate_sha256": "0883bbceb06b0f923383799f9336e9c0b1ed05da2bba7f5dce82bfa8d25f910d",
+      "xz_isomorphism_sha256": "8cdd4392882e10e5634c808e30ea3d39025dbc8821466fbd0f7b98880b9392ae",
+      "upper_certificate_path": "permanent/qc_948_322.json"
+    },
+    {
+      "instance": "j4_l12_p89_m0_l6",
+      "n": 1068,
+      "k": 362,
+      "J": 4,
+      "L": 12,
+      "P": 89,
+      "girth": 6,
+      "distance_lower": 26,
+      "distance_upper": 84,
+      "distance_exact": false,
+      "complete_exclusion_through": 24,
+      "lower_bound_evidence": "Complete X-side exclusion through weight 24 and a verified Hamming-isometric X/Z coordinate map; the kernel has even weight.",
+      "upper_bound_evidence": "Verified weight-84 permanent logical vectors on both CSS sides.",
+      "candidate_sha256": "396fe42c56e97e8bb3996155e77efc8be45ca6c329d05ba54b7f834125ae9604",
+      "xz_isomorphism_sha256": "28028975dc3fda83e7c228ba07d2be12bcf20c36607d6e4a802a8c2ea6f93e08",
+      "upper_certificate_path": "permanent/qc_1068_362.json"
+    }
+  ]
+}

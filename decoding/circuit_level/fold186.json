@@ -1,0 +1,35 @@
+{
+ "schema": "circuit-level-memory-summary-v1",
+ "code": "[[186,65,14]]",
+ "definition": "codes/reverse_fold/j4l12/specs/reverse_j4l12_p31_k65.json",
+ "k": 65,
+ "rounds": 20,
+ "schedule": "fold186_d12, 12 CX layers per round",
+ "noise_model": "p_2q = p_reset = p_meas = p (two-qubit depolarizing after every two-qubit gate, flips on reset and measurement), p_1q = p_idle = 0; noiseless state preparation and closing round",
+ "decoder": "symplectic belief-propagation decoder with relay post-processing and prior-perturbation retries",
+ "definitions": {
+  "P_L": "failures / shots. Each shot is a memory experiment in one basis, X or Z, so P_L is the shot-weighted average of the two basis rates.",
+  "eps_per_logical_round": "1 - (1 - P_L)^(1/(k*rounds)), the rate per logical qubit per round.",
+  "upper_95": "With no failures, P_L_upper_95 = 3 / shots (rule of three); the eps bounds apply the maps 1 - (1 - P)^(1/(k*rounds)) and 1 - (1 - P)^(1/rounds) to it."
+ },
+ "results": [
+  {
+   "p": 0.001,
+   "shots": 557503376,
+   "failures": 0,
+   "P_L_upper_95": 5.381133333262542e-09,
+   "eps_per_logical_round_upper_95": 4.139355525012434e-12,
+   "eps_per_round_upper_95": 2.690566658358762e-10,
+   "by_basis": {
+    "X": {
+     "shots": 285690256,
+     "failures": 0
+    },
+    "Z": {
+     "shots": 271813120,
+     "failures": 0
+    }
+   }
+  }
+ ]
+}

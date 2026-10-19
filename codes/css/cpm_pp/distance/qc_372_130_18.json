@@ -1,0 +1,97 @@
+{
+  "schema": "verified-cpm-pp-exact-supplement-v1",
+  "records": [
+    {
+      "instance": "qc_372_130_18",
+      "n": 372,
+      "k": 130,
+      "distance": 18,
+      "J": 4,
+      "L": 12,
+      "P": 31,
+      "girth": 6,
+      "source_set": "exact monomial n372 certificate",
+      "distance_exact": true,
+      "note": "Same n, k, degree profile and girth as the [[372,130,16]] fold parent in codes/plain_fold/j4l12, with distance 18. Upper bound: x_logical_support and z_logical_support are weight-18 logicals in the codes/css/cpm_pp column order q = t*L + b. Lower bound: an exhaustive search found no X logical of weight at most 16, and every X logical has even weight because the all-ones vector is in the row space of H_X, so d_X >= 18. The xz_swap permutation q = t*L + b -> ((offsets[b] - t) mod P)*L + sigma[b] maps the row space of H_X onto that of H_Z, so d_Z = d_X.",
+      "cpm_path": "codes/css/cpm_pp/instances/qc_372_130_18.cpm",
+      "cpm_sha256": "c790aa60a7298cc99ce80eccfe67e3256129f6352dae48b658e7959abb1d9442",
+      "x_logical_support": [
+        25,
+        26,
+        38,
+        70,
+        86,
+        97,
+        125,
+        135,
+        143,
+        210,
+        226,
+        297,
+        300,
+        302,
+        307,
+        316,
+        328,
+        346
+      ],
+      "z_logical_support": [
+        27,
+        35,
+        36,
+        82,
+        90,
+        129,
+        141,
+        151,
+        156,
+        160,
+        182,
+        188,
+        260,
+        306,
+        312,
+        341,
+        354,
+        366
+      ],
+      "xz_swap": {
+        "sigma": [
+          10,
+          8,
+          6,
+          11,
+          9,
+          7,
+          2,
+          5,
+          1,
+          4,
+          0,
+          3
+        ],
+        "offsets": [
+          0,
+          23,
+          1,
+          13,
+          6,
+          22,
+          1,
+          22,
+          23,
+          6,
+          0,
+          13
+        ]
+      },
+      "lower_bound": {
+        "excluded_through_weight": 16,
+        "all_x_logicals_even": true,
+        "method": "exhaustive search for X logicals up to excluded_through_weight with a CSS anchor solver that reads multi-term cells; xz_swap carries the result to Z",
+        "solver_source_sha256": "26d9bcbb29dd57b4ceb647463355d6744766856f4108c77e3edb07d90a1e05f0",
+        "evidence_sha256": "601443d74bb20a0d7b099e248bcf56234c4d00b859dd7f7fc698f4b99f77e13b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+family,name,n,k,d_lo,d_hi,d_bound,check_weight,source,arxiv,table,origin,note
+Generalized toric (twisted torus),gt_12_4_2,12,4,2,2,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_14_6_2,14,6,2,2,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_18_4_4,18,4,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_24_4_4,24,4,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_28_6_4,28,6,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_30_4_6,30,4,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_36_4_6,36,4,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_42_6_6,42,6,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_48_4_8,48,4,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_54_8_6,54,8,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_56_6_8,56,6,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_60_8_6,60,8,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_62_10_6,62,10,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_66_4_10,66,4,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_70_6_8,70,6,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_72_8_8,72,8,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_78_4_10,78,4,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_84_6_10,84,6,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_90_8_10,90,8,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_96_4_12,96,4,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_98_6_12,98,6,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_102_4_12,102,4,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_108_8_10,108,8,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_108_8_10,108,8,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_112_6_12,112,6,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_114_4_14,114,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_120_8_12,120,8,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_124_10_10,124,10,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_126_12_10,126,12,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_132_4_14,132,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_138_4_14,138,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_140_6_14,140,6,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_144_12_12,144,12,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_144_12_12,144,12,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_146_18_4,146,18,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_150_8_12,150,8,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_156_4_16,156,4,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_162_8_14,162,8,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_162_8_14,162,8,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_168_8_14,168,8,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_170_16_10,170,16,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_174_4_18,174,4,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_180_8_16,180,8,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_180_8_16,180,8,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_182_6_18,182,6,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_186_10_14,186,10,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_192_8_16,192,8,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_196_6_18,196,6,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_198_8_16,198,8,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_204_4_20,204,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_210_10_16,210,10,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_216_8_18,216,8,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_222_4_20,222,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_224_6_20,224,6,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_228_4_20,228,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_234_8_18,234,8,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_234_8_18,234,8,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_238_6_20,238,6,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_240_8_18,240,8,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_246_4_22,246,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_248_10_18,248,10,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_252_12_16,252,12,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_254_14_16,254,14,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_258_4_22,258,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_264_8_20,264,8,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_266_6_22,266,6,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_270_8_20,270,8,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_270_8_20,270,8,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_276_4_24,276,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_280_6_22,280,6,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_282_4_24,282,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_288_16_12,288,16,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_288_12_18,288,12,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_292_18_8,292,18,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_294_10_20,294,10,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_300_8_22,300,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_306_8_22,306,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_308_6_24,308,6,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_310_10_22,310,10,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_312_8_22,312,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_318_4_26,318,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_322_6_24,322,6,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_324_8_22,324,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_330_8_24,330,8,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_336_10_22,336,10,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_340_16_18,340,16,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_342_8_22,342,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_348_4_26,348,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_350_6_26,350,6,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_354_4_28,354,4,,28,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_360_12_24,360,12,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_364_6_26,364,6,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_366_4_28,366,4,,28,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_372_10_24,372,10,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_378_12_22,378,12,,22,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_384_12_24,384,12,,24,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_390_8_26,390,8,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_392_6_28,392,6,,28,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized toric (twisted torus),gt_396_8_26,396,8,,26,upper,6,Liang et al. 2025,2503.03827,Tab. I-IV,literature,
+Generalized bicycle,gb1d_12_4_2,12,4,2,2,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_14_6_2,14,6,2,2,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_18_4_4,18,4,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_24_4_4,24,4,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_28_6_4,28,6,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_30_8_4,30,8,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_36_4_6,36,4,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_42_10_4,42,10,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_48_4_8,48,4,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_54_4_8,54,4,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_56_6_8,56,6,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_60_8_6,60,8,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_62_10_6,62,10,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_66_4_10,66,4,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_70_6_8,70,6,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_72_4_10,72,4,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_78_4_10,78,4,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_84_10_6,84,10,6,6,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_90_8_8,90,8,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_96_4_12,96,4,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_98_6_12,98,6,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_102_4_12,102,4,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_108_4_12,108,4,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_112_6_12,112,6,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_114_4_14,114,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_120_8_12,120,8,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_124_10_10,124,10,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_126_12_10,126,12,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_132_4_14,132,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_138_4_14,138,4,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_140_6_14,140,6,14,14,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_144_4_16,144,4,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_146_18_4,146,18,4,4,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_150_8_12,150,8,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_154_6_16,154,6,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_156_4_16,156,4,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_162_4_16,162,4,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_168_10_12,168,10,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_170_16_10,170,16,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_174_4_18,174,4,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_180_8_16,180,8,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_182_6_18,182,6,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_186_14_10,186,14,10,10,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_192_4_18,192,4,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_196_6_18,196,6,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_198_4_18,198,4,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_204_4_20,204,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_210_14_12,210,14,12,12,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_216_4_20,216,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_222_4_20,222,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_224_6_20,224,6,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_228_4_20,228,4,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_234_4_22,234,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_238_6_20,238,6,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_240_8_18,240,8,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_246_4_22,246,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_248_10_18,248,10,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_252_12_16,252,12,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_254_14_16,254,14,16,16,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_258_4_22,258,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_264_4_22,264,4,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_266_6_22,266,6,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_270_8_20,270,8,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_276_4_24,276,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_280_6_22,280,6,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_282_4_24,282,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_288_4_24,288,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_292_18_8,292,18,8,8,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_294_10_20,294,10,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_300_8_22,300,8,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_306_4_24,306,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_308_6_24,308,6,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_310_10_22,310,10,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_312_4_24,312,4,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_318_4_26,318,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_322_6_24,322,6,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_324_4_26,324,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_330_8_24,330,8,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_336_10_22,336,10,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_340_16_18,340,16,18,18,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_342_4_26,342,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_348_4_26,348,4,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_350_6_26,350,6,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_354_4_28,354,4,,28,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_360_8_24,360,8,,24,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_364_6_26,364,6,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_366_4_28,366,4,,28,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_372_14_20,372,14,20,20,exact,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_378_12_22,378,12,,22,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_384_4_28,384,4,,28,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Generalized bicycle,gb1d_390_8_26,390,8,,26,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_392_6_28,392,6,,28,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,matches 2D optimum
+Generalized bicycle,gb1d_396_4_30,396,4,,30,upper,6,Liang et al. 2025,2503.03827,Tab. V-VIII (1D),literature,
+Bivariate bicycle,bb_72_12_6,72,12,6,6,exact,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_90_8_10,90,8,10,10,exact,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_108_8_10,108,8,10,10,exact,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_144_12_12,144,12,12,12,exact,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_288_12_18,288,12,18,18,exact,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_360_12_24,360,12,,24,upper,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Bivariate bicycle,bb_756_16_34,756,16,,34,upper,6,Bravyi et al. 2024,2308.07915,Tab. 3,literature,
+Multivariate bicycle,mb_w4_112_8_5,112,8,5,5,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w4_64_2_8,64,2,8,8,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w4_72_2_8,72,2,8,8,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w4_96_2_8,96,2,8,8,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w4_112_2_10,112,2,10,10,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w4_144_2_12,144,2,12,12,exact,4,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w5_30_4_5,30,4,5,5,exact,5,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w5_72_4_8,72,4,8,8,exact,5,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w5_96_4_8,96,4,8,8,exact,5,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w6_30_6_4,30,6,4,4,exact,6,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w6_48_6_6,48,6,6,6,exact,6,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w6_40_4_6,40,4,6,6,exact,6,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w6_48_4_6,48,4,6,6,exact,6,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Multivariate bicycle,mb_w7_30_4_5,30,4,5,5,exact,7,Voss et al. 2024,2406.19151,Suppl. Tab. II-V,literature,
+Generalized bicycle,gb_254_28,254,28,14,20,range,10,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Generalized bicycle,gb_126_28_8,126,28,8,8,exact,10,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Generalized bicycle,gb_48_6_8,48,6,8,8,exact,8,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Generalized bicycle,gb_46_2_9,46,2,9,9,exact,8,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Generalized bicycle,gb_180_10,180,10,15,18,range,8,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Generalized bicycle,gb_900_50_15,900,50,15,15,exact,8,Panteleev & Kalachev 2021,1904.02703,App. A,literature,
+Lifted product,lp_882_24,882,24,18,24,range,8,Panteleev & Kalachev 2021,1904.02703,App. A (GHP),literature,
+Lifted product,lp_882_48_16,882,48,16,16,exact,8,Panteleev & Kalachev 2021,1904.02703,App. A (GHP),literature,
+Lifted product,lp_1270_28,1270,28,16,46,range,6,Panteleev & Kalachev 2021,1904.02703,App. A (GHP),literature,
+Lifted product,lp20_3_5_1122_148,1122,148,,20,upper,8,Cain et al. 2026,2603.28627,Ext. Data Tab. 2,literature,QC-LP instance plotted in Fig. 1 of arXiv:2607.27644
+Lifted product,lp16_3_7_2610_744,2610,744,,16,upper,10,Cain et al. 2026,2603.28627,Ext. Data Tab. 2,literature,QC-LP instance plotted in Fig. 1 of arXiv:2607.27644
+Lifted product,lp20_3_7_4350_1224,4350,1224,,20,upper,10,Cain et al. 2026,2603.28627,Ext. Data Tab. 2,literature,QC-LP instance plotted in Fig. 1 of arXiv:2607.27644
+Lifted product,lp24_3_7_5278_1480,5278,1480,,24,upper,10,Cain et al. 2026,2603.28627,Ext. Data Tab. 2,literature,QC-LP instance plotted in Fig. 1 of arXiv:2607.27644
+Hypergraph product,hp_1922_50_16,1922,50,16,16,exact,6,Panteleev & Kalachev 2021,1904.02703,App. A (HP),literature,
+Hypergraph product,hp_7938_578_16,7938,578,16,16,exact,10,Panteleev & Kalachev 2021,1904.02703,App. A (HP),literature,
+Hypergraph product,hp_400_16_6,400,16,6,6,exact,7,Roffe et al. 2020,2005.07016,Tab. I,literature,
+Hypergraph product,hp_625_25_8,625,25,8,8,exact,7,Roffe et al. 2020,2005.07016,Tab. I,literature,
+Hypergraph product,hp_900_36_10,900,36,10,10,exact,7,Roffe et al. 2020,2005.07016,Tab. I,literature,
+La-cross,lacross_65_9_4,65,9,4,4,exact,6,Pecorari et al. 2025,2404.13010,text (OBC),literature,
+La-cross,lacross_98_18_4,98,18,4,4,exact,6,Pecorari et al. 2025,2404.13010,text (PBC),literature,
+La-cross,lacross_400_16_8,400,16,8,8,exact,6,Pecorari et al. 2025,2404.13010,text (OBC),literature,
+Mitten (non-abelian LP),mitten_150_30_10,150,30,10,10,exact,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_200_40_12,200,40,12,12,exact,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_300_60_14,300,60,14,14,exact,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_500_100_16,500,100,16,16,exact,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_540_108_18,540,108,18,18,exact,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_630_126_20,630,126,,20,upper,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_780_156_22,780,156,,22,upper,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+Mitten (non-abelian LP),mitten_975_195_24,975,195,,24,upper,9,Bhardwaj et al. 2026,2607.28795,Tab. 1 (processor codes),literature,
+ZSZ-LP (non-abelian balanced product),zsz_160_32_10,160,32,10,10,exact,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_240_48_12,240,48,12,12,exact,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_320_64_14,320,64,14,14,exact,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_390_78_16,390,78,,16,upper,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_550_110_18,550,110,,18,upper,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_775_155_22,775,155,,22,upper,9,Hong 2026,2607.27644,Tab. I,literature,
+ZSZ-LP (non-abelian balanced product),zsz_60_12_6,60,12,6,6,exact,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_100_20_8,100,20,8,8,exact,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_150_30_10,150,30,10,10,exact,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_210_42_12,210,42,12,12,exact,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_525_105_18,525,105,,18,upper,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_625_125_20,625,125,,20,upper,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_700_140_22,700,140,,22,upper,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+ZSZ-LP (non-abelian balanced product),zsz_840_168_24,840,168,,24,upper,9,Hong 2026,2607.27644,Tab. more ZSZ-LP codes,literature,
+Rotated surface,surface_d3,9,1,3,3,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d5,25,1,5,5,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d7,49,1,7,7,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d9,81,1,9,9,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d11,121,1,11,11,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d13,169,1,13,13,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Rotated surface,surface_d15,225,1,15,15,exact,4,Bombin & Martin-Delgado 2007,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d3,7,1,3,3,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d5,19,1,5,5,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d7,37,1,7,7,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d9,61,1,9,9,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d11,91,1,11,11,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d13,127,1,13,13,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+Triangular colour (6.6.6),color_d15,169,1,15,15,exact,6,Bombin & Martin-Delgado 2006,quant-ph/0605138,analytic,literature,
+APM/Kasai,apm_1152_580,1152,580,,12,upper,12,Zhao et al. 2026,2604.16209,Tab. A1,literature,J=3 L=12 P=96 girth>=6
+APM/Kasai,apm_2304_1156_d14,2304,1156,,14,upper,12,Zhao et al. 2026,2604.16209,Tab. A1,literature,J=3 L=12 P=192 girth>=6
+APM/Kasai,apm_2304_1156_d16,2304,1156,,16,upper,12,Zhao et al. 2026,2604.16209,Tab. A1,literature,J=3 L=12 P=192 girth>=6
+APM/Kasai,apm_4608_2308_d20,4608,2308,,20,upper,12,Zhao et al. 2026,2604.16209,Tab. A1,literature,J=3 L=12 P=384 girth>=6
+APM/Kasai,apm_4608_2308_d22,4608,2308,,22,upper,12,Zhao et al. 2026,2604.16209,Tab. A1,literature,J=3 L=12 P=384 girth>=6
+APM/Kasai,apm_9216_4612,9216,4612,,48,upper,12,Kasai 2026,2601.08824,Sec. 6,literature,girth-8 J=3 L=12 P=768
+Halved non-CSS (this work),fold_j3l8_P12,48,14,6,6,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P15,60,17,6,6,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P19,76,21,7,7,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P22,88,24,8,8,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P26,104,28,8,8,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P30,120,32,9,9,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P36,144,38,10,10,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P48,192,50,11,11,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P60,240,62,12,12,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P84,336,86,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P100,400,102,16,16,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P112,448,114,17,17,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P116,464,118,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P120,480,122,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P124,496,126,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l8_P126,504,128,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P14,70,30,5,5,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P17,85,36,6,6,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P21,105,44,6,6,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P24,120,50,7,7,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P28,140,58,7,7,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P32,160,66,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P37,185,76,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P49,245,100,9,9,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P60,300,122,10,10,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P70,350,142,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P80,400,162,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P90,450,182,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l10_P100,500,202,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P16,96,50,5,5,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P19,114,59,5,5,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P23,138,71,6,6,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P26,156,80,6,6,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P30,180,92,7,7,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P34,204,104,7,7,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P39,234,119,7,7,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P44,264,134,8,8,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P50,300,152,9,9,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P58,348,176,9,9,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P67,402,203,9,9,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P75,450,227,10,10,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l12_P83,498,251,10,10,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P15,105,62,4,4,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P21,147,86,5,5,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P30,210,122,6,6,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P40,280,162,7,7,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P50,350,202,7,7,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P60,420,242,8,8,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P68,476,274,9,9,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j3l14_P71,497,286,9,9,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P12,60,15,6,6,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P14,70,17,6,6,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P16,80,19,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P18,90,21,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P20,100,23,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P22,110,25,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P24,120,27,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P25,125,28,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P26,130,29,14,14,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P27,135,30,14,14,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P28,140,31,15,15,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P29,145,32,15,15,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l10_P30,150,33,15,16,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P31,155,34,15,16,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P32,160,35,15,17,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P33,165,36,15,17,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P34,170,37,15,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P35,175,38,16,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P36,180,39,15,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P37,185,40,16,19,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P38,190,41,15,19,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P39,195,42,16,19,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P40,200,43,20,20,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; reverse-foldable record codes/reverse_fold/j4l10/folds/reverse_j4l10_p40.json
+Halved non-CSS (this work),fold_j4l10_P41,205,44,16,20,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l10_P43,215,46,,21,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l10_P44,220,47,,21,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l10_P45,225,48,,21,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l10_P47,235,50,,22,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l10_P49,245,52,,23,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l12_P20,120,43,8,8,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l12_P22,132,47,10,10,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l12_P25,150,53,12,12,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l12_P28,168,59,13,13,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l12_P30,180,63,13,14,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P32,192,67,13,15,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P40,240,83,15,17,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P41,246,85,15,17,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P42,252,87,15,18,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P43,258,89,15,18,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P44,264,91,15,19,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P45,270,93,15,19,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l12_P52,312,107,,21,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; unmeasured
+Halved non-CSS (this work),fold_j4l14_P26,182,81,10,10,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l14_P29,203,90,11,11,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l14_P32,224,99,13,13,exact,14,this work,,,repo,symplectic halving of a pair-partition parent; exact
+Halved non-CSS (this work),fold_j4l14_P35,245,108,13,14,upper,14,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l14_P38,266,117,13,15,upper,14,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l14_P41,287,126,14,16,upper,14,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l14_P44,308,135,14,16,upper,14,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l14_P48,336,147,14,18,upper,14,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l16_P36,288,147,12,13,upper,16,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l16_P38,304,155,12,14,upper,16,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l16_P40,320,163,13,14,upper,16,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l16_P42,336,171,13,15,upper,16,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j4l16_P45,360,183,13,15,upper,16,this work,,,repo,symplectic halving of a pair-partition parent; bracketed
+Halved non-CSS (this work),fold_j3l10_P62,310,126,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_expanded_p62_k252_even
+Halved non-CSS (this work),fold_j3l10_P100__plain_j3l10_main_p100_k404_strict,500,202,14,14,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p100_k404_strict
+Halved non-CSS (this work),fold_j3l10_P16,80,34,4,4,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p16_k68_even
+Halved non-CSS (this work),fold_j3l10_P22,110,46,7,7,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p22_k92_even
+Halved non-CSS (this work),fold_j3l10_P30,150,62,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p30_k124_even
+Halved non-CSS (this work),fold_j3l10_P38,190,78,9,9,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p38_k156_strict
+Halved non-CSS (this work),fold_j3l10_P46,230,94,10,10,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p46_k188_strict
+Halved non-CSS (this work),fold_j3l10_P54,270,110,10,10,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p54_k220_strict
+Halved non-CSS (this work),fold_j3l10_P62__plain_j3l10_main_p62_k252_strict,310,126,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p62_k252_strict
+Halved non-CSS (this work),fold_j3l10_P68,340,138,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p68_k276_strict
+Halved non-CSS (this work),fold_j3l10_P74,370,150,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p74_k300_strict
+Halved non-CSS (this work),fold_j3l10_P80__plain_j3l10_main_p80_k324_strict,400,162,10,10,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p80_k324_strict
+Halved non-CSS (this work),fold_j3l10_P86,430,174,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p86_k348_strict
+Halved non-CSS (this work),fold_j3l10_P94,470,190,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_main_p94_k380_strict
+Halved non-CSS (this work),fold_j3l10_P47,235,96,7,7,exact,9,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_odd_p47_k192
+Halved non-CSS (this work),fold_j3l10_P97,485,196,9,9,exact,9,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_odd_p97_k392
+Halved non-CSS (this work),fold_j3l10_P100__plain_j3l10_topology_p100_k404_even,500,202,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p100_k404_even
+Halved non-CSS (this work),fold_j3l10_P100__plain_j3l10_topology_p100_k404_strict,500,202,14,14,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p100_k404_strict
+Halved non-CSS (this work),fold_j3l10_P100__plain_j3l10_topology_p100_k406_strict,500,203,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p100_k406_strict
+Halved non-CSS (this work),fold_j3l10_P74__plain_j3l10_topology_p74_k300_even,370,150,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p74_k300_even
+Halved non-CSS (this work),fold_j3l10_P74__plain_j3l10_topology_p74_k300_strict,370,150,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p74_k300_strict
+Halved non-CSS (this work),fold_j3l10_P86__plain_j3l10_topology_p86_k348_even,430,174,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p86_k348_even
+Halved non-CSS (this work),fold_j3l10_P86__plain_j3l10_topology_p86_k348_strict,430,174,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p86_k348_strict
+Halved non-CSS (this work),fold_j3l10_P94__plain_j3l10_topology_p94_k380_even,470,190,11,11,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p94_k380_even
+Halved non-CSS (this work),fold_j3l10_P94__plain_j3l10_topology_p94_k380_strict,470,190,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l10_topology_p94_k380_strict
+Halved non-CSS (this work),fold_j3l8_P13,52,15,7,7,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue j3l8_p13_00382
+Halved non-CSS (this work),fold_j3l8_P103,412,105,17,17,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p103_g8_o13365
+Halved non-CSS (this work),fold_j3l8_P109,436,111,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p109_g8_o07736
+Halved non-CSS (this work),fold_j3l8_P113,452,115,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p113_g8_o04829
+Halved non-CSS (this work),fold_j3l8_P31,124,33,11,11,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p31_g8_o00000
+Halved non-CSS (this work),fold_j3l8_P37,148,39,12,12,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p37_g8_o00000
+Halved non-CSS (this work),fold_j3l8_P41,164,43,10,10,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p41_g8_o00001
+Halved non-CSS (this work),fold_j3l8_P47,188,49,12,12,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p47_g8_o00000
+Halved non-CSS (this work),fold_j3l8_P53,212,55,12,12,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p53_g8_o00329
+Halved non-CSS (this work),fold_j3l8_P59,236,61,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p59_g8_o00384
+Halved non-CSS (this work),fold_j3l8_P67,268,69,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p67_g8_o00564
+Halved non-CSS (this work),fold_j3l8_P73,292,75,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p73_g8_o00949
+Halved non-CSS (this work),fold_j3l8_P79,316,81,15,15,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p79_g8_o01188
+Halved non-CSS (this work),fold_j3l8_P83,332,85,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p83_g8_o01244
+Halved non-CSS (this work),fold_j3l8_P89,356,91,14,14,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p89_g8_o01589
+Halved non-CSS (this work),fold_j3l8_P97,388,99,18,18,exact,8,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j3l8_p97_g8_o04082
+Halved non-CSS (this work),fold_j4l10_P14__plain_j4l10_evenfixed_p14_a1_b2,70,17,8,8,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_j4l10_evenfixed_p14_a1_b2
+Halved non-CSS (this work),fold_j4l10_P26__plain_v12_p26_63a94adbdd4c,130,29,13,13,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_v12_p26_63a94adbdd4c
+Halved non-CSS (this work),fold_j4l10_P26__plain_v12_p26_ca8db44528c6,130,29,12,12,exact,10,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_v12_p26_ca8db44528c6
+Halved non-CSS (this work),fold_j4l10_P52,260,55,12,20,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v21_p52_26de124cca4f
+Halved non-CSS (this work),fold_j4l10_P52__plain_v21_p52_4079485120b4,260,55,18,20,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v21_p52_4079485120b4
+Halved non-CSS (this work),fold_j4l10_P30__plain_v5_p30_c1,150,33,8,12,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p30_c1
+Halved non-CSS (this work),fold_j4l10_P34__plain_v5_p34_c0,170,37,8,12,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p34_c0
+Halved non-CSS (this work),fold_j4l10_P38__plain_v5_p38_c0,190,41,8,14,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p38_c0
+Halved non-CSS (this work),fold_j4l10_P46,230,49,8,14,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p46_c1
+Halved non-CSS (this work),fold_j4l10_P58,290,61,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p58_c0
+Halved non-CSS (this work),fold_j4l10_P62,310,65,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p62_c0
+Halved non-CSS (this work),fold_j4l10_P66,330,69,8,12,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p66_c0
+Halved non-CSS (this work),fold_j4l10_P70,350,73,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p70_c0
+Halved non-CSS (this work),fold_j4l10_P74,370,77,9,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p74_c1
+Halved non-CSS (this work),fold_j4l10_P78,390,81,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p78_c1
+Halved non-CSS (this work),fold_j4l10_P82,410,85,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p82_c1
+Halved non-CSS (this work),fold_j4l10_P86,430,89,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p86_c0
+Halved non-CSS (this work),fold_j4l10_P94,470,97,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v5_p94_c1
+Halved non-CSS (this work),fold_j4l10_P48,240,51,8,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v7_norm_p48_0c3cf541ce41
+Halved non-CSS (this work),fold_j4l10_P48__plain_v7_norm_p48_960dc04f69c4,240,51,10,18,upper,10,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_v7_norm_p48_960dc04f69c4
+Halved non-CSS (this work),fold_j4l10_P23,115,26,9,9,exact,9,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain_v7_rows_p23_c8808500f940
+Halved non-CSS (this work),fold_j4l12_P31,186,65,15,15,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact; plain-involution catalogue plain412_original_p31
+Halved non-CSS (this work),fold_j4l12_P31__fold186,186,65,14,14,exact,12,this work,,,repo,symplectic halving of a pair-partition parent; exact; reversing fold codes/reverse_fold/j4l12/specs/reverse_j4l12_p31_k65.json
+Halved non-CSS (this work),fold_j4l12_P41__plain412_six_060b7201d7_t61_p41_06,246,85,15,18,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain412_six_060b7201d7_t61_p41_06
+Halved non-CSS (this work),fold_j4l12_P61,366,125,16,24,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_j4l12_p31top_p61_s000
+Halved non-CSS (this work),fold_j4l12_P83,498,169,17,24,upper,12,this work,,,repo,symplectic halving of a pair-partition parent; witness upper bound; plain-involution catalogue plain_j4l12_p31top_p83_s000
+GALA,gala_132_30_12,132,30,12,12,exact,12,Yang et al. 2026,2608.07431,Abstract/Fig. 4,literature,self-dual ZX-dual variant at girth 4 and rate 0.227
+GALA,gala_480_240_10,480,240,10,10,exact,12,Yang et al. 2026,2608.07431,Fig. 4,literature,compact rate-1/2 instance at girth >= 6
+GALA,gala_672_336_12,672,336,12,12,exact,12,Yang et al. 2026,2608.07431,Fig. 4,literature,compact rate-1/2 instance at girth >= 6
+GALA,gala_720_360_12,720,360,12,12,exact,12,Yang et al. 2026,2608.07431,Fig. 4,literature,compact rate-1/2 instance at girth >= 6

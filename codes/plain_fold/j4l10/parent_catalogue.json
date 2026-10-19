@@ -1,0 +1,282 @@
+{
+  "codes": [
+    {
+      "P": 22,
+      "distance_status": "exact",
+      "id": "plain_v4_rows_p22_f2_arm15_c0",
+      "k": 50,
+      "lower_bound": 12,
+      "n": 220,
+      "record": {
+        "path": "parent_distance/plain_v4_rows_p22_f2_arm15_c0.json",
+        "sha256": "04e5351517d71da4505d62f475fbeaf718e6df52fd5e68910a18c94e389d41d4"
+      },
+      "role": "earlier_seed",
+      "upper_bound": 12
+    },
+    {
+      "P": 22,
+      "distance_status": "exact",
+      "id": "plain_v4_rows_p22_f2_arm15_c1",
+      "k": 50,
+      "lower_bound": 12,
+      "n": 220,
+      "record": {
+        "path": "parent_distance/plain_v4_rows_p22_f2_arm15_c1.json",
+        "sha256": "dbea92dedce63a4ea84af49ff712d937d3e9b42d72fbc624e3514ed3e9ec82f7"
+      },
+      "role": "earlier_seed",
+      "upper_bound": 12
+    },
+    {
+      "P": 22,
+      "distance_status": "exact",
+      "id": "plain_v4_rows_p22_f2_arm15_c2",
+      "k": 50,
+      "lower_bound": 12,
+      "n": 220,
+      "record": {
+        "path": "parent_distance/plain_v4_rows_p22_f2_arm15_c2.json",
+        "sha256": "283b90b7b0b41788608c824bb2f579d8eb921903c828a1d1377a4b5f22248b11"
+      },
+      "role": "earlier_seed",
+      "upper_bound": 12
+    },
+    {
+      "P": 22,
+      "distance_status": "exact",
+      "id": "plain_v4_rows_p22_f2_arm15_c3",
+      "k": 50,
+      "lower_bound": 12,
+      "n": 220,
+      "record": {
+        "path": "parent_distance/plain_v4_rows_p22_f2_arm15_c3.json",
+        "sha256": "87ac9c66209234ce777ad471245fdbccacb5be94aa6b2b34d968daaa5573e0df"
+      },
+      "role": "earlier_seed",
+      "upper_bound": 12
+    },
+    {
+      "P": 26,
+      "distance_status": "exact",
+      "id": "plain_v5_p26_c1",
+      "k": 58,
+      "lower_bound": 14,
+      "n": 260,
+      "record": {
+        "path": "parent_distance/plain_v5_p26_c1.json",
+        "sha256": "e8fa19064dfe5c592bd41e8131eca7f09c565051335a144862422b3656bc3caa"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 14
+    },
+    {
+      "P": 30,
+      "distance_status": "exact",
+      "id": "plain_v5_p30_c1",
+      "k": 66,
+      "lower_bound": 16,
+      "n": 300,
+      "record": {
+        "path": "parent_distance/plain_v5_p30_c1.json",
+        "sha256": "4459769bfa2fc2cc6b551f5088cff78050228a04164775efaad91efda9d14133"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 34,
+      "distance_status": "exact",
+      "id": "plain_v5_p34_c0",
+      "k": 74,
+      "lower_bound": 16,
+      "n": 340,
+      "record": {
+        "path": "parent_distance/plain_v5_p34_c0.json",
+        "sha256": "8210cdc625296104334d5af6629c4431f71fe2eb16e887da6f33ce448b35b866"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 38,
+      "distance_status": "exact",
+      "id": "plain_v5_p38_c0",
+      "k": 82,
+      "lower_bound": 16,
+      "n": 380,
+      "record": {
+        "path": "parent_distance/plain_v5_p38_c0.json",
+        "sha256": "d372b25641f08740838b5a7ce6932ff07a57d9dd03e1cdb4863414eeaffb13f9"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 42,
+      "distance_status": "exact",
+      "id": "plain_v5_p42_c1",
+      "k": 90,
+      "lower_bound": 16,
+      "n": 420,
+      "record": {
+        "path": "parent_distance/plain_v5_p42_c1.json",
+        "sha256": "b56e2e8f5d66a7246dae882a0e0513b6415213782f3589217047c4075ebac828"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 46,
+      "distance_status": "exact",
+      "id": "plain_v5_p46_c1",
+      "k": 98,
+      "lower_bound": 16,
+      "n": 460,
+      "record": {
+        "path": "parent_distance/plain_v5_p46_c1.json",
+        "sha256": "ff393f7c5ae882562f32577b57558055d8bc024e27779906b4165bf8e207e701"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 58,
+      "distance_status": "exact",
+      "id": "plain_v5_p58_c0",
+      "k": 122,
+      "lower_bound": 20,
+      "n": 580,
+      "record": {
+        "path": "parent_distance/plain_v5_p58_c0.json",
+        "sha256": "fd3cab3c3a9736af6f3918ce6dc95a38810230bdb8223b61c839bba08c266291"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 62,
+      "distance_status": "exact",
+      "id": "plain_v5_p62_c0",
+      "k": 130,
+      "lower_bound": 20,
+      "n": 620,
+      "record": {
+        "path": "parent_distance/plain_v5_p62_c0.json",
+        "sha256": "79072b910ad6fbd8d92ec64815319b21d582eacec69019989a3bc7be00ab4733"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 66,
+      "distance_status": "exact",
+      "id": "plain_v5_p66_c0",
+      "k": 138,
+      "lower_bound": 16,
+      "n": 660,
+      "record": {
+        "path": "parent_distance/plain_v5_p66_c0.json",
+        "sha256": "0f72588a62878a7f0f227b93307cb7043f29f6800d29198b262e1d296533034d"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 16
+    },
+    {
+      "P": 70,
+      "distance_status": "exact",
+      "id": "plain_v5_p70_c0",
+      "k": 146,
+      "lower_bound": 20,
+      "n": 700,
+      "record": {
+        "path": "parent_distance/plain_v5_p70_c0.json",
+        "sha256": "a725e1d91cab3f4c4edcc016dd6ffa55ccb9970bbef8ddf4ca270b508d107cba"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 74,
+      "distance_status": "bounded",
+      "id": "plain_v5_p74_c1",
+      "k": 154,
+      "lower_bound": 18,
+      "n": 740,
+      "record": {
+        "path": "parent_distance/plain_v5_p74_c1.json",
+        "sha256": "86bd9b9711a5c1690c6d210a9da4ec8620e23faab5e9054c13fd7f07d3e6f232"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 78,
+      "distance_status": "exact",
+      "id": "plain_v5_p78_c1",
+      "k": 162,
+      "lower_bound": 20,
+      "n": 780,
+      "record": {
+        "path": "parent_distance/plain_v5_p78_c1.json",
+        "sha256": "ae1a8f40051f46662b42fb4f740434cecb6c8e246e51a9080d6a108b83928be2"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 82,
+      "distance_status": "exact",
+      "id": "plain_v5_p82_c1",
+      "k": 170,
+      "lower_bound": 20,
+      "n": 820,
+      "record": {
+        "path": "parent_distance/plain_v5_p82_c1.json",
+        "sha256": "2ef83e041f960266aeff4791b7f3de47943a42b68f6467d20e0f82114239f06b"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 86,
+      "distance_status": "exact",
+      "id": "plain_v5_p86_c0",
+      "k": 178,
+      "lower_bound": 20,
+      "n": 860,
+      "record": {
+        "path": "parent_distance/plain_v5_p86_c0.json",
+        "sha256": "84fe33e063295149fa50e11290c63144ecf1bb2b6a76ff9158236429af57a3b8"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    },
+    {
+      "P": 94,
+      "distance_status": "exact",
+      "id": "plain_v5_p94_c1",
+      "k": 194,
+      "lower_bound": 20,
+      "n": 940,
+      "record": {
+        "path": "parent_distance/plain_v5_p94_c1.json",
+        "sha256": "91cc18461107f022f908ad5c426eab2bff1f2461b70f0ccf9ea605904f006347"
+      },
+      "role": "selected_scaling",
+      "upper_bound": 20
+    }
+  ],
+  "earlier_seed_count": 4,
+  "exact_count": 18,
+  "exporter": {
+    "sha256": "1df4d43d210e1237b16caf446b520dc5c257e01f9da5f73cd95ff090f7503599"
+  },
+  "parent_status_source": {
+    "sha256": "5cca3be5dc8938e097c44b8cee52b91cfdf2ee4ebd03f4f2701b8da7dbff2456"
+  },
+  "schema": "plain-j4l10-parent-catalogue-v1",
+  "scope": "Selected 15 scaled parents plus four P22 seeds, not a search of all J4L10 parents or a family-optimal catalogue.",
+  "selected_scaling_count": 15,
+  "selected_scaling_exact_count": 14
+}

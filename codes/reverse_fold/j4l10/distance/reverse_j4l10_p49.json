@@ -1,0 +1,50 @@
+{
+  "evidence_scope": "Checked physical X-logical witness; any recorded lower bound uses completed numerical exclusions. X/Z distances agree by the stored involution. No new searches or formal-proof claim.",
+  "exact_distance": null,
+  "fold_upper_bound": 24,
+  "id": "reverse_j4l10_p49",
+  "lower_bound": null,
+  "lower_evidence": null,
+  "parent_cpm_sha256": "a97cd2a1f452abf528e64164dd569e4cfb825b6eedd3f46796dfc2a909b654b5",
+  "provenance": {
+    "construction_pack": {
+      "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+    },
+    "parent_cpm_sha256": "a97cd2a1f452abf528e64164dd569e4cfb825b6eedd3f46796dfc2a909b654b5"
+  },
+  "schema": "reverse-foldable-pp-parent-distance-v1",
+  "source_entry_id": "j4l10_p49",
+  "status": "upper_bound_only",
+  "upper_bound": 26,
+  "witness": {
+    "support": [
+      4,
+      8,
+      24,
+      36,
+      57,
+      62,
+      90,
+      91,
+      92,
+      110,
+      111,
+      136,
+      140,
+      214,
+      232,
+      257,
+      266,
+      271,
+      279,
+      292,
+      293,
+      300,
+      311,
+      317,
+      349,
+      428
+    ],
+    "weight": 26
+  }
+}

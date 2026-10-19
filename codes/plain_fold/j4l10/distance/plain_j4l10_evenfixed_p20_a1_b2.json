@@ -1,0 +1,93 @@
+{
+  "audit_summary": {
+    "external_artifacts": [
+      {
+        "role": "parent_exclusion",
+        "sha256": "e4688e33923c3867925b14bd37db1c3f7b08c7fa3aff8b5385572dfb615e598c"
+      },
+      {
+        "role": "provenance",
+        "sha256": "8aca4e35dd79505ca71547a8d6a75d9ed1da53e69693d7e87392502249ed5756"
+      },
+      {
+        "role": "original_distance_record",
+        "sha256": "e28b6bd0ef3c395a89461f98788a998ac3a4785b784fb59ca8758bf032726975"
+      },
+      {
+        "role": "folded_exclusion",
+        "sha256": "1066de89f374f36394d97fc881a6bcf11b9e89f3e3a357e02902c0d0db9f1663"
+      }
+    ],
+    "fold_map_sha256": "ecb84321a439357a64ded7cf99072edcd084456132444b1cbddc892aa2a77ceb",
+    "full_evidence_included": false,
+    "local_validation": "algebra_and_witnesses_only",
+    "parent_cpm_sha256": "2d12bf8f3a1304e8efa653e9531ae94a9a7fd31df08a37f4325c972db447ad13",
+    "reported_bounds": {
+      "folded": [
+        10,
+        10
+      ],
+      "parent": [
+        10,
+        10
+      ]
+    }
+  },
+  "evidence_level": "external_distance_audit_summary",
+  "exact_distance": 10,
+  "folded_witness": {
+    "parent_support": [
+      0,
+      22,
+      45,
+      61,
+      86,
+      108,
+      114,
+      153,
+      167,
+      189
+    ],
+    "x": [
+      0,
+      20,
+      43,
+      58,
+      69,
+      71
+    ],
+    "z": [
+      27,
+      82,
+      84,
+      93
+    ]
+  },
+  "lower_bound": 10,
+  "lower_bound_method": "direct_completed_folded_exclusion",
+  "parent": {
+    "exact_distance": 10,
+    "k": 46,
+    "lower_bound": 10,
+    "n": 200,
+    "status": "exact",
+    "upper_bound": 10
+  },
+  "parent_cpm_sha256": "2d12bf8f3a1304e8efa653e9531ae94a9a7fd31df08a37f4325c972db447ad13",
+  "parent_witness_support": [
+    0,
+    22,
+    45,
+    61,
+    86,
+    108,
+    114,
+    153,
+    167,
+    189
+  ],
+  "schema": "plain-folded-pp-distance-summary-v1",
+  "status": "exact",
+  "task_id": "plain_j4l10_evenfixed_p20_a1_b2",
+  "upper_bound": 10
+}

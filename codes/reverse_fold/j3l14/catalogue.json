@@ -1,0 +1,162 @@
+{
+ "schema": "reversing-fold-catalogue-v2",
+ "family": {
+  "J": 3,
+  "L": 14
+ },
+ "count": 8,
+ "codes": [
+  {
+   "id": "reverse_j3l14_p15_k62",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 15,
+   "n": 105,
+   "k": 62,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 4,
+    "upper_bound": 4,
+    "certificate_search_nodes": 6616
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p15_k62.json",
+    "sha256": "c0cf4cd5ea2a620c45a40fdb550fac07b776bfaac0d63bb6793a6af652b65706"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p21_k86",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 21,
+   "n": 147,
+   "k": 86,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 5,
+    "upper_bound": 5,
+    "certificate_search_nodes": 71394
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p21_k86.json",
+    "sha256": "2d8b51c68e5a830ae980fb8217acb604fd324ff6f739bd6d3eee31776b7f657a"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p30_k122",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 30,
+   "n": 210,
+   "k": 122,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 6,
+    "upper_bound": 6,
+    "certificate_search_nodes": 269817
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p30_k122.json",
+    "sha256": "d640bf2b75d58c18f7407eb0ecaf372acb5adb722c0766e4fb110b160c0ca5ff"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p40_k162",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 40,
+   "n": 280,
+   "k": 162,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 7,
+    "upper_bound": 7,
+    "certificate_search_nodes": 1952580
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p40_k162.json",
+    "sha256": "6222796b3cee562829906849cfe9a7a2d499353ed44248e1fbfca123560732eb"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p50_k202",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 50,
+   "n": 350,
+   "k": 202,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 7,
+    "upper_bound": 7,
+    "certificate_search_nodes": 1450502
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p50_k202.json",
+    "sha256": "67b362e348dc2ffb26b1a5ae63d180416663b27e76f6b06b14b0fbe4a91a7467"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p60_k242",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 60,
+   "n": 420,
+   "k": 242,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 8,
+    "upper_bound": 8,
+    "certificate_search_nodes": 9365620
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p60_k242.json",
+    "sha256": "6039946aa6617d001a8486230d56e851ba895b28bb290869e75e94cf3725db61"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p68_k274",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 68,
+   "n": 476,
+   "k": 274,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 9,
+    "upper_bound": 9,
+    "certificate_search_nodes": 59726861
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p68_k274.json",
+    "sha256": "a8aeeebf7718d1b54caf8a4d27cff46088e183962efb926c2a514184986e08c6"
+   }
+  },
+  {
+   "id": "reverse_j3l14_p71_k286",
+   "family": "j3l14",
+   "J": 3,
+   "L": 14,
+   "P": 71,
+   "n": 497,
+   "k": 286,
+   "distance": {
+    "status": "exact",
+    "lower_bound": 9,
+    "upper_bound": 9,
+    "certificate_search_nodes": 81243751
+   },
+   "definition": {
+    "path": "specs/reverse_j3l14_p71_k286.json",
+    "sha256": "1f6316bb2d5e79760da08b55f734aad0fbd359a49c47395a3df254af18f5dc59"
+   }
+  }
+ ]
+}

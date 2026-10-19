@@ -1,0 +1,16 @@
+# Build outputs (make figures)
+generated/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+
+# Local agent state
+.claude/

@@ -1,0 +1,21 @@
+{
+  "validated_points": 22,
+  "deep_points": 6,
+  "all_deep_points_fully_postprocessed": true,
+  "ci_check": "95% Clopper-Pearson intervals matched",
+  "alpha": 0.2654082529246807,
+  "individual_fits_p50_sigma": {
+    "qc_444_154_18": [
+      0.07059923046101137,
+      0.010509993435626277
+    ],
+    "j4_l12_p89_m0_l6": [
+      0.07555290079886026,
+      0.007764358349077868
+    ],
+    "j4_l12_p307_a29_v0": [
+      0.0768191153195846,
+      0.004312709847132822
+    ]
+  }
+}

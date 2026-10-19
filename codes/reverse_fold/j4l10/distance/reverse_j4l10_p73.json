@@ -1,0 +1,66 @@
+{
+  "evidence_scope": "Checked physical parent X-logical witness from the completed two-hour P61/P73/P85 cluster campaign. The producing search output is identified by its input and source hashes. X/Z distances agree by the stored involution. No new lower-bound, exact-distance, or folded-distance claim.",
+  "exact_distance": null,
+  "fold_upper_bound": 34,
+  "id": "reverse_j4l10_p73",
+  "lower_bound": null,
+  "lower_evidence": null,
+  "parent_cpm_sha256": "caeff75d99dc48d4dae0ccf2a437a613a1b747711b06ac81188fbcef3dbdf477",
+  "provenance": {
+    "construction_pack": {
+      "sha256": "e132675dbc7a49e1a4f7c14fa732a0bd3aa99f82f002a414a4914af00d0bd0f7"
+    },
+    "parent_cpm_sha256": "caeff75d99dc48d4dae0ccf2a437a613a1b747711b06ac81188fbcef3dbdf477"
+  },
+  "schema": "reverse-foldable-pp-parent-distance-v1",
+  "source_entry_id": "j4l10_p73",
+  "status": "upper_bound_only",
+  "upper_bound": 38,
+  "upper_evidence": {
+    "path": "evidence/reverse_j4l10_p73/cluster_witness_v3/summary.json",
+    "sha256": "ba873a520a7b6f00de97039e154c9a2a7ca0b79589a80811ff0f92a8c71ca2b4"
+  },
+  "witness": {
+    "support": [
+      5,
+      30,
+      36,
+      84,
+      113,
+      124,
+      128,
+      182,
+      193,
+      211,
+      215,
+      219,
+      252,
+      265,
+      269,
+      323,
+      351,
+      355,
+      356,
+      360,
+      386,
+      395,
+      396,
+      473,
+      487,
+      561,
+      572,
+      575,
+      585,
+      586,
+      599,
+      615,
+      616,
+      622,
+      627,
+      629,
+      638,
+      711
+    ],
+    "weight": 38
+  }
+}
